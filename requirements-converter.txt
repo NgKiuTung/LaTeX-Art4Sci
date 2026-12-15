@@ -1,0 +1,2 @@
+# Only needed to convert new PowerPoint files, not to compile templates.
+python-pptx>=1.0,<2

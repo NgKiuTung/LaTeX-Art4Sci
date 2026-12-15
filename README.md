@@ -1,0 +1,78 @@
+# LaTeX Art4Sci
+
+科研绘图 LaTeX/TikZ 模板库，包含 **26 套、565 个独立模板**。每个模板提供可编辑源码、编译后的单页 PDF 和 PNG 预览，覆盖数学建模流程图、科研框架图、技术路线图和科研绘图素材。
+
+Scientific diagrams, flowcharts, and research roadmaps in editable LaTeX/TikZ, with compiled PDFs and PNG previews. Templates with images retain their accompanying raster assets.
+
+- [浏览全部模板 / Gallery](docs/GALLERY.md)
+- [模板目录 / Catalog](docs/CATALOG.md)
+- [编译结果与已知限制 / Build report](reports/BUILD_REPORT.md)
+- [本地编译说明 / Building](docs/BUILDING.md)
+
+| 分类 | 套数 | 独立模板数 |
+| --- | ---: | ---: |
+| 数学建模流程图 `01_math_modeling_flowcharts` | 7 | 76 |
+| 科研框架与技术路线图 `02_research_roadmaps` | 16 | 37 |
+| 科研绘图素材 `03_scientific_assets_452` | 3 | 452 |
+| **合计** | **26** | **565** |
+
+## 文件结构
+
+```text
+LaTeX-Art4Sci/
+├── templates/               # 565 个 .tex，原有 assets/ 和 catalog.json
+├── pdf/                     # 与 templates/ 相同的层级，独立 PDF
+├── fonts/                   # 图标/特殊符号字体与各自许可证
+├── previews/                # 与 templates/ 相同的层级，PNG 预览
+├── docs/                    # 目录、图库和使用说明
+├── reports/                 # 逐项编译与检查结果
+├── scripts/                 # 批量编译及原有 PPTX 转换器
+├── requirements-build.txt   # 可选 PDF 检查/预览依赖
+├── requirements-converter.txt
+├── Makefile
+└── LICENSE
+```
+
+## 使用模板
+
+在图库中选择模板，下载对应 `.tex` 及其同目录 `assets/`（如有）。使用 **LuaLaTeX** 编译；在 Overleaf 中也需选择 LuaLaTeX。
+
+```sh
+cd templates/01_math_modeling_flowcharts/flowchart_1
+lualatex -interaction=nonstopmode -halt-on-error -no-shell-escape template.tex
+```
+
+包含图标或特殊符号的模板还需保留 [fonts/](fonts/README.md)；在 Overleaf 中把 `fonts/` 与选定 `.tex` 放在项目根目录。
+
+也可以直接下载 `pdf/` 中对应文件，用 `\includegraphics` 插入论文。PDF 保留模板设置的画布尺寸，不自动裁剪或重排原有图形。
+
+```latex
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{template.pdf}
+  \caption{Overall framework.}
+\end{figure}
+```
+
+## 批量编译
+
+安装 MiKTeX 或 TeX Live、Python 3.10+，并准备字体：英文模板使用 Noto Sans / Noto Serif，中文模板优先使用 Noto Sans SC / Noto Serif SC，也兼容 Noto Sans CJK SC / Noto Serif CJK SC。
+
+```sh
+python -m pip install -r requirements-build.txt
+python scripts/build_all.py --jobs 4 --verify --previews
+```
+
+单独编译某个目录或文件：
+
+```sh
+python scripts/build_all.py templates/01_math_modeling_flowcharts/flowchart_1 --verify --previews
+```
+
+PDF 输出到 `pdf/`，PNG 输出到 `previews/`；编译辅助文件及完整日志留在被 Git 忽略的 `.build/`。每次运行会更新 `reports/build-results.json`；单文件运行的报告只涵盖本次目标。
+
+原有 `scripts/pptx_to_tikz.py` 可用于转换新 PPTX 文件，额外依赖见 `requirements-converter.txt`。
+
+## License
+
+保留压缩包原有的 [MIT License](LICENSE)。补充字体分别遵循其 [第三方许可证](fonts/README.md)。

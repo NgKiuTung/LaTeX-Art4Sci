@@ -1,0 +1,5723 @@
+{
+  "project": "LaTeX Art4Sci",
+  "total_collections": 26,
+  "total_templates": 565,
+  "total_vector_elements": 27198,
+  "collections": [
+    {
+      "category": "01_math_modeling_flowcharts",
+      "slug": "flowchart_0",
+      "title": "数学建模论文流程图 0",
+      "source_pptx": "数学建模论文流程图0.pptx",
+      "path": "templates/01_math_modeling_flowcharts/flowchart_0",
+      "slides": 22,
+      "total_shapes": 580,
+      "items": [
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 27,
+          "has_cjk": true,
+          "assets": [
+            "s001_img01.png",
+            "s001_img02.png",
+            "s001_img03.png",
+            "s001_img04.png",
+            "s001_img05.png"
+          ],
+          "file": "slide_001.tex",
+          "slide": 1
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 35,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_002.tex",
+          "slide": 2
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 14,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_003.tex",
+          "slide": 3
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 25,
+          "has_cjk": true,
+          "assets": [
+            "s004_img01.png",
+            "s004_img02.png",
+            "s004_img03.png",
+            "s004_img04.png"
+          ],
+          "file": "slide_004.tex",
+          "slide": 4
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 30,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_005.tex",
+          "slide": 5
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 27,
+          "has_cjk": true,
+          "assets": [
+            "s006_img01.png",
+            "s006_img02.png",
+            "s006_img03.png",
+            "s006_img04.png"
+          ],
+          "file": "slide_006.tex",
+          "slide": 6
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 25,
+          "has_cjk": true,
+          "assets": [
+            "s007_img01.png",
+            "s007_img02.png"
+          ],
+          "file": "slide_007.tex",
+          "slide": 7
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 20,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_008.tex",
+          "slide": 8
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 30,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_009.tex",
+          "slide": 9
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 35,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_010.tex",
+          "slide": 10
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 21,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_011.tex",
+          "slide": 11
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 24,
+          "has_cjk": true,
+          "assets": [
+            "s012_img01.png",
+            "s012_img02.png",
+            "s012_img03.png",
+            "s012_img04.png",
+            "s012_img05.png"
+          ],
+          "file": "slide_012.tex",
+          "slide": 12
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 18,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_013.tex",
+          "slide": 13
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 32,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_014.tex",
+          "slide": 14
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 36,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_015.tex",
+          "slide": 15
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 24,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_016.tex",
+          "slide": 16
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 20,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_017.tex",
+          "slide": 17
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 21,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_018.tex",
+          "slide": 18
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 29,
+          "has_cjk": true,
+          "assets": [
+            "s019_img01.png",
+            "s019_img02.png",
+            "s019_img03.png",
+            "s019_img04.png"
+          ],
+          "file": "slide_019.tex",
+          "slide": 19
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 18,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_020.tex",
+          "slide": 20
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 36,
+          "has_cjk": true,
+          "assets": [
+            "s021_img01.png",
+            "s021_img02.png",
+            "s021_img03.png",
+            "s021_img04.png"
+          ],
+          "file": "slide_021.tex",
+          "slide": 21
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 33,
+          "has_cjk": true,
+          "assets": [
+            "s022_img01.png",
+            "s022_img02.png",
+            "s022_img03.png",
+            "s022_img04.png"
+          ],
+          "file": "slide_022.tex",
+          "slide": 22
+        }
+      ]
+    },
+    {
+      "category": "01_math_modeling_flowcharts",
+      "slug": "flowchart_1",
+      "title": "数学建模论文流程图 1",
+      "source_pptx": "数学建模论文流程图1.pptx",
+      "path": "templates/01_math_modeling_flowcharts/flowchart_1",
+      "slides": 1,
+      "total_shapes": 73,
+      "items": [
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 73,
+          "has_cjk": false,
+          "assets": [],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "01_math_modeling_flowcharts",
+      "slug": "flowchart_2",
+      "title": "数学建模论文流程图 2",
+      "source_pptx": "数学建模论文流程图2.pptx",
+      "path": "templates/01_math_modeling_flowcharts/flowchart_2",
+      "slides": 10,
+      "total_shapes": 569,
+      "items": [
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 40,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_001.tex",
+          "slide": 1
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 102,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_002.tex",
+          "slide": 2
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 48,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_003.tex",
+          "slide": 3
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 47,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_004.tex",
+          "slide": 4
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 57,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_005.tex",
+          "slide": 5
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 80,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_006.tex",
+          "slide": 6
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 41,
+          "has_cjk": false,
+          "assets": [
+            "s007_img01.png"
+          ],
+          "file": "slide_007.tex",
+          "slide": 7
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 73,
+          "has_cjk": false,
+          "assets": [
+            "s008_img01.png"
+          ],
+          "file": "slide_008.tex",
+          "slide": 8
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 31,
+          "has_cjk": false,
+          "assets": [
+            "s009_img01.png"
+          ],
+          "file": "slide_009.tex",
+          "slide": 9
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 50,
+          "has_cjk": false,
+          "assets": [
+            "s010_img01.png"
+          ],
+          "file": "slide_010.tex",
+          "slide": 10
+        }
+      ]
+    },
+    {
+      "category": "01_math_modeling_flowcharts",
+      "slug": "flowchart_3",
+      "title": "数学建模论文流程图 3",
+      "source_pptx": "数学建模论文流程图3.pptx",
+      "path": "templates/01_math_modeling_flowcharts/flowchart_3",
+      "slides": 1,
+      "total_shapes": 73,
+      "items": [
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 73,
+          "has_cjk": false,
+          "assets": [],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "01_math_modeling_flowcharts",
+      "slug": "flowchart_4",
+      "title": "数学建模论文流程图 4",
+      "source_pptx": "数学建模论文流程图4.pptx",
+      "path": "templates/01_math_modeling_flowcharts/flowchart_4",
+      "slides": 40,
+      "total_shapes": 1719,
+      "items": [
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 40,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_001.tex",
+          "slide": 1
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 57,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_002.tex",
+          "slide": 2
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 43,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_003.tex",
+          "slide": 3
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 33,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_004.tex",
+          "slide": 4
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 61,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_005.tex",
+          "slide": 5
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 42,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_006.tex",
+          "slide": 6
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 40,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_007.tex",
+          "slide": 7
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 34,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_008.tex",
+          "slide": 8
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 58,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_009.tex",
+          "slide": 9
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 90,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_010.tex",
+          "slide": 10
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 49,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_011.tex",
+          "slide": 11
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 41,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_012.tex",
+          "slide": 12
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 20,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_013.tex",
+          "slide": 13
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 57,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_014.tex",
+          "slide": 14
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 34,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_015.tex",
+          "slide": 15
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 25,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_016.tex",
+          "slide": 16
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 52,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_017.tex",
+          "slide": 17
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 14,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_018.tex",
+          "slide": 18
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 29,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_019.tex",
+          "slide": 19
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 37,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_020.tex",
+          "slide": 20
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 66,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_021.tex",
+          "slide": 21
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 73,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_022.tex",
+          "slide": 22
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 46,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_023.tex",
+          "slide": 23
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 37,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_024.tex",
+          "slide": 24
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 30,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_025.tex",
+          "slide": 25
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 66,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_026.tex",
+          "slide": 26
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 49,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_027.tex",
+          "slide": 27
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 46,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_028.tex",
+          "slide": 28
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 10,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_029.tex",
+          "slide": 29
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 38,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_030.tex",
+          "slide": 30
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 45,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_031.tex",
+          "slide": 31
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 46,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_032.tex",
+          "slide": 32
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 76,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_033.tex",
+          "slide": 33
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 17,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_034.tex",
+          "slide": 34
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 34,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_035.tex",
+          "slide": 35
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 31,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_036.tex",
+          "slide": 36
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 37,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_037.tex",
+          "slide": 37
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 67,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_038.tex",
+          "slide": 38
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 29,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_039.tex",
+          "slide": 39
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 20,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_040.tex",
+          "slide": 40
+        }
+      ]
+    },
+    {
+      "category": "01_math_modeling_flowcharts",
+      "slug": "flowchart_5",
+      "title": "数学建模论文流程图 5",
+      "source_pptx": "数学建模论文流程图5.pptx",
+      "path": "templates/01_math_modeling_flowcharts/flowchart_5",
+      "slides": 1,
+      "total_shapes": 73,
+      "items": [
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 73,
+          "has_cjk": false,
+          "assets": [],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "01_math_modeling_flowcharts",
+      "slug": "flowchart_6",
+      "title": "数学建模论文流程图 6",
+      "source_pptx": "数学建模论文流程图6.pptx",
+      "path": "templates/01_math_modeling_flowcharts/flowchart_6",
+      "slides": 1,
+      "total_shapes": 73,
+      "items": [
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 73,
+          "has_cjk": false,
+          "assets": [],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "day82",
+      "title": "科研学习流程图 Day82",
+      "source_pptx": "Day82.pptx",
+      "path": "templates/02_research_roadmaps/day82",
+      "slides": 4,
+      "total_shapes": 342,
+      "items": [
+        {
+          "width_cm": 60.0,
+          "height_cm": 70.0,
+          "shape_count": 55,
+          "has_cjk": false,
+          "assets": [
+            "s001_img01.png",
+            "s001_img02.png",
+            "s001_img03.png",
+            "s001_img04.png"
+          ],
+          "file": "slide_001.tex",
+          "slide": 1
+        },
+        {
+          "width_cm": 60.0,
+          "height_cm": 70.0,
+          "shape_count": 36,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_002.tex",
+          "slide": 2
+        },
+        {
+          "width_cm": 60.0,
+          "height_cm": 70.0,
+          "shape_count": 69,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_003.tex",
+          "slide": 3
+        },
+        {
+          "width_cm": 60.0,
+          "height_cm": 70.0,
+          "shape_count": 182,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_004.tex",
+          "slide": 4
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "roadmap_20251107",
+      "title": "生物医学技术路线图模板 (2025-11-07)",
+      "source_pptx": "技术路线图模板-20251107.pptx",
+      "path": "templates/02_research_roadmaps/roadmap_20251107",
+      "slides": 1,
+      "total_shapes": 145,
+      "items": [
+        {
+          "width_cm": 19.05,
+          "height_cm": 25.4,
+          "shape_count": 145,
+          "has_cjk": true,
+          "assets": [
+            "s001_img01.png",
+            "s001_img02.png",
+            "s001_img03.png",
+            "s001_img04.png",
+            "s001_img05.png",
+            "s001_img06.png",
+            "s001_img07.png",
+            "s001_img08.png",
+            "s001_img09.png",
+            "s001_img10.png",
+            "s001_img11.png",
+            "s001_img12.png",
+            "s001_img13.png",
+            "s001_img14.png",
+            "s001_img15.png",
+            "s001_img16.png",
+            "s001_img17.png",
+            "s001_img18.png",
+            "s001_img19.png"
+          ],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "roadmap_collection",
+      "title": "技术路线图合集 (16页)",
+      "source_pptx": "技术路线图模板.pptx",
+      "path": "templates/02_research_roadmaps/roadmap_collection",
+      "slides": 16,
+      "total_shapes": 770,
+      "items": [
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 1,
+          "has_cjk": false,
+          "assets": [
+            "s001_img01.png"
+          ],
+          "file": "slide_001.tex",
+          "slide": 1
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 91,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_002.tex",
+          "slide": 2
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 1,
+          "has_cjk": false,
+          "assets": [
+            "s003_img01.png"
+          ],
+          "file": "slide_003.tex",
+          "slide": 3
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 49,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_004.tex",
+          "slide": 4
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 1,
+          "has_cjk": false,
+          "assets": [
+            "s005_img01.png"
+          ],
+          "file": "slide_005.tex",
+          "slide": 5
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 38,
+          "has_cjk": false,
+          "assets": [
+            "s006_img01.png",
+            "s006_img02.png"
+          ],
+          "file": "slide_006.tex",
+          "slide": 6
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 1,
+          "has_cjk": false,
+          "assets": [
+            "s007_img01.jpeg"
+          ],
+          "file": "slide_007.tex",
+          "slide": 7
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 41,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_008.tex",
+          "slide": 8
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 1,
+          "has_cjk": false,
+          "assets": [
+            "s009_img01.jpeg"
+          ],
+          "file": "slide_009.tex",
+          "slide": 9
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 38,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_010.tex",
+          "slide": 10
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 1,
+          "has_cjk": false,
+          "assets": [
+            "s011_img01.jpeg"
+          ],
+          "file": "slide_011.tex",
+          "slide": 11
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 64,
+          "has_cjk": false,
+          "assets": [
+            "s012_img01.png",
+            "s012_img02.png",
+            "s012_img03.png",
+            "s012_img04.png"
+          ],
+          "file": "slide_012.tex",
+          "slide": 12
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 35,
+          "has_cjk": false,
+          "assets": [
+            "s013_img01.png"
+          ],
+          "file": "slide_013.tex",
+          "slide": 13
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 121,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_014.tex",
+          "slide": 14
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 142,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_015.tex",
+          "slide": 15
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 145,
+          "has_cjk": true,
+          "assets": [
+            "s016_img01.png",
+            "s016_img02.png",
+            "s016_img03.png",
+            "s016_img04.png",
+            "s016_img05.png",
+            "s016_img06.png",
+            "s016_img07.png",
+            "s016_img08.png",
+            "s016_img09.png",
+            "s016_img10.png",
+            "s016_img11.png",
+            "s016_img12.png",
+            "s016_img13.png",
+            "s016_img14.png",
+            "s016_img15.png",
+            "s016_img16.png",
+            "s016_img17.png",
+            "s016_img18.png",
+            "s016_img19.png"
+          ],
+          "file": "slide_016.tex",
+          "slide": 16
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "template_20250921",
+      "title": "顶会论文框架流程图模板 (2025-09-21)",
+      "source_pptx": "模板20250921.pptx",
+      "path": "templates/02_research_roadmaps/template_20250921",
+      "slides": 1,
+      "total_shapes": 57,
+      "items": [
+        {
+          "width_cm": 60.0,
+          "height_cm": 90.0,
+          "shape_count": 57,
+          "has_cjk": false,
+          "assets": [
+            "s001_img01.png"
+          ],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "template_20250923",
+      "title": "科研流程图模板 (2025-09-23)",
+      "source_pptx": "模板20250923.pptx",
+      "path": "templates/02_research_roadmaps/template_20250923",
+      "slides": 1,
+      "total_shapes": 43,
+      "items": [
+        {
+          "width_cm": 60.0,
+          "height_cm": 90.0,
+          "shape_count": 43,
+          "has_cjk": false,
+          "assets": [
+            "s001_img01.png",
+            "s001_img02.png",
+            "s001_img03.png",
+            "s001_img04.png",
+            "s001_img05.png"
+          ],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "template_20250929",
+      "title": "科研流程图模板 (2025-09-29)",
+      "source_pptx": "模板202509297557175723943720155.pptx",
+      "path": "templates/02_research_roadmaps/template_20250929",
+      "slides": 2,
+      "total_shapes": 277,
+      "items": [
+        {
+          "width_cm": 60.0,
+          "height_cm": 90.0,
+          "shape_count": 272,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_001.tex",
+          "slide": 1
+        },
+        {
+          "width_cm": 60.0,
+          "height_cm": 90.0,
+          "shape_count": 5,
+          "has_cjk": false,
+          "assets": [
+            "s002_img01.png",
+            "s002_img02.png",
+            "s002_img03.png"
+          ],
+          "file": "slide_002.tex",
+          "slide": 2
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "template_20251010",
+      "title": "科研流程图模板 (2025-10-10)",
+      "source_pptx": "模板202510107559561187434103638.pptx",
+      "path": "templates/02_research_roadmaps/template_20251010",
+      "slides": 1,
+      "total_shapes": 91,
+      "items": [
+        {
+          "width_cm": 60.0,
+          "height_cm": 90.0,
+          "shape_count": 91,
+          "has_cjk": false,
+          "assets": [
+            "s001_img01.png"
+          ],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "template_20251016",
+      "title": "科研流程图模板 (2025-10-16)",
+      "source_pptx": "模板202510167561723995519907864.pptx",
+      "path": "templates/02_research_roadmaps/template_20251016",
+      "slides": 1,
+      "total_shapes": 33,
+      "items": [
+        {
+          "width_cm": 60.0,
+          "height_cm": 90.0,
+          "shape_count": 33,
+          "has_cjk": false,
+          "assets": [
+            "s001_img01.png"
+          ],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "template_20251021",
+      "title": "科研流程图模板 (2025-10-21)",
+      "source_pptx": "模板202510217563526700671299777.pptx",
+      "path": "templates/02_research_roadmaps/template_20251021",
+      "slides": 2,
+      "total_shapes": 141,
+      "items": [
+        {
+          "width_cm": 60.0,
+          "height_cm": 90.0,
+          "shape_count": 139,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_001.tex",
+          "slide": 1
+        },
+        {
+          "width_cm": 60.0,
+          "height_cm": 90.0,
+          "shape_count": 2,
+          "has_cjk": false,
+          "assets": [
+            "s002_img01.png",
+            "s002_img02.png"
+          ],
+          "file": "slide_002.tex",
+          "slide": 2
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "template_20251027",
+      "title": "科研流程图模板 (2025-10-27)",
+      "source_pptx": "模板202510277565701410119421420.pptx",
+      "path": "templates/02_research_roadmaps/template_20251027",
+      "slides": 1,
+      "total_shapes": 28,
+      "items": [
+        {
+          "width_cm": 60.0,
+          "height_cm": 90.0,
+          "shape_count": 28,
+          "has_cjk": false,
+          "assets": [],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "template_20251107",
+      "title": "科研流程图模板 (2025-11-07)",
+      "source_pptx": "模板202511077569916284864163395.pptx",
+      "path": "templates/02_research_roadmaps/template_20251107",
+      "slides": 1,
+      "total_shapes": 35,
+      "items": [
+        {
+          "width_cm": 60.0,
+          "height_cm": 90.0,
+          "shape_count": 35,
+          "has_cjk": false,
+          "assets": [
+            "s001_img01.png"
+          ],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "template_20251112",
+      "title": "科研流程图模板 (2025-11-12)",
+      "source_pptx": "模板20251112.pptx",
+      "path": "templates/02_research_roadmaps/template_20251112",
+      "slides": 1,
+      "total_shapes": 345,
+      "items": [
+        {
+          "width_cm": 50.0,
+          "height_cm": 80.0,
+          "shape_count": 345,
+          "has_cjk": false,
+          "assets": [
+            "s001_img01.png"
+          ],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "template_20251119",
+      "title": "科研流程图模板 (2025-11-19)",
+      "source_pptx": "模板20251119.pptx",
+      "path": "templates/02_research_roadmaps/template_20251119",
+      "slides": 2,
+      "total_shapes": 181,
+      "items": [
+        {
+          "width_cm": 50.0,
+          "height_cm": 80.0,
+          "shape_count": 179,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_001.tex",
+          "slide": 1
+        },
+        {
+          "width_cm": 50.0,
+          "height_cm": 80.0,
+          "shape_count": 2,
+          "has_cjk": false,
+          "assets": [
+            "s002_img01.png",
+            "s002_img02.png"
+          ],
+          "file": "slide_002.tex",
+          "slide": 2
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "template_20251126",
+      "title": "科研流程图模板 (2025-11-26)",
+      "source_pptx": "模板20251126.pptx",
+      "path": "templates/02_research_roadmaps/template_20251126",
+      "slides": 1,
+      "total_shapes": 131,
+      "items": [
+        {
+          "width_cm": 50.0,
+          "height_cm": 80.0,
+          "shape_count": 131,
+          "has_cjk": true,
+          "assets": [
+            "s001_img01.png"
+          ],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "template_20251206",
+      "title": "科研流程图模板 (2025-12-06)",
+      "source_pptx": "模板20251206.pptx",
+      "path": "templates/02_research_roadmaps/template_20251206",
+      "slides": 1,
+      "total_shapes": 94,
+      "items": [
+        {
+          "width_cm": 50.0,
+          "height_cm": 80.0,
+          "shape_count": 94,
+          "has_cjk": false,
+          "assets": [
+            "s001_img01.png"
+          ],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "02_research_roadmaps",
+      "slug": "template_20251212",
+      "title": "科研流程图模板 (2025-12-12)",
+      "source_pptx": "模板20251212.pptx",
+      "path": "templates/02_research_roadmaps/template_20251212",
+      "slides": 1,
+      "total_shapes": 121,
+      "items": [
+        {
+          "width_cm": 50.0,
+          "height_cm": 80.0,
+          "shape_count": 121,
+          "has_cjk": false,
+          "assets": [
+            "s001_img01.png"
+          ],
+          "file": "template.tex",
+          "slide": 1
+        }
+      ]
+    },
+    {
+      "category": "03_scientific_assets_452",
+      "slug": "ppt_3d_drawing",
+      "title": "PPT 3D 科研绘图实例 (12页)",
+      "source_pptx": "ppt3d绘图（12页）.pptx",
+      "path": "templates/03_scientific_assets_452/ppt_3d_drawing",
+      "slides": 12,
+      "total_shapes": 2628,
+      "items": [
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 30,
+          "has_cjk": true,
+          "assets": [
+            "s001_img01.png",
+            "s001_img02.png"
+          ],
+          "file": "slide_001.tex",
+          "slide": 1
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 364,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_002.tex",
+          "slide": 2
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 85,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_003.tex",
+          "slide": 3
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 774,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_004.tex",
+          "slide": 4
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 131,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_005.tex",
+          "slide": 5
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 83,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_006.tex",
+          "slide": 6
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 117,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_007.tex",
+          "slide": 7
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 520,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_008.tex",
+          "slide": 8
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 24,
+          "has_cjk": true,
+          "assets": [
+            "s009_img01.jpeg"
+          ],
+          "file": "slide_009.tex",
+          "slide": 9
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 338,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_010.tex",
+          "slide": 10
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 73,
+          "has_cjk": true,
+          "assets": [
+            "s011_img01.png",
+            "s011_img02.png"
+          ],
+          "file": "slide_011.tex",
+          "slide": 11
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 19.05,
+          "shape_count": 89,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_012.tex",
+          "slide": 12
+        }
+      ]
+    },
+    {
+      "category": "03_scientific_assets_452",
+      "slug": "ppt_materials_410",
+      "title": "科研绘图矢量素材大全 (410页)",
+      "source_pptx": "ppt素材（410页）.pptx",
+      "path": "templates/03_scientific_assets_452/ppt_materials_410",
+      "slides": 410,
+      "total_shapes": 16138,
+      "items": [
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 8,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_001.tex",
+          "slide": 1
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 9,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_002.tex",
+          "slide": 2
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 19,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_003.tex",
+          "slide": 3
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 18,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_004.tex",
+          "slide": 4
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 27,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_005.tex",
+          "slide": 5
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 183,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_006.tex",
+          "slide": 6
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 12,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_007.tex",
+          "slide": 7
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 13,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_008.tex",
+          "slide": 8
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 31,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_009.tex",
+          "slide": 9
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 23,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_010.tex",
+          "slide": 10
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 55,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_011.tex",
+          "slide": 11
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 63,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_012.tex",
+          "slide": 12
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_013.tex",
+          "slide": 13
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 8,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_014.tex",
+          "slide": 14
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 18,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_015.tex",
+          "slide": 15
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_016.tex",
+          "slide": 16
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 8,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_017.tex",
+          "slide": 17
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 21,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_018.tex",
+          "slide": 18
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_019.tex",
+          "slide": 19
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 13,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_020.tex",
+          "slide": 20
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 22,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_021.tex",
+          "slide": 21
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 22,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_022.tex",
+          "slide": 22
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 9,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_023.tex",
+          "slide": 23
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_024.tex",
+          "slide": 24
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_025.tex",
+          "slide": 25
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 517,
+          "has_cjk": true,
+          "assets": [
+            "s026_img01.png"
+          ],
+          "file": "slide_026.tex",
+          "slide": 26
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_027.tex",
+          "slide": 27
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_028.tex",
+          "slide": 28
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_029.tex",
+          "slide": 29
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 37,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_030.tex",
+          "slide": 30
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 105,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_031.tex",
+          "slide": 31
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_032.tex",
+          "slide": 32
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 28,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_033.tex",
+          "slide": 33
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 16,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_034.tex",
+          "slide": 34
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 16,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_035.tex",
+          "slide": 35
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 15,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_036.tex",
+          "slide": 36
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_037.tex",
+          "slide": 37
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 23,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_038.tex",
+          "slide": 38
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 10,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_039.tex",
+          "slide": 39
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 8,
+          "has_cjk": true,
+          "assets": [
+            "s040_img01.png"
+          ],
+          "file": "slide_040.tex",
+          "slide": 40
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 13,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_041.tex",
+          "slide": 41
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 30,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_042.tex",
+          "slide": 42
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 8,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_043.tex",
+          "slide": 43
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_044.tex",
+          "slide": 44
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 9,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_045.tex",
+          "slide": 45
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 17,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_046.tex",
+          "slide": 46
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 7,
+          "has_cjk": true,
+          "assets": [
+            "s047_img01.png"
+          ],
+          "file": "slide_047.tex",
+          "slide": 47
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 25,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_048.tex",
+          "slide": 48
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 40,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_049.tex",
+          "slide": 49
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 37,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_050.tex",
+          "slide": 50
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 18,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_051.tex",
+          "slide": 51
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 60,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_052.tex",
+          "slide": 52
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_053.tex",
+          "slide": 53
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_054.tex",
+          "slide": 54
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_055.tex",
+          "slide": 55
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 10,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_056.tex",
+          "slide": 56
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_057.tex",
+          "slide": 57
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_058.tex",
+          "slide": 58
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_059.tex",
+          "slide": 59
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_060.tex",
+          "slide": 60
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_061.tex",
+          "slide": 61
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 151,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_062.tex",
+          "slide": 62
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 52,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_063.tex",
+          "slide": 63
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_064.tex",
+          "slide": 64
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_065.tex",
+          "slide": 65
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_066.tex",
+          "slide": 66
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 30,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_067.tex",
+          "slide": 67
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_068.tex",
+          "slide": 68
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_069.tex",
+          "slide": 69
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [
+            "s070_img01.png"
+          ],
+          "file": "slide_070.tex",
+          "slide": 70
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [
+            "s071_img01.png"
+          ],
+          "file": "slide_071.tex",
+          "slide": 71
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_072.tex",
+          "slide": 72
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 67,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_073.tex",
+          "slide": 73
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_074.tex",
+          "slide": 74
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_075.tex",
+          "slide": 75
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_076.tex",
+          "slide": 76
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 10,
+          "has_cjk": true,
+          "assets": [
+            "s077_img01.png"
+          ],
+          "file": "slide_077.tex",
+          "slide": 77
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [
+            "s078_img01.png"
+          ],
+          "file": "slide_078.tex",
+          "slide": 78
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 10,
+          "has_cjk": true,
+          "assets": [
+            "s079_img01.png"
+          ],
+          "file": "slide_079.tex",
+          "slide": 79
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 22,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_080.tex",
+          "slide": 80
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 24,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_081.tex",
+          "slide": 81
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 11,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_082.tex",
+          "slide": 82
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_083.tex",
+          "slide": 83
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_084.tex",
+          "slide": 84
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_085.tex",
+          "slide": 85
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_086.tex",
+          "slide": 86
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_087.tex",
+          "slide": 87
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_088.tex",
+          "slide": 88
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_089.tex",
+          "slide": 89
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_090.tex",
+          "slide": 90
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_091.tex",
+          "slide": 91
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 24,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_092.tex",
+          "slide": 92
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 24,
+          "has_cjk": true,
+          "assets": [
+            "s093_img01.png",
+            "s093_img02.png"
+          ],
+          "file": "slide_093.tex",
+          "slide": 93
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 25,
+          "has_cjk": true,
+          "assets": [
+            "s094_img01.png",
+            "s094_img02.png"
+          ],
+          "file": "slide_094.tex",
+          "slide": 94
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 52,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_095.tex",
+          "slide": 95
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 53,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_096.tex",
+          "slide": 96
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 12,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_097.tex",
+          "slide": 97
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 11,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_098.tex",
+          "slide": 98
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 11,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_099.tex",
+          "slide": 99
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 11,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_100.tex",
+          "slide": 100
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 11,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_101.tex",
+          "slide": 101
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 17,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_102.tex",
+          "slide": 102
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 7,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_103.tex",
+          "slide": 103
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 16,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_104.tex",
+          "slide": 104
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 18,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_105.tex",
+          "slide": 105
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 19,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_106.tex",
+          "slide": 106
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_107.tex",
+          "slide": 107
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_108.tex",
+          "slide": 108
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_109.tex",
+          "slide": 109
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 19,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_110.tex",
+          "slide": 110
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 20,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_111.tex",
+          "slide": 111
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 28,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_112.tex",
+          "slide": 112
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 30,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_113.tex",
+          "slide": 113
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_114.tex",
+          "slide": 114
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_115.tex",
+          "slide": 115
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 11,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_116.tex",
+          "slide": 116
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_117.tex",
+          "slide": 117
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_118.tex",
+          "slide": 118
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 17,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_119.tex",
+          "slide": 119
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_120.tex",
+          "slide": 120
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_121.tex",
+          "slide": 121
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_122.tex",
+          "slide": 122
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_123.tex",
+          "slide": 123
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_124.tex",
+          "slide": 124
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_125.tex",
+          "slide": 125
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_126.tex",
+          "slide": 126
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_127.tex",
+          "slide": 127
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_128.tex",
+          "slide": 128
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_129.tex",
+          "slide": 129
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_130.tex",
+          "slide": 130
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_131.tex",
+          "slide": 131
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_132.tex",
+          "slide": 132
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_133.tex",
+          "slide": 133
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_134.tex",
+          "slide": 134
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 19,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_135.tex",
+          "slide": 135
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 27,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_136.tex",
+          "slide": 136
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_137.tex",
+          "slide": 137
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_138.tex",
+          "slide": 138
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 7,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_139.tex",
+          "slide": 139
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 16,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_140.tex",
+          "slide": 140
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 22,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_141.tex",
+          "slide": 141
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_142.tex",
+          "slide": 142
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 12,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_143.tex",
+          "slide": 143
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 10,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_144.tex",
+          "slide": 144
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 16,
+          "has_cjk": true,
+          "assets": [
+            "s145_img01.png",
+            "s145_img02.png"
+          ],
+          "file": "slide_145.tex",
+          "slide": 145
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 11,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_146.tex",
+          "slide": 146
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 38,
+          "has_cjk": true,
+          "assets": [
+            "s147_img01.png",
+            "s147_img02.png",
+            "s147_img03.png"
+          ],
+          "file": "slide_147.tex",
+          "slide": 147
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 25,
+          "has_cjk": true,
+          "assets": [
+            "s148_img01.png",
+            "s148_img02.png"
+          ],
+          "file": "slide_148.tex",
+          "slide": 148
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 36,
+          "has_cjk": true,
+          "assets": [
+            "s149_img01.png",
+            "s149_img02.png",
+            "s149_img03.png",
+            "s149_img04.png",
+            "s149_img05.png",
+            "s149_img06.png",
+            "s149_img07.png",
+            "s149_img08.png",
+            "s149_img09.png",
+            "s149_img10.png",
+            "s149_img11.png",
+            "s149_img12.png",
+            "s149_img13.png",
+            "s149_img14.png",
+            "s149_img15.png",
+            "s149_img16.png",
+            "s149_img17.png",
+            "s149_img18.png",
+            "s149_img19.png",
+            "s149_img20.png",
+            "s149_img21.png",
+            "s149_img22.png",
+            "s149_img23.png"
+          ],
+          "file": "slide_149.tex",
+          "slide": 149
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 13,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_150.tex",
+          "slide": 150
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 10,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_151.tex",
+          "slide": 151
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 106,
+          "has_cjk": true,
+          "assets": [
+            "s152_img01.png"
+          ],
+          "file": "slide_152.tex",
+          "slide": 152
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 34,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_153.tex",
+          "slide": 153
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 18,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_154.tex",
+          "slide": 154
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 24,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_155.tex",
+          "slide": 155
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 27,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_156.tex",
+          "slide": 156
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 36,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_157.tex",
+          "slide": 157
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 15,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_158.tex",
+          "slide": 158
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 13,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_159.tex",
+          "slide": 159
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 32,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_160.tex",
+          "slide": 160
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 54,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_161.tex",
+          "slide": 161
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 81,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_162.tex",
+          "slide": 162
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 15,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_163.tex",
+          "slide": 163
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 14,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_164.tex",
+          "slide": 164
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 24,
+          "has_cjk": true,
+          "assets": [
+            "s165_img01.png",
+            "s165_img02.png"
+          ],
+          "file": "slide_165.tex",
+          "slide": 165
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 12,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_166.tex",
+          "slide": 166
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 38,
+          "has_cjk": true,
+          "assets": [
+            "s167_img01.png",
+            "s167_img02.png"
+          ],
+          "file": "slide_167.tex",
+          "slide": 167
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_168.tex",
+          "slide": 168
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 22,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_169.tex",
+          "slide": 169
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_170.tex",
+          "slide": 170
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_171.tex",
+          "slide": 171
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_172.tex",
+          "slide": 172
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_173.tex",
+          "slide": 173
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_174.tex",
+          "slide": 174
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 22,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_175.tex",
+          "slide": 175
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 12,
+          "has_cjk": true,
+          "assets": [
+            "s176_img01.png"
+          ],
+          "file": "slide_176.tex",
+          "slide": 176
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 12,
+          "has_cjk": true,
+          "assets": [
+            "s177_img01.png"
+          ],
+          "file": "slide_177.tex",
+          "slide": 177
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 41,
+          "has_cjk": true,
+          "assets": [
+            "s178_img01.png"
+          ],
+          "file": "slide_178.tex",
+          "slide": 178
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 8,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_179.tex",
+          "slide": 179
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_180.tex",
+          "slide": 180
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 121,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_181.tex",
+          "slide": 181
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 681,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_182.tex",
+          "slide": 182
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 76,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_183.tex",
+          "slide": 183
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 128,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_184.tex",
+          "slide": 184
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 69,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_185.tex",
+          "slide": 185
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 14,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_186.tex",
+          "slide": 186
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 43,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_187.tex",
+          "slide": 187
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_188.tex",
+          "slide": 188
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_189.tex",
+          "slide": 189
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 7,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_190.tex",
+          "slide": 190
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [
+            "s191_img01.png"
+          ],
+          "file": "slide_191.tex",
+          "slide": 191
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_192.tex",
+          "slide": 192
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_193.tex",
+          "slide": 193
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_194.tex",
+          "slide": 194
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_195.tex",
+          "slide": 195
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_196.tex",
+          "slide": 196
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_197.tex",
+          "slide": 197
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_198.tex",
+          "slide": 198
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 12,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_199.tex",
+          "slide": 199
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 7,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_200.tex",
+          "slide": 200
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_201.tex",
+          "slide": 201
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 24,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_202.tex",
+          "slide": 202
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 197,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_203.tex",
+          "slide": 203
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 486,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_204.tex",
+          "slide": 204
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 15,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_205.tex",
+          "slide": 205
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 56,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_206.tex",
+          "slide": 206
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 56,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_207.tex",
+          "slide": 207
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_208.tex",
+          "slide": 208
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_209.tex",
+          "slide": 209
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_210.tex",
+          "slide": 210
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_211.tex",
+          "slide": 211
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_212.tex",
+          "slide": 212
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [
+            "s213_img01.png"
+          ],
+          "file": "slide_213.tex",
+          "slide": 213
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_214.tex",
+          "slide": 214
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_215.tex",
+          "slide": 215
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 35,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_216.tex",
+          "slide": 216
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 35,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_217.tex",
+          "slide": 217
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 82,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_218.tex",
+          "slide": 218
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_219.tex",
+          "slide": 219
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 7,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_220.tex",
+          "slide": 220
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [
+            "s221_img01.png"
+          ],
+          "file": "slide_221.tex",
+          "slide": 221
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 48,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_222.tex",
+          "slide": 222
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 103,
+          "has_cjk": true,
+          "assets": [
+            "s223_img01.png",
+            "s223_img02.png",
+            "s223_img03.png",
+            "s223_img04.png",
+            "s223_img05.png",
+            "s223_img06.png",
+            "s223_img07.png",
+            "s223_img08.png",
+            "s223_img09.png",
+            "s223_img10.png",
+            "s223_img11.png",
+            "s223_img12.png",
+            "s223_img13.png",
+            "s223_img14.png",
+            "s223_img15.png",
+            "s223_img16.png",
+            "s223_img17.png",
+            "s223_img18.png",
+            "s223_img19.png",
+            "s223_img20.png",
+            "s223_img21.png",
+            "s223_img22.png",
+            "s223_img23.png",
+            "s223_img24.png"
+          ],
+          "file": "slide_223.tex",
+          "slide": 223
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 25,
+          "has_cjk": true,
+          "assets": [
+            "s224_img01.png",
+            "s224_img02.png",
+            "s224_img03.png",
+            "s224_img04.png",
+            "s224_img05.png",
+            "s224_img06.png",
+            "s224_img07.png",
+            "s224_img08.png",
+            "s224_img09.png",
+            "s224_img10.png"
+          ],
+          "file": "slide_224.tex",
+          "slide": 224
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 9,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_225.tex",
+          "slide": 225
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 1101,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_226.tex",
+          "slide": 226
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_227.tex",
+          "slide": 227
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_228.tex",
+          "slide": 228
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 42,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_229.tex",
+          "slide": 229
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_230.tex",
+          "slide": 230
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 38,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_231.tex",
+          "slide": 231
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [
+            "s232_img01.png"
+          ],
+          "file": "slide_232.tex",
+          "slide": 232
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 240,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_233.tex",
+          "slide": 233
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_234.tex",
+          "slide": 234
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_235.tex",
+          "slide": 235
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_236.tex",
+          "slide": 236
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 8,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_237.tex",
+          "slide": 237
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 8,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_238.tex",
+          "slide": 238
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 8,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_239.tex",
+          "slide": 239
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 8,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_240.tex",
+          "slide": 240
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 7,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_241.tex",
+          "slide": 241
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 24,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_242.tex",
+          "slide": 242
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 21,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_243.tex",
+          "slide": 243
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 11,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_244.tex",
+          "slide": 244
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 28,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_245.tex",
+          "slide": 245
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_246.tex",
+          "slide": 246
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_247.tex",
+          "slide": 247
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_248.tex",
+          "slide": 248
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_249.tex",
+          "slide": 249
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_250.tex",
+          "slide": 250
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_251.tex",
+          "slide": 251
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_252.tex",
+          "slide": 252
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_253.tex",
+          "slide": 253
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_254.tex",
+          "slide": 254
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_255.tex",
+          "slide": 255
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 7,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_256.tex",
+          "slide": 256
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_257.tex",
+          "slide": 257
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_258.tex",
+          "slide": 258
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_259.tex",
+          "slide": 259
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 13,
+          "has_cjk": true,
+          "assets": [
+            "s260_img01.png",
+            "s260_img02.png"
+          ],
+          "file": "slide_260.tex",
+          "slide": 260
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 13,
+          "has_cjk": true,
+          "assets": [
+            "s261_img01.png",
+            "s261_img02.png"
+          ],
+          "file": "slide_261.tex",
+          "slide": 261
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 45,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_262.tex",
+          "slide": 262
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 182,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_263.tex",
+          "slide": 263
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 21,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_264.tex",
+          "slide": 264
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 24,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_265.tex",
+          "slide": 265
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 35,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_266.tex",
+          "slide": 266
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 9,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_267.tex",
+          "slide": 267
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_268.tex",
+          "slide": 268
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 9,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_269.tex",
+          "slide": 269
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [
+            "s270_img01.png"
+          ],
+          "file": "slide_270.tex",
+          "slide": 270
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_271.tex",
+          "slide": 271
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_272.tex",
+          "slide": 272
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_273.tex",
+          "slide": 273
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [
+            "s274_img01.png"
+          ],
+          "file": "slide_274.tex",
+          "slide": 274
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [
+            "s275_img01.png"
+          ],
+          "file": "slide_275.tex",
+          "slide": 275
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 181,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_276.tex",
+          "slide": 276
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 8,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_277.tex",
+          "slide": 277
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_278.tex",
+          "slide": 278
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_279.tex",
+          "slide": 279
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_280.tex",
+          "slide": 280
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 7,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_281.tex",
+          "slide": 281
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 7,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_282.tex",
+          "slide": 282
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 11,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_283.tex",
+          "slide": 283
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 9,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_284.tex",
+          "slide": 284
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 13,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_285.tex",
+          "slide": 285
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_286.tex",
+          "slide": 286
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_287.tex",
+          "slide": 287
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_288.tex",
+          "slide": 288
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 12,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_289.tex",
+          "slide": 289
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 7,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_290.tex",
+          "slide": 290
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 12,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_291.tex",
+          "slide": 291
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_292.tex",
+          "slide": 292
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [
+            "s293_img01.png"
+          ],
+          "file": "slide_293.tex",
+          "slide": 293
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [
+            "s294_img01.png"
+          ],
+          "file": "slide_294.tex",
+          "slide": 294
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [
+            "s295_img01.png"
+          ],
+          "file": "slide_295.tex",
+          "slide": 295
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 10,
+          "has_cjk": true,
+          "assets": [
+            "s296_img01.png",
+            "s296_img02.png"
+          ],
+          "file": "slide_296.tex",
+          "slide": 296
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_297.tex",
+          "slide": 297
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_298.tex",
+          "slide": 298
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_299.tex",
+          "slide": 299
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_300.tex",
+          "slide": 300
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_301.tex",
+          "slide": 301
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_302.tex",
+          "slide": 302
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 122,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_303.tex",
+          "slide": 303
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 213,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_304.tex",
+          "slide": 304
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 62,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_305.tex",
+          "slide": 305
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 59,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_306.tex",
+          "slide": 306
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 48,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_307.tex",
+          "slide": 307
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 423,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_308.tex",
+          "slide": 308
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_309.tex",
+          "slide": 309
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 20,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_310.tex",
+          "slide": 310
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 1,
+          "has_cjk": false,
+          "assets": [
+            "s311_img01.png"
+          ],
+          "file": "slide_311.tex",
+          "slide": 311
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_312.tex",
+          "slide": 312
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_313.tex",
+          "slide": 313
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_314.tex",
+          "slide": 314
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_315.tex",
+          "slide": 315
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_316.tex",
+          "slide": 316
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 23,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_317.tex",
+          "slide": 317
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 1,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_318.tex",
+          "slide": 318
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 33,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_319.tex",
+          "slide": 319
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 363,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_320.tex",
+          "slide": 320
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 25,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_321.tex",
+          "slide": 321
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 1,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_322.tex",
+          "slide": 322
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 22,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_323.tex",
+          "slide": 323
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_324.tex",
+          "slide": 324
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 8,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_325.tex",
+          "slide": 325
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 4,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_326.tex",
+          "slide": 326
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 9,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_327.tex",
+          "slide": 327
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 25,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_328.tex",
+          "slide": 328
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 25,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_329.tex",
+          "slide": 329
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 2,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_330.tex",
+          "slide": 330
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 1,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_331.tex",
+          "slide": 331
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_332.tex",
+          "slide": 332
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 9,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_333.tex",
+          "slide": 333
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 18,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_334.tex",
+          "slide": 334
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 11,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_335.tex",
+          "slide": 335
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 7,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_336.tex",
+          "slide": 336
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 39,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_337.tex",
+          "slide": 337
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 33,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_338.tex",
+          "slide": 338
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_339.tex",
+          "slide": 339
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 55,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_340.tex",
+          "slide": 340
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 72,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_341.tex",
+          "slide": 341
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 610,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_342.tex",
+          "slide": 342
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_343.tex",
+          "slide": 343
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 31,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_344.tex",
+          "slide": 344
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 73,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_345.tex",
+          "slide": 345
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 83,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_346.tex",
+          "slide": 346
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 9,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_347.tex",
+          "slide": 347
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 9,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_348.tex",
+          "slide": 348
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 18,
+          "has_cjk": false,
+          "assets": [
+            "s349_img01.png"
+          ],
+          "file": "slide_349.tex",
+          "slide": 349
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 10,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_350.tex",
+          "slide": 350
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 10,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_351.tex",
+          "slide": 351
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 91,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_352.tex",
+          "slide": 352
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 8,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_353.tex",
+          "slide": 353
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_354.tex",
+          "slide": 354
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 173,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_355.tex",
+          "slide": 355
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 63,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_356.tex",
+          "slide": 356
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 1,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_357.tex",
+          "slide": 357
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 421,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_358.tex",
+          "slide": 358
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 58,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_359.tex",
+          "slide": 359
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 64,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_360.tex",
+          "slide": 360
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 124,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_361.tex",
+          "slide": 361
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 31,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_362.tex",
+          "slide": 362
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 132,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_363.tex",
+          "slide": 363
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 39,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_364.tex",
+          "slide": 364
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 88,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_365.tex",
+          "slide": 365
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 50,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_366.tex",
+          "slide": 366
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 15,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_367.tex",
+          "slide": 367
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_368.tex",
+          "slide": 368
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 5,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_369.tex",
+          "slide": 369
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 29,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_370.tex",
+          "slide": 370
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 102,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_371.tex",
+          "slide": 371
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 102,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_372.tex",
+          "slide": 372
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 29,
+          "has_cjk": false,
+          "assets": [
+            "s373_img01.png",
+            "s373_img02.png",
+            "s373_img03.png"
+          ],
+          "file": "slide_373.tex",
+          "slide": 373
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 276,
+          "has_cjk": false,
+          "assets": [
+            "s374_img01.png",
+            "s374_img02.png"
+          ],
+          "file": "slide_374.tex",
+          "slide": 374
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 737,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_375.tex",
+          "slide": 375
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": false,
+          "assets": [
+            "s376_img01.png",
+            "s376_img02.png",
+            "s376_img03.png"
+          ],
+          "file": "slide_376.tex",
+          "slide": 376
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 17,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_377.tex",
+          "slide": 377
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 110,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_378.tex",
+          "slide": 378
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": false,
+          "assets": [
+            "s379_img01.png",
+            "s379_img02.png",
+            "s379_img03.png"
+          ],
+          "file": "slide_379.tex",
+          "slide": 379
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 13,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_380.tex",
+          "slide": 380
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 204,
+          "has_cjk": false,
+          "assets": [
+            "s381_img01.png",
+            "s381_img02.png",
+            "s381_img03.png"
+          ],
+          "file": "slide_381.tex",
+          "slide": 381
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 3,
+          "has_cjk": false,
+          "assets": [
+            "s382_img01.png",
+            "s382_img02.png",
+            "s382_img03.png"
+          ],
+          "file": "slide_382.tex",
+          "slide": 382
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 54,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_383.tex",
+          "slide": 383
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 69,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_384.tex",
+          "slide": 384
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 54,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_385.tex",
+          "slide": 385
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 12,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_386.tex",
+          "slide": 386
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 100,
+          "has_cjk": false,
+          "assets": [
+            "s387_img01.png"
+          ],
+          "file": "slide_387.tex",
+          "slide": 387
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 10,
+          "has_cjk": false,
+          "assets": [
+            "s388_img01.png",
+            "s388_img02.png",
+            "s388_img03.png",
+            "s388_img04.png",
+            "s388_img05.png",
+            "s388_img06.png",
+            "s388_img07.png",
+            "s388_img08.png",
+            "s388_img09.png",
+            "s388_img10.png"
+          ],
+          "file": "slide_388.tex",
+          "slide": 388
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 306,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_389.tex",
+          "slide": 389
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 6,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_390.tex",
+          "slide": 390
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 11,
+          "has_cjk": false,
+          "assets": [
+            "s391_img01.png",
+            "s391_img02.png"
+          ],
+          "file": "slide_391.tex",
+          "slide": 391
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 7,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_392.tex",
+          "slide": 392
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 215,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_393.tex",
+          "slide": 393
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 216,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_394.tex",
+          "slide": 394
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 216,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_395.tex",
+          "slide": 395
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 216,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_396.tex",
+          "slide": 396
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 216,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_397.tex",
+          "slide": 397
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 16,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_398.tex",
+          "slide": 398
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 14,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_399.tex",
+          "slide": 399
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 28,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_400.tex",
+          "slide": 400
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 86,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_401.tex",
+          "slide": 401
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 29,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_402.tex",
+          "slide": 402
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 20,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_403.tex",
+          "slide": 403
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 9,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_404.tex",
+          "slide": 404
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 30,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_405.tex",
+          "slide": 405
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 21,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_406.tex",
+          "slide": 406
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 29,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_407.tex",
+          "slide": 407
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 29,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_408.tex",
+          "slide": 408
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 14,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_409.tex",
+          "slide": 409
+        },
+        {
+          "width_cm": 33.87,
+          "height_cm": 30.0,
+          "shape_count": 64,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_410.tex",
+          "slide": 410
+        }
+      ]
+    },
+    {
+      "category": "03_scientific_assets_452",
+      "slug": "updates_30",
+      "title": "科研绘图更新合集 (30页)",
+      "source_pptx": "更新内容（30页）.pptx",
+      "path": "templates/03_scientific_assets_452/updates_30",
+      "slides": 30,
+      "total_shapes": 2438,
+      "items": [
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 16,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_001.tex",
+          "slide": 1
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 61,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_002.tex",
+          "slide": 2
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 16,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_003.tex",
+          "slide": 3
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 10,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_004.tex",
+          "slide": 4
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 26,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_005.tex",
+          "slide": 5
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 19,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_006.tex",
+          "slide": 6
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 25,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_007.tex",
+          "slide": 7
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 52,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_008.tex",
+          "slide": 8
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 13,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_009.tex",
+          "slide": 9
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 68,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_010.tex",
+          "slide": 10
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 38,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_011.tex",
+          "slide": 11
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 16,
+          "has_cjk": true,
+          "assets": [
+            "s012_img01.png"
+          ],
+          "file": "slide_012.tex",
+          "slide": 12
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 12,
+          "has_cjk": true,
+          "assets": [
+            "s013_img01.png"
+          ],
+          "file": "slide_013.tex",
+          "slide": 13
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 21,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_014.tex",
+          "slide": 14
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 22,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_015.tex",
+          "slide": 15
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 12,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_016.tex",
+          "slide": 16
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 18,
+          "has_cjk": false,
+          "assets": [],
+          "file": "slide_017.tex",
+          "slide": 17
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 16,
+          "has_cjk": false,
+          "assets": [
+            "s018_img01.png"
+          ],
+          "file": "slide_018.tex",
+          "slide": 18
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 16,
+          "has_cjk": false,
+          "assets": [
+            "s019_img01.png"
+          ],
+          "file": "slide_019.tex",
+          "slide": 19
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 2,
+          "has_cjk": false,
+          "assets": [
+            "s020_img01.png",
+            "s020_img02.png"
+          ],
+          "file": "slide_020.tex",
+          "slide": 20
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 14,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_021.tex",
+          "slide": 21
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 388,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_022.tex",
+          "slide": 22
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 58,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_023.tex",
+          "slide": 23
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 49,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_024.tex",
+          "slide": 24
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 78,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_025.tex",
+          "slide": 25
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 265,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_026.tex",
+          "slide": 26
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 406,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_027.tex",
+          "slide": 27
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 267,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_028.tex",
+          "slide": 28
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 21,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_029.tex",
+          "slide": 29
+        },
+        {
+          "width_cm": 25.4,
+          "height_cm": 19.05,
+          "shape_count": 413,
+          "has_cjk": true,
+          "assets": [],
+          "file": "slide_030.tex",
+          "slide": 30
+        }
+      ]
+    }
+  ]
+}

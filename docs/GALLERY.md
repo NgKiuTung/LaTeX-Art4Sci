@@ -1,0 +1,32 @@
+# 模板图库 / Gallery
+
+每个模板均提供源码、PDF 和 PNG 预览。大型集合按每页 50 个模板分页。
+
+| 集合 | 模板数 | 预览 |
+| --- | ---: | --- |
+| [数学建模论文流程图 0](gallery/01_math_modeling_flowcharts__flowchart_0.md) | 22 | [<img src="../previews/01_math_modeling_flowcharts/flowchart_0/slide_001.png" width="260" alt="flowchart_0">](gallery/01_math_modeling_flowcharts__flowchart_0.md) |
+| [数学建模论文流程图 1](gallery/01_math_modeling_flowcharts__flowchart_1.md) | 1 | [<img src="../previews/01_math_modeling_flowcharts/flowchart_1/template.png" width="260" alt="flowchart_1">](gallery/01_math_modeling_flowcharts__flowchart_1.md) |
+| [数学建模论文流程图 2](gallery/01_math_modeling_flowcharts__flowchart_2.md) | 10 | [<img src="../previews/01_math_modeling_flowcharts/flowchart_2/slide_001.png" width="260" alt="flowchart_2">](gallery/01_math_modeling_flowcharts__flowchart_2.md) |
+| [数学建模论文流程图 3](gallery/01_math_modeling_flowcharts__flowchart_3.md) | 1 | [<img src="../previews/01_math_modeling_flowcharts/flowchart_3/template.png" width="260" alt="flowchart_3">](gallery/01_math_modeling_flowcharts__flowchart_3.md) |
+| [数学建模论文流程图 4](gallery/01_math_modeling_flowcharts__flowchart_4.md) | 40 | [<img src="../previews/01_math_modeling_flowcharts/flowchart_4/slide_001.png" width="260" alt="flowchart_4">](gallery/01_math_modeling_flowcharts__flowchart_4.md) |
+| [数学建模论文流程图 5](gallery/01_math_modeling_flowcharts__flowchart_5.md) | 1 | [<img src="../previews/01_math_modeling_flowcharts/flowchart_5/template.png" width="260" alt="flowchart_5">](gallery/01_math_modeling_flowcharts__flowchart_5.md) |
+| [数学建模论文流程图 6](gallery/01_math_modeling_flowcharts__flowchart_6.md) | 1 | [<img src="../previews/01_math_modeling_flowcharts/flowchart_6/template.png" width="260" alt="flowchart_6">](gallery/01_math_modeling_flowcharts__flowchart_6.md) |
+| [科研学习流程图 Day82](gallery/02_research_roadmaps__day82.md) | 4 | [<img src="../previews/02_research_roadmaps/day82/slide_001.png" width="260" alt="day82">](gallery/02_research_roadmaps__day82.md) |
+| [生物医学技术路线图模板 (2025-11-07)](gallery/02_research_roadmaps__roadmap_20251107.md) | 1 | [<img src="../previews/02_research_roadmaps/roadmap_20251107/template.png" width="260" alt="roadmap_20251107">](gallery/02_research_roadmaps__roadmap_20251107.md) |
+| [技术路线图合集 (16页)](gallery/02_research_roadmaps__roadmap_collection.md) | 16 | [<img src="../previews/02_research_roadmaps/roadmap_collection/slide_001.png" width="260" alt="roadmap_collection">](gallery/02_research_roadmaps__roadmap_collection.md) |
+| [顶会论文框架流程图模板 (2025-09-21)](gallery/02_research_roadmaps__template_20250921.md) | 1 | [<img src="../previews/02_research_roadmaps/template_20250921/template.png" width="260" alt="template_20250921">](gallery/02_research_roadmaps__template_20250921.md) |
+| [科研流程图模板 (2025-09-23)](gallery/02_research_roadmaps__template_20250923.md) | 1 | [<img src="../previews/02_research_roadmaps/template_20250923/template.png" width="260" alt="template_20250923">](gallery/02_research_roadmaps__template_20250923.md) |
+| [科研流程图模板 (2025-09-29)](gallery/02_research_roadmaps__template_20250929.md) | 2 | [<img src="../previews/02_research_roadmaps/template_20250929/slide_001.png" width="260" alt="template_20250929">](gallery/02_research_roadmaps__template_20250929.md) |
+| [科研流程图模板 (2025-10-10)](gallery/02_research_roadmaps__template_20251010.md) | 1 | [<img src="../previews/02_research_roadmaps/template_20251010/template.png" width="260" alt="template_20251010">](gallery/02_research_roadmaps__template_20251010.md) |
+| [科研流程图模板 (2025-10-16)](gallery/02_research_roadmaps__template_20251016.md) | 1 | [<img src="../previews/02_research_roadmaps/template_20251016/template.png" width="260" alt="template_20251016">](gallery/02_research_roadmaps__template_20251016.md) |
+| [科研流程图模板 (2025-10-21)](gallery/02_research_roadmaps__template_20251021.md) | 2 | [<img src="../previews/02_research_roadmaps/template_20251021/slide_001.png" width="260" alt="template_20251021">](gallery/02_research_roadmaps__template_20251021.md) |
+| [科研流程图模板 (2025-10-27)](gallery/02_research_roadmaps__template_20251027.md) | 1 | [<img src="../previews/02_research_roadmaps/template_20251027/template.png" width="260" alt="template_20251027">](gallery/02_research_roadmaps__template_20251027.md) |
+| [科研流程图模板 (2025-11-07)](gallery/02_research_roadmaps__template_20251107.md) | 1 | [<img src="../previews/02_research_roadmaps/template_20251107/template.png" width="260" alt="template_20251107">](gallery/02_research_roadmaps__template_20251107.md) |
+| [科研流程图模板 (2025-11-12)](gallery/02_research_roadmaps__template_20251112.md) | 1 | [<img src="../previews/02_research_roadmaps/template_20251112/template.png" width="260" alt="template_20251112">](gallery/02_research_roadmaps__template_20251112.md) |
+| [科研流程图模板 (2025-11-19)](gallery/02_research_roadmaps__template_20251119.md) | 2 | [<img src="../previews/02_research_roadmaps/template_20251119/slide_001.png" width="260" alt="template_20251119">](gallery/02_research_roadmaps__template_20251119.md) |
+| [科研流程图模板 (2025-11-26)](gallery/02_research_roadmaps__template_20251126.md) | 1 | [<img src="../previews/02_research_roadmaps/template_20251126/template.png" width="260" alt="template_20251126">](gallery/02_research_roadmaps__template_20251126.md) |
+| [科研流程图模板 (2025-12-06)](gallery/02_research_roadmaps__template_20251206.md) | 1 | [<img src="../previews/02_research_roadmaps/template_20251206/template.png" width="260" alt="template_20251206">](gallery/02_research_roadmaps__template_20251206.md) |
+| [科研流程图模板 (2025-12-12)](gallery/02_research_roadmaps__template_20251212.md) | 1 | [<img src="../previews/02_research_roadmaps/template_20251212/template.png" width="260" alt="template_20251212">](gallery/02_research_roadmaps__template_20251212.md) |
+| [PPT 3D 科研绘图实例 (12页)](gallery/03_scientific_assets_452__ppt_3d_drawing.md) | 12 | [<img src="../previews/03_scientific_assets_452/ppt_3d_drawing/slide_001.png" width="260" alt="ppt_3d_drawing">](gallery/03_scientific_assets_452__ppt_3d_drawing.md) |
+| [科研绘图矢量素材大全 (410页)](gallery/03_scientific_assets_452__ppt_materials_410.md) | 410 | [<img src="../previews/03_scientific_assets_452/ppt_materials_410/slide_001.png" width="260" alt="ppt_materials_410">](gallery/03_scientific_assets_452__ppt_materials_410.md) |
+| [科研绘图更新合集 (30页)](gallery/03_scientific_assets_452__updates_30.md) | 30 | [<img src="../previews/03_scientific_assets_452/updates_30/slide_001.png" width="260" alt="updates_30">](gallery/03_scientific_assets_452__updates_30.md) |

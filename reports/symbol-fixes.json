@@ -1,0 +1,62 @@
+{
+  "changes": [
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_2/slide_009.tex",
+      "glyphs": {
+        "0x25b2": "ArtFourSciSymbols"
+      }
+    },
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_4/slide_007.tex",
+      "glyphs": {
+        "0xf085": "ArtFourSciIcons"
+      }
+    },
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_4/slide_010.tex",
+      "glyphs": {
+        "0xf008": "ArtFourSciIcons",
+        "0xf0b1": "ArtFourSciIcons",
+        "0xf080": "ArtFourSciIcons",
+        "0xf085": "ArtFourSciIcons"
+      }
+    },
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_4/slide_015.tex",
+      "glyphs": {
+        "0xf0c1": "ArtFourSciIcons",
+        "0xf083": "ArtFourSciIcons"
+      }
+    },
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_4/slide_021.tex",
+      "glyphs": {
+        "0xf0ea": "ArtFourSciIcons",
+        "0xf044": "ArtFourSciIcons",
+        "0xf085": "ArtFourSciIcons",
+        "0xf0ae": "ArtFourSciIcons"
+      }
+    },
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_4/slide_036.tex",
+      "glyphs": {
+        "0xf0c3": "ArtFourSciIcons",
+        "0xf0e3": "ArtFourSciIcons",
+        "0xf085": "ArtFourSciIcons",
+        "0xf046": "ArtFourSciIcons",
+        "0xf010": "ArtFourSciIcons",
+        "0xf0d1": "ArtFourSciIcons",
+        "0xf018": "ArtFourSciIcons"
+      }
+    },
+    {
+      "source": "templates/02_research_roadmaps/roadmap_collection/slide_012.tex",
+      "glyphs": {
+        "0x2460": "ArtFourSciEnclosed",
+        "0x2461": "ArtFourSciEnclosed",
+        "0x2462": "ArtFourSciEnclosed"
+      }
+    }
+  ],
+  "unsupported": {}
+}

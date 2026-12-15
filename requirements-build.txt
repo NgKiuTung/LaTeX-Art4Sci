@@ -1,0 +1,2 @@
+# Optional dependency for PDF validation and PNG previews.
+PyMuPDF>=1.24,<2

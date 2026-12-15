@@ -1,0 +1,25 @@
+# Compiler scratch files (published PDFs live in pdf/)
+.build/
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.out
+*.toc
+*.nav
+*.snm
+*.vrb
+*.bbl
+*.blg
+templates/**/*.pdf
+reports/progress.jsonl
+
+# Python / editor / OS
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
