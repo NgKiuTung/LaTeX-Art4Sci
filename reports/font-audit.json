@@ -1,16 +1,17 @@
 {
+  "validated_at_utc": "2026-12-15T11:58:26.826268+00:00",
+  "templates_checked": 565,
   "font_span_counts": {
-    "SimSun": 1414,
-    "TimesNewRomanPSMT": 1891,
-    "TimesNewRomanPS-BoldMT": 1413,
-    "CambriaMath": 3,
-    "NotoSansSymbols2-Regular": 1,
+    "SimSun": 1275,
+    "TimesNewRomanPSMT": 1681,
+    "TimesNewRomanPS-BoldMT": 883,
+    "CambriaMath": 4,
+    "Wingdings-Regular": 6,
     "FontAwesome": 18,
     "NotoSansSymbols-Regular": 3
   },
   "unexpected_latin_font_spans": [],
-  "templates_checked": 565,
-  "original_overflow_templates_checked": 11,
   "overflow_warnings": 0,
-  "missing_character_warnings": 0
+  "missing_character_warnings": 0,
+  "raster_content": "Text already embedded in source bitmaps is retained and cannot be font-normalized as native text."
 }

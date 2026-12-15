@@ -5,10 +5,13 @@
 Scientific diagrams, flowcharts, and research roadmaps in editable LaTeX/TikZ, with compiled PDFs and PNG previews. Templates with images retain their accompanying raster assets.
 
 - [浏览全部模板 / Gallery](docs/GALLERY.md)
+- [原稿与 LaTeX 逐页对照 / Compare](docs/COMPARE.md)
+- [定位修正与转换方法 / Conversion](docs/CONVERSION.md)
 - [模板目录 / Catalog](docs/CATALOG.md)
 - [编译结果与已知限制 / Build report](reports/BUILD_REPORT.md)
 - [本地编译说明 / Building](docs/BUILDING.md)
 - [实际字体审计 / Font audit](reports/font-audit.json)
+- [本次定位修正报告 / Conversion report](reports/CONVERSION_REPORT.md)
 
 | 分类 | 套数 | 独立模板数 |
 | --- | ---: | ---: |
@@ -25,9 +28,10 @@ LaTeX-Art4Sci/
 ├── pdf/                     # 与 templates/ 相同的层级，独立 PDF
 ├── fonts/                   # 图标/特殊符号字体与各自许可证
 ├── previews/                # 与 templates/ 相同的层级，PNG 预览
+├── reference_previews/      # 独立 PowerPoint PDF 的参考预览
 ├── docs/                    # 目录、图库和使用说明
 ├── reports/                 # 逐项编译与检查结果
-├── scripts/                 # 批量编译及原有 PPTX 转换器
+├── scripts/                 # 转换、定点修正、批量编译与图库工具
 ├── requirements-build.txt   # 可选 PDF 检查/预览依赖
 ├── requirements-converter.txt
 ├── Makefile
@@ -45,7 +49,7 @@ lualatex -interaction=nonstopmode -halt-on-error -no-shell-escape template.tex
 
 包含图标或特殊符号的模板还需保留 [fonts/](fonts/README.md)；在 Overleaf 中把 `fonts/` 与选定 `.tex` 放在项目根目录。
 
-也可以直接下载 `pdf/` 中对应文件，用 `\includegraphics` 插入论文。PDF 保留模板设置的画布尺寸。文字使用统一字体规范，已调整长列表换行和图标节点，严格构建检查不允许文本框溢出。
+也可以直接下载 `pdf/` 中对应文件，用 `\includegraphics` 插入论文。PDF 保留模板设置的画布尺寸。文字使用统一字体规范，严格构建检查不允许文本框溢出。565 页均已按原 PPT 重新解析定位并完成参考对照；普通二维轮廓和文字保留为 TikZ，复杂渐变、阴影及 3D 效果保留为独立对象图片资源。
 
 ```latex
 \begin{figure}[htbp]
@@ -75,7 +79,7 @@ PDF 输出到 `pdf/`，PNG 输出到 `previews/`；编译辅助文件及完整�
 
 字体设置及中文补字说明见 [Typography](docs/TYPOGRAPHY.md)。Times New Roman、SimSun 和 Cambria Math 按本机字体名加载，仓库不分发这些系统字体文件。
 
-原有 `scripts/pptx_to_tikz.py` 可用于转换新 PPTX 文件，额外依赖见 `requirements-converter.txt`。
+`scripts/pptx_to_tikz.py` 可用于转换新 PPTX 文件；转换阶段需要 Windows 和 Microsoft PowerPoint，编译已有模板不需要 PowerPoint。依赖及两份 ZIP 的重建步骤见 [Conversion](docs/CONVERSION.md)。
 
 ## License
 

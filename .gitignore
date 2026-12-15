@@ -14,6 +14,7 @@
 *.blg
 templates/**/*.pdf
 reports/progress.jsonl
+reports/conversion-progress.jsonl
 
 # Python / editor / OS
 __pycache__/

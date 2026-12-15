@@ -1,0 +1,5359 @@
+{
+  "selection": "Pages flagged by full source comparison and visually reviewed",
+  "pages": [
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_1/template.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            960.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            49.66899871826172,
+            261.82000732421875,
+            442.3990173339844,
+            459.1499938964844
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            503.8900146484375,
+            252.26998901367188,
+            888.0,
+            449.6000061035156
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            503.8900146484375,
+            54.0,
+            888.0,
+            226.79998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            49.66899871826172,
+            56.79998779296875,
+            442.3990173339844,
+            229.60000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            69.7030029296875,
+            155.1099853515625,
+            228.4029998779297,
+            221.41000366210938
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            265.82000732421875,
+            78.3690185546875,
+            428.5400085449219,
+            115.85000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            65.12000274658203,
+            102.0,
+            190.39999389648438,
+            127.92001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            65.12000274658203,
+            68.0,
+            190.39999389648438,
+            93.92001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            200.8000030517578,
+            71.3900146484375,
+            212.32000732421875,
+            117.47000122070312
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            78.11199951171875,
+            160.27001953125,
+            169.91200256347656,
+            174.67001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            172.6300048828125,
+            159.98001098632812,
+            222.27999877929688,
+            174.3800048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            151.17999267578125,
+            182.45999145507812,
+            222.27999877929688,
+            196.8599853515625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            78.11199951171875,
+            202.82000732421875,
+            223.1719970703125,
+            217.22000122070312
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            78.11199951171875,
+            182.45999145507812,
+            149.21200561523438,
+            196.8599853515625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            266.760009765625,
+            154.47601318359375,
+            428.5400085449219,
+            181.6300048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            266.2900085449219,
+            193.13601684570312,
+            428.07000732421875,
+            220.29000854492188
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            220.85000610351562,
+            168.20001220703125,
+            265.3399963378906,
+            186.60000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            219.42999267578125,
+            186.60000610351562,
+            266.2900085449219,
+            206.70999145507812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            638.5999755859375,
+            74.84600830078125,
+            710.8999633789062,
+            102.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            638.5999755859375,
+            137.24600219726562,
+            710.8999633789062,
+            164.39999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            720.4000244140625,
+            66.98001098632812,
+            731.9199829101562,
+            113.05999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            735.8400268554688,
+            66.66497802734375,
+            785.5,
+            88.42999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            791.3400268554688,
+            66.66497802734375,
+            866.9490356445312,
+            88.42999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            736.239990234375,
+            93.19500732421875,
+            866.9500122070312,
+            114.95999145507812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            765.1799926757812,
+            134.97601318359375,
+            871.6699829101562,
+            162.1300048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            763.0800170898438,
+            192.42599487304688,
+            869.5700073242188,
+            219.57998657226562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            621.5,
+            191.46600341796875,
+            727.989990234375,
+            218.6199951171875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            612.6500244140625,
+            150.72000122070312,
+            633.2100219726562,
+            167.010009765625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            74.51300048828125,
+            278.260986328125,
+            181.7030029296875,
+            308.55999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            74.16699981689453,
+            326.260986328125,
+            181.35699462890625,
+            356.55999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            72.73300170898438,
+            367.4010009765625,
+            171.39999389648438,
+            397.70001220703125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            72.73300170898438,
+            404.27099609375,
+            171.39999389648438,
+            434.57000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            174.16000366210938,
+            379.02001953125,
+            185.67999267578125,
+            425.1000061035156
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            181.6999969482422,
+            293.4100036621094,
+            219.42999267578125,
+            315.20001220703125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            181.35000610351562,
+            314.5899963378906,
+            219.42999267578125,
+            341.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            218.57000732421875,
+            296.3899841308594,
+            325.760009765625,
+            332.17999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            349.1400146484375,
+            279.4700012207031,
+            369.04998779296875,
+            353.32000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            328.4100036621094,
+            414.47900390625,
+            435.6000061035156,
+            438.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            276.1190185546875,
+            756.6900024414062,
+            301.57000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            313.739013671875,
+            756.6900024414062,
+            339.19000244140625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            351.3590087890625,
+            756.6900024414062,
+            376.80999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            388.968994140625,
+            756.6900024414062,
+            414.41998291015625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            786.219970703125,
+            308.03997802734375,
+            803.3800048828125,
+            382.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        }
+      ]
+    },
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_2/slide_002.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            960.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            638.5499877929688,
+            310.1940002441406,
+            956.989990234375,
+            502.333984375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            638.6500244140625,
+            74.23001098632812,
+            957.6500244140625,
+            240.67001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            260.69000244140625,
+            309.46600341796875,
+            619.489990234375,
+            500.1159973144531
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            260.69000244140625,
+            74.77001953125,
+            619.489990234375,
+            240.67001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            28.965999603271484,
+            72.98001098632812,
+            243.16600036621094,
+            500.69000244140625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            101.48999786376953,
+            94.67001342773438,
+            163.88999938964844,
+            125.3900146484375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            73.66699981689453,
+            160.4000244140625,
+            189.99700927734375,
+            241.20001220703125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            60.79999923706055,
+            203.19000244140625,
+            73.66699981689453,
+            228.91000366210938
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            60.305999755859375,
+            181.60000610351562,
+            73.66699981689453,
+            204.79998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            190.0,
+            203.19000244140625,
+            202.8699951171875,
+            228.91000366210938
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            190.0,
+            181.60000610351562,
+            203.36000061035156,
+            204.79998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            100.62999725341797,
+            277.83001708984375,
+            163.02999877929688,
+            308.54998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            84.67500305175781,
+            368.6400146484375,
+            178.44200134277344,
+            399.3599853515625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            66.4469985961914,
+            456.1549987792969,
+            198.43701171875,
+            489.1199951171875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            290.3500061035156,
+            139.59597778320312,
+            327.54901123046875,
+            166.51998901367188
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            370.0799865722656,
+            138.90597534179688,
+            407.27899169921875,
+            165.82998657226562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            290.9100036621094,
+            190.885986328125,
+            407.2799987792969,
+            217.80999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            480.7300109863281,
+            138.07598876953125,
+            517.9290161132812,
+            165.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            558.9299926757812,
+            138.80599975585938,
+            596.1289672851562,
+            165.73001098632812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            448.9599914550781,
+            190.885986328125,
+            503.23199462890625,
+            217.80999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            508.1300048828125,
+            190.885986328125,
+            562.4019775390625,
+            217.80999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            564.7000122070312,
+            190.885986328125,
+            613.6589965820312,
+            217.80999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            488.9200134277344,
+            170.0,
+            496.239990234375,
+            190.8900146484375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            502.1300048828125,
+            166.29998779296875,
+            535.260009765625,
+            190.8900146484375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            502.67999267578125,
+            166.739990234375,
+            576.469970703125,
+            189.42999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            271.8900146484375,
+            318.6399841308594,
+            599.260009765625,
+            347.67999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            271.8900146484375,
+            358.1300048828125,
+            357.5989990234375,
+            426.79998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            389.3500061035156,
+            364.135009765625,
+            521.3400268554688,
+            397.1000061035156
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            389.2799987792969,
+            397.06500244140625,
+            521.27001953125,
+            430.0299987792969
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            526.8900146484375,
+            380.6109924316406,
+            606.89404296875,
+            409.6499938964844
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            531.489990234375,
+            444.9429931640625,
+            600.322021484375,
+            480.79901123046875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            271.4200134277344,
+            443.0,
+            396.09002685546875,
+            485.5719909667969
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            658.8599853515625,
+            106.56201171875,
+            729.5419921875,
+            143.60000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            750.2100219726562,
+            96.27899169921875,
+            847.5590209960938,
+            118.25
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            751.8200073242188,
+            132.61898803710938,
+            849.1690063476562,
+            154.58999633789062
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            864.7999877929688,
+            103.34701538085938,
+            935.4819946289062,
+            143.60000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            659.4500122070312,
+            179.94500732421875,
+            813.9700317382812,
+            208.95999145507812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            850.0999755859375,
+            177.0880126953125,
+            935.47900390625,
+            211.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            668.0999755859375,
+            346.1300048828125,
+            736.7049560546875,
+            382.1300048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            667.6199951171875,
+            444.79901123046875,
+            736.2249755859375,
+            480.79901123046875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            791.3499755859375,
+            444.50799560546875,
+            859.9549560546875,
+            480.50799560546875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            794.1400146484375,
+            378.7200012207031,
+            862.739990234375,
+            393.96002197265625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            795.6799926757812,
+            361.80999755859375,
+            864.280029296875,
+            377.04998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            874.6099853515625,
+            369.58099365234375,
+            946.7069702148438,
+            389.4100036621094
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        }
+      ]
+    },
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_2/slide_006.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            960.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            199.89999389648438,
+            26.530029296875,
+            281.7200012207031,
+            70.70999145507812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            563.6099853515625,
+            19.77001953125,
+            644.0599975585938,
+            74.26998901367188
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            44.25299835205078,
+            34.399017333984375,
+            175.6829833984375,
+            63.480010986328125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            15.864999771118164,
+            144.6400146484375,
+            97.68299865722656,
+            188.82000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            15.864999771118164,
+            269.8699951171875,
+            97.68299865722656,
+            314.05999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            113.26000213623047,
+            148.73001098632812,
+            872.760009765625,
+            447.5299987792969
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            889.780029296875,
+            146.23001098632812,
+            948.0499877929688,
+            276.17999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            129.58999633789062,
+            165.09002685546875,
+            318.70001220703125,
+            399.07000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            356.6499938964844,
+            165.10000610351562,
+            606.0899658203125,
+            439.82000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            643.77001953125,
+            165.08999633789062,
+            860.4300537109375,
+            312.03997802734375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            139.2899932861328,
+            198.06900024414062,
+            311.19000244140625,
+            227.14999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            141.47000122070312,
+            253.27001953125,
+            231.55899047851562,
+            285.1000061035156
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            187.13999938964844,
+            410.25201416015625,
+            294.4700012207031,
+            436.9100036621094
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            389.0899963378906,
+            215.79901123046875,
+            575.72998046875,
+            244.8800048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            394.6400146484375,
+            261.9230041503906,
+            572.9299926757812,
+            304.1199951171875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            406.25,
+            329.91998291015625,
+            482.739990234375,
+            360.3399963378906
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            502.8500061035156,
+            329.91998291015625,
+            555.4500122070312,
+            359.53997802734375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            650.2999877929688,
+            220.76898193359375,
+            729.3569946289062,
+            255.1099853515625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            644.0399780273438,
+            333.04998779296875,
+            860.4199829101562,
+            439.82000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            656.4199829101562,
+            379.00701904296875,
+            743.9949951171875,
+            423.58001708984375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            760.27001953125,
+            378.59600830078125,
+            856.1780395507812,
+            422.80999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            141.3699951171875,
+            302.2200012207031,
+            231.55099487304688,
+            334.04998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            242.55999755859375,
+            293.67999267578125,
+            310.9729919433594,
+            325.510009765625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            137.47999572753906,
+            246.55999755859375,
+            235.4929962158203,
+            341.17999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            157.05999755859375,
+            365.47900390625,
+            292.6499938964844,
+            394.55999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            373.6600036621094,
+            383.1300048828125,
+            593.030029296875,
+            427.7300109863281
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            394.0799865722656,
+            321.7640075683594,
+            572.9299926757812,
+            365.1400146484375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            740.1699829101562,
+            220.76898193359375,
+            858.6900024414062,
+            255.1099853515625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            653.030029296875,
+            277.1789855957031,
+            858.9800415039062,
+            306.260009765625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            319.1600036621094,
+            26.530029296875,
+            400.9800109863281,
+            70.70999145507812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        }
+      ]
+    },
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_2/slide_007.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            960.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            555.5999755859375,
+            128.48001098632812,
+            582.47998046875,
+            175.51998901367188
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            503.3999938964844,
+            184.8800048828125,
+            642.0,
+            242.48001098632812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            483.0,
+            265.4100036621094,
+            558.1500244140625,
+            309.05999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            576.5999755859375,
+            265.4100036621094,
+            651.75,
+            309.05999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            483.0,
+            343.58001708984375,
+            558.1500244140625,
+            387.22998046875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            569.0399780273438,
+            343.58001708984375,
+            658.1400146484375,
+            387.22998046875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            468.29998779296875,
+            430.41998291015625,
+            569.0399780273438,
+            488.02398681640625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            576.5999755859375,
+            440.4880065917969,
+            680.9400024414062,
+            477.958984375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            457.67999267578125,
+            256.6360168457031,
+            688.0799560546875,
+            500.47601318359375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            146.47999572753906,
+            256.13201904296875,
+            438.3599853515625,
+            499.97198486328125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            223.1199951171875,
+            184.8800048828125,
+            361.7200012207031,
+            242.48001098632812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            175.8699951171875,
+            264.2099914550781,
+            253.5500030517578,
+            309.05999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            160.85000610351562,
+            344.7200012207031,
+            270.489990234375,
+            392.5899963378906
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            311.1300048828125,
+            263.29998779296875,
+            394.4599914550781,
+            311.16998291015625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            275.92999267578125,
+            343.58001708984375,
+            429.6499938964844,
+            391.45001220703125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            149.49000549316406,
+            424.69000244140625,
+            279.94000244140625,
+            493.7560119628906
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            289.7099914550781,
+            423.8599853515625,
+            420.1600036621094,
+            492.927001953125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            702.2000122070312,
+            256.13201904296875,
+            924.5999755859375,
+            499.97198486328125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            737.5,
+            184.8800048828125,
+            889.2999877929688,
+            242.48001098632812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            713.4000244140625,
+            263.29998779296875,
+            806.9199829101562,
+            309.05999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            822.0700073242188,
+            263.29998779296875,
+            915.5900268554688,
+            309.05999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            723.5,
+            344.7200012207031,
+            796.8200073242188,
+            387.22998046875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            820.0,
+            344.7200012207031,
+            917.6599731445312,
+            387.22998046875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            716.760009765625,
+            437.1400146484375,
+            803.5599975585938,
+            479.6510009765625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            831.1099853515625,
+            440.4880065917969,
+            906.5499877929688,
+            475.8219909667969
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            502.7300109863281,
+            316.29998779296875,
+            538.4400024414062,
+            336.6600036621094
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            596.5,
+            317.27001953125,
+            632.2100219726562,
+            337.6199951171875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            335.260009765625,
+            314.8999938964844,
+            370.9700012207031,
+            335.25
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            196.8699951171875,
+            314.8999938964844,
+            232.5800018310547,
+            335.25
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            742.3099975585938,
+            317.3800048828125,
+            778.02001953125,
+            337.739990234375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            850.989990234375,
+            317.239990234375,
+            886.7000122070312,
+            337.5899963378906
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            304.3699951171875,
+            100.510009765625,
+            430.0199890136719,
+            168.67999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            687.6900024414062,
+            94.1400146484375,
+            813.3499755859375,
+            162.30999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            51.479000091552734,
+            337.89697265625,
+            924.5989990234375,
+            397.78997802734375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            51.479000091552734,
+            418.58001708984375,
+            924.5989990234375,
+            499.97198486328125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            39.27299880981445,
+            50.8599853515625,
+            214.02000427246094,
+            225.6099853515625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_7f9eba61c9583a7860e0.jpg",
+          "new_resource": "manual_native_8b3c853cd4d1cf801bc0.png",
+          "bounds_bp": [
+            13.520000457763672,
+            15.365013122558594,
+            169.8000030517578,
+            97.48001098632812
+          ],
+          "pixels": [
+            434,
+            228
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        }
+      ]
+    },
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_2/slide_008.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            960.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            96.86900329589844,
+            251.47000122070312,
+            489.5989990234375,
+            448.79998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            551.0900268554688,
+            251.47000122070312,
+            935.2000122070312,
+            448.79998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            551.0900268554688,
+            53.20001220703125,
+            935.2000122070312,
+            226.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            96.86900329589844,
+            56.0,
+            489.5989990234375,
+            228.79998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            122.41000366210938,
+            155.989990234375,
+            281.1099853515625,
+            222.29000854492188
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            313.0199890136719,
+            77.56900024414062,
+            475.739990234375,
+            115.04998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            112.31999969482422,
+            101.19998168945312,
+            237.60000610351562,
+            127.1199951171875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            112.31999969482422,
+            67.19998168945312,
+            237.60000610351562,
+            93.1199951171875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            248.0,
+            70.58999633789062,
+            259.5199890136719,
+            116.67001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            118.5,
+            158.64999389648438,
+            210.3000030517578,
+            173.04998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            213.02000427246094,
+            158.35000610351562,
+            262.6700134277344,
+            172.75
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            191.57000732421875,
+            180.83001708984375,
+            262.6700134277344,
+            195.23001098632812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            118.5,
+            201.20001220703125,
+            263.55999755859375,
+            215.60000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            118.5,
+            180.83001708984375,
+            189.60000610351562,
+            195.23001098632812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            313.9599914550781,
+            153.67599487304688,
+            475.739990234375,
+            180.82998657226562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            313.489990234375,
+            192.33599853515625,
+            475.2699890136719,
+            219.489990234375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            268.04998779296875,
+            167.39999389648438,
+            312.5400085449219,
+            185.79998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            266.6300048828125,
+            185.79998779296875,
+            313.489990234375,
+            205.91000366210938
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            685.7999877929688,
+            74.0460205078125,
+            758.0999755859375,
+            101.20001220703125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            685.7999877929688,
+            136.44601440429688,
+            758.0999755859375,
+            163.60000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            767.5999755859375,
+            66.17999267578125,
+            779.1199951171875,
+            112.260009765625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            783.0399780273438,
+            65.864990234375,
+            832.699951171875,
+            87.6300048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            838.5399780273438,
+            65.864990234375,
+            914.1489868164062,
+            87.6300048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            783.4400024414062,
+            92.39501953125,
+            914.1500244140625,
+            114.16000366210938
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            812.3800048828125,
+            134.17599487304688,
+            918.8699951171875,
+            161.32998657226562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            810.280029296875,
+            191.62600708007812,
+            916.77001953125,
+            218.77999877929688
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            668.7000122070312,
+            190.666015625,
+            775.1900024414062,
+            217.82000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            659.8499755859375,
+            149.92001342773438,
+            680.4099731445312,
+            166.20999145507812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            121.70999908447266,
+            277.46099853515625,
+            228.89999389648438,
+            307.760009765625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            121.37000274658203,
+            325.46099853515625,
+            228.55999755859375,
+            355.760009765625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            119.93000030517578,
+            366.60101318359375,
+            218.5970001220703,
+            396.8999938964844
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            119.93000030517578,
+            403.47100830078125,
+            218.5970001220703,
+            433.7699890136719
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            221.36000061035156,
+            378.2200012207031,
+            232.8800048828125,
+            424.29998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            228.89999389648438,
+            292.6099853515625,
+            266.6300048828125,
+            314.3999938964844
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            228.5500030517578,
+            313.78997802734375,
+            266.6300048828125,
+            340.20001220703125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            265.7699890136719,
+            295.5899963378906,
+            372.9599914550781,
+            331.3800048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            396.3399963378906,
+            278.6700134277344,
+            416.25,
+            352.52001953125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            375.6099853515625,
+            413.67901611328125,
+            482.79998779296875,
+            437.20001220703125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            562.0,
+            275.3190002441406,
+            803.8900146484375,
+            300.77001953125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            562.0,
+            312.9389953613281,
+            803.8900146484375,
+            338.3900146484375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            562.0,
+            350.5589904785156,
+            803.8900146484375,
+            376.010009765625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            562.0,
+            388.16900634765625,
+            803.8900146484375,
+            413.6199951171875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            833.4199829101562,
+            307.239990234375,
+            850.5800170898438,
+            381.20001220703125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            492.1300048828125,
+            172.75,
+            542.4000244140625,
+            212.989990234375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            491.7099914550781,
+            212.41000366210938,
+            536.760009765625,
+            269.010009765625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_ab729e33ad28f26e1d7a.jpg",
+          "new_resource": "manual_native_1135e9b510dcfd7fbd72.png",
+          "bounds_bp": [
+            -133.2100067138672,
+            26.509994506835938,
+            53.8699951171875,
+            128.6199951171875
+          ],
+          "pixels": [
+            519,
+            283
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        }
+      ]
+    },
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_2/slide_010.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            960.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            165.5800018310547,
+            32.3699951171875,
+            535.510009765625,
+            430.0299987792969
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            553.8800048828125,
+            32.3699951171875,
+            909.5599975585938,
+            430.0299987792969
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            165.5800018310547,
+            447.57000732421875,
+            909.5599975585938,
+            511.291015625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            182.5,
+            45.55999755859375,
+            519.4000244140625,
+            96.55999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            182.5,
+            106.02999877929688,
+            519.4000244140625,
+            172.75
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            182.5,
+            188.89999389648438,
+            519.4000244140625,
+            271.1499938964844
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            182.5,
+            282.9800109863281,
+            519.4000244140625,
+            412.0299987792969
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            191.47999572753906,
+            119.62600708007812,
+            336.5999755859375,
+            152.25
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            359.8999938964844,
+            115.03201293945312,
+            509.0799865722656,
+            162.73001098632812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            201.19000244140625,
+            220.01602172851562,
+            324.44000244140625,
+            252.6400146484375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            375.3800048828125,
+            221.416015625,
+            498.6300048828125,
+            254.04000854492188
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            216.3800048828125,
+            314.2760009765625,
+            484.2799987792969,
+            346.8999938964844
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            367.94000244140625,
+            357.02001953125,
+            484.7900085449219,
+            404.2200012207031
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            217.19000244140625,
+            355.8659973144531,
+            334.0400085449219,
+            404.2200012207031
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            578.030029296875,
+            45.417999267578125,
+            886.8699951171875,
+            86.82998657226562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            591.3400268554688,
+            106.02099609375,
+            877.8800048828125,
+            152.25
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            591.3400268554688,
+            176.04098510742188,
+            877.8800048828125,
+            222.26998901367188
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            591.3400268554688,
+            238.4110107421875,
+            877.8800048828125,
+            284.6400146484375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            611.5,
+            305.041015625,
+            849.7899780273438,
+            351.27001953125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            591.3400268554688,
+            372.58099365234375,
+            877.8800048828125,
+            418.80999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            266.7300109863281,
+            459.25701904296875,
+            456.280029296875,
+            500.3710021972656
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            531.0,
+            458.6860046386719,
+            838.0400390625,
+            499.79998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            337.9599914550781,
+            261.32000732421875,
+            359.19000244140625,
+            291.8900146484375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            285.8800048828125,
+            336.95001220703125,
+            304.2300109863281,
+            361.3500061035156
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            405.4800109863281,
+            336.97998046875,
+            423.6199951171875,
+            361.510009765625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            723.8499755859375,
+            149.26998901367188,
+            741.0599975585938,
+            174.04998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            724.7899780273438,
+            217.489990234375,
+            742.0,
+            242.26998901367188
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_78030b3b85dc799b4554.jpg",
+          "new_resource": "manual_native_72b6278bab566ae13a13.png",
+          "bounds_bp": [
+            0.8276399970054626,
+            6.6439971923828125,
+            149.96763610839844,
+            104.75
+          ],
+          "pixels": [
+            414,
+            272
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        }
+      ]
+    },
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_3/template.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            960.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            49.66899871826172,
+            261.82000732421875,
+            442.3990173339844,
+            459.1499938964844
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            503.8900146484375,
+            252.26998901367188,
+            888.0,
+            449.6000061035156
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            503.8900146484375,
+            54.0,
+            888.0,
+            226.79998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            49.66899871826172,
+            56.79998779296875,
+            442.3990173339844,
+            229.60000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            69.7030029296875,
+            155.1099853515625,
+            228.4029998779297,
+            221.41000366210938
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            265.82000732421875,
+            78.3690185546875,
+            428.5400085449219,
+            115.85000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            65.12000274658203,
+            102.0,
+            190.39999389648438,
+            127.92001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            65.12000274658203,
+            68.0,
+            190.39999389648438,
+            93.92001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            200.8000030517578,
+            71.3900146484375,
+            212.32000732421875,
+            117.47000122070312
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            78.11199951171875,
+            160.27001953125,
+            169.91200256347656,
+            174.67001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            172.6300048828125,
+            159.98001098632812,
+            222.27999877929688,
+            174.3800048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            151.17999267578125,
+            182.45999145507812,
+            222.27999877929688,
+            196.8599853515625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            78.11199951171875,
+            202.82000732421875,
+            223.1719970703125,
+            217.22000122070312
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            78.11199951171875,
+            182.45999145507812,
+            149.21200561523438,
+            196.8599853515625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            266.760009765625,
+            154.47601318359375,
+            428.5400085449219,
+            181.6300048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            266.2900085449219,
+            193.13601684570312,
+            428.07000732421875,
+            220.29000854492188
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            220.85000610351562,
+            168.20001220703125,
+            265.3399963378906,
+            186.60000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            219.42999267578125,
+            186.60000610351562,
+            266.2900085449219,
+            206.70999145507812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            638.5999755859375,
+            74.84600830078125,
+            710.8999633789062,
+            102.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            638.5999755859375,
+            137.24600219726562,
+            710.8999633789062,
+            164.39999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            720.4000244140625,
+            66.98001098632812,
+            731.9199829101562,
+            113.05999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            735.8400268554688,
+            66.66497802734375,
+            785.5,
+            88.42999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            791.3400268554688,
+            66.66497802734375,
+            866.9490356445312,
+            88.42999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            736.239990234375,
+            93.19500732421875,
+            866.9500122070312,
+            114.95999145507812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            765.1799926757812,
+            134.97601318359375,
+            871.6699829101562,
+            162.1300048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            763.0800170898438,
+            192.42599487304688,
+            869.5700073242188,
+            219.57998657226562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            621.5,
+            191.46600341796875,
+            727.989990234375,
+            218.6199951171875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            612.6500244140625,
+            150.72000122070312,
+            633.2100219726562,
+            167.010009765625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            74.51300048828125,
+            278.260986328125,
+            181.7030029296875,
+            308.55999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            74.16699981689453,
+            326.260986328125,
+            181.35699462890625,
+            356.55999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            72.73300170898438,
+            367.4010009765625,
+            171.39999389648438,
+            397.70001220703125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            72.73300170898438,
+            404.27099609375,
+            171.39999389648438,
+            434.57000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            174.16000366210938,
+            379.02001953125,
+            185.67999267578125,
+            425.1000061035156
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            181.6999969482422,
+            293.4100036621094,
+            219.42999267578125,
+            315.20001220703125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            181.35000610351562,
+            314.5899963378906,
+            219.42999267578125,
+            341.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            218.57000732421875,
+            296.3899841308594,
+            325.760009765625,
+            332.17999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            349.1400146484375,
+            279.4700012207031,
+            369.04998779296875,
+            353.32000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            328.4100036621094,
+            414.47900390625,
+            435.6000061035156,
+            438.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            276.1190185546875,
+            756.6900024414062,
+            301.57000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            313.739013671875,
+            756.6900024414062,
+            339.19000244140625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            351.3590087890625,
+            756.6900024414062,
+            376.80999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            388.968994140625,
+            756.6900024414062,
+            414.41998291015625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            786.219970703125,
+            308.03997802734375,
+            803.3800048828125,
+            382.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        }
+      ]
+    },
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_5/template.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            960.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            49.66899871826172,
+            261.82000732421875,
+            442.3990173339844,
+            459.1499938964844
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            503.8900146484375,
+            252.26998901367188,
+            888.0,
+            449.6000061035156
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            503.8900146484375,
+            54.0,
+            888.0,
+            226.79998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            49.66899871826172,
+            56.79998779296875,
+            442.3990173339844,
+            229.60000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            69.7030029296875,
+            155.1099853515625,
+            228.4029998779297,
+            221.41000366210938
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            265.82000732421875,
+            78.3690185546875,
+            428.5400085449219,
+            115.85000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            65.12000274658203,
+            102.0,
+            190.39999389648438,
+            127.92001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            65.12000274658203,
+            68.0,
+            190.39999389648438,
+            93.92001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            200.8000030517578,
+            71.3900146484375,
+            212.32000732421875,
+            117.47000122070312
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            78.11199951171875,
+            160.27001953125,
+            169.91200256347656,
+            174.67001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            172.6300048828125,
+            159.98001098632812,
+            222.27999877929688,
+            174.3800048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            151.17999267578125,
+            182.45999145507812,
+            222.27999877929688,
+            196.8599853515625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            78.11199951171875,
+            202.82000732421875,
+            223.1719970703125,
+            217.22000122070312
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            78.11199951171875,
+            182.45999145507812,
+            149.21200561523438,
+            196.8599853515625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            266.760009765625,
+            154.47601318359375,
+            428.5400085449219,
+            181.6300048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            266.2900085449219,
+            193.13601684570312,
+            428.07000732421875,
+            220.29000854492188
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            220.85000610351562,
+            168.20001220703125,
+            265.3399963378906,
+            186.60000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            219.42999267578125,
+            186.60000610351562,
+            266.2900085449219,
+            206.70999145507812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            638.5999755859375,
+            74.84600830078125,
+            710.8999633789062,
+            102.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            638.5999755859375,
+            137.24600219726562,
+            710.8999633789062,
+            164.39999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            720.4000244140625,
+            66.98001098632812,
+            731.9199829101562,
+            113.05999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            735.8400268554688,
+            66.66497802734375,
+            785.5,
+            88.42999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            791.3400268554688,
+            66.66497802734375,
+            866.9490356445312,
+            88.42999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            736.239990234375,
+            93.19500732421875,
+            866.9500122070312,
+            114.95999145507812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            765.1799926757812,
+            134.97601318359375,
+            871.6699829101562,
+            162.1300048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            763.0800170898438,
+            192.42599487304688,
+            869.5700073242188,
+            219.57998657226562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            621.5,
+            191.46600341796875,
+            727.989990234375,
+            218.6199951171875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            612.6500244140625,
+            150.72000122070312,
+            633.2100219726562,
+            167.010009765625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            74.51300048828125,
+            278.260986328125,
+            181.7030029296875,
+            308.55999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            74.16699981689453,
+            326.260986328125,
+            181.35699462890625,
+            356.55999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            72.73300170898438,
+            367.4010009765625,
+            171.39999389648438,
+            397.70001220703125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            72.73300170898438,
+            404.27099609375,
+            171.39999389648438,
+            434.57000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            174.16000366210938,
+            379.02001953125,
+            185.67999267578125,
+            425.1000061035156
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            181.6999969482422,
+            293.4100036621094,
+            219.42999267578125,
+            315.20001220703125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            181.35000610351562,
+            314.5899963378906,
+            219.42999267578125,
+            341.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            218.57000732421875,
+            296.3899841308594,
+            325.760009765625,
+            332.17999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            349.1400146484375,
+            279.4700012207031,
+            369.04998779296875,
+            353.32000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            328.4100036621094,
+            414.47900390625,
+            435.6000061035156,
+            438.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            276.1190185546875,
+            756.6900024414062,
+            301.57000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            313.739013671875,
+            756.6900024414062,
+            339.19000244140625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            351.3590087890625,
+            756.6900024414062,
+            376.80999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            388.968994140625,
+            756.6900024414062,
+            414.41998291015625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            786.219970703125,
+            308.03997802734375,
+            803.3800048828125,
+            382.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        }
+      ]
+    },
+    {
+      "source": "templates/01_math_modeling_flowcharts/flowchart_6/template.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            960.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            49.66899871826172,
+            261.82000732421875,
+            442.3990173339844,
+            459.1499938964844
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            503.8900146484375,
+            252.26998901367188,
+            888.0,
+            449.6000061035156
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            503.8900146484375,
+            54.0,
+            888.0,
+            226.79998779296875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            49.66899871826172,
+            56.79998779296875,
+            442.3990173339844,
+            229.60000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            69.7030029296875,
+            155.1099853515625,
+            228.4029998779297,
+            221.41000366210938
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            265.82000732421875,
+            78.3690185546875,
+            428.5400085449219,
+            115.85000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            65.12000274658203,
+            102.0,
+            190.39999389648438,
+            127.92001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            65.12000274658203,
+            68.0,
+            190.39999389648438,
+            93.92001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            200.8000030517578,
+            71.3900146484375,
+            212.32000732421875,
+            117.47000122070312
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            78.11199951171875,
+            160.27001953125,
+            169.91200256347656,
+            174.67001342773438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            172.6300048828125,
+            159.98001098632812,
+            222.27999877929688,
+            174.3800048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            151.17999267578125,
+            182.45999145507812,
+            222.27999877929688,
+            196.8599853515625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            78.11199951171875,
+            202.82000732421875,
+            223.1719970703125,
+            217.22000122070312
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            78.11199951171875,
+            182.45999145507812,
+            149.21200561523438,
+            196.8599853515625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            266.760009765625,
+            154.47601318359375,
+            428.5400085449219,
+            181.6300048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            266.2900085449219,
+            193.13601684570312,
+            428.07000732421875,
+            220.29000854492188
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            220.85000610351562,
+            168.20001220703125,
+            265.3399963378906,
+            186.60000610351562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            219.42999267578125,
+            186.60000610351562,
+            266.2900085449219,
+            206.70999145507812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            638.5999755859375,
+            74.84600830078125,
+            710.8999633789062,
+            102.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            638.5999755859375,
+            137.24600219726562,
+            710.8999633789062,
+            164.39999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            720.4000244140625,
+            66.98001098632812,
+            731.9199829101562,
+            113.05999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            735.8400268554688,
+            66.66497802734375,
+            785.5,
+            88.42999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            791.3400268554688,
+            66.66497802734375,
+            866.9490356445312,
+            88.42999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            736.239990234375,
+            93.19500732421875,
+            866.9500122070312,
+            114.95999145507812
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            765.1799926757812,
+            134.97601318359375,
+            871.6699829101562,
+            162.1300048828125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            763.0800170898438,
+            192.42599487304688,
+            869.5700073242188,
+            219.57998657226562
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            621.5,
+            191.46600341796875,
+            727.989990234375,
+            218.6199951171875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            612.6500244140625,
+            150.72000122070312,
+            633.2100219726562,
+            167.010009765625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            74.51300048828125,
+            278.260986328125,
+            181.7030029296875,
+            308.55999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            74.16699981689453,
+            326.260986328125,
+            181.35699462890625,
+            356.55999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            72.73300170898438,
+            367.4010009765625,
+            171.39999389648438,
+            397.70001220703125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            72.73300170898438,
+            404.27099609375,
+            171.39999389648438,
+            434.57000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            174.16000366210938,
+            379.02001953125,
+            185.67999267578125,
+            425.1000061035156
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            181.6999969482422,
+            293.4100036621094,
+            219.42999267578125,
+            315.20001220703125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            181.35000610351562,
+            314.5899963378906,
+            219.42999267578125,
+            341.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            218.57000732421875,
+            296.3899841308594,
+            325.760009765625,
+            332.17999267578125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            349.1400146484375,
+            279.4700012207031,
+            369.04998779296875,
+            353.32000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            328.4100036621094,
+            414.47900390625,
+            435.6000061035156,
+            438.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            276.1190185546875,
+            756.6900024414062,
+            301.57000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            313.739013671875,
+            756.6900024414062,
+            339.19000244140625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            351.3590087890625,
+            756.6900024414062,
+            376.80999755859375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            514.7999877929688,
+            388.968994140625,
+            756.6900024414062,
+            414.41998291015625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            786.219970703125,
+            308.03997802734375,
+            803.3800048828125,
+            382.0
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        }
+      ]
+    },
+    {
+      "source": "templates/02_research_roadmaps/roadmap_collection/slide_001.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            720.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_520afc3963604bab9ab7.jpg",
+          "new_resource": "manual_native_438b047ab057045f5f58.png",
+          "bounds_bp": [
+            143.8300018310547,
+            52.074981689453125,
+            514.5800170898438,
+            487.92498779296875
+          ],
+          "pixels": [
+            723,
+            850
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        }
+      ]
+    },
+    {
+      "source": "templates/02_research_roadmaps/roadmap_collection/slide_003.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            720.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_e48d1695b0fc3a785c7b.jpg",
+          "new_resource": "manual_native_bf97ce882aa89aa0b8f1.png",
+          "bounds_bp": [
+            161.89999389648438,
+            28.399993896484375,
+            575.5999755859375,
+            468.54998779296875
+          ],
+          "pixels": [
+            1080,
+            1149
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        }
+      ]
+    },
+    {
+      "source": "templates/02_research_roadmaps/roadmap_collection/slide_005.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            720.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_06349df9e455efc99282.jpg",
+          "new_resource": "manual_native_531b61bfdd4400f50817.png",
+          "bounds_bp": [
+            138.25,
+            45.75,
+            553.2000122070312,
+            477.8999938964844
+          ],
+          "pixels": [
+            1280,
+            1333
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        }
+      ]
+    },
+    {
+      "source": "templates/02_research_roadmaps/roadmap_collection/slide_009.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            720.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_25c420b948d24839ef6c.jpg",
+          "new_resource": "manual_native_dda566600b304dc05b29.png",
+          "bounds_bp": [
+            -6.900000095367432,
+            5.7999267578125,
+            712.5999755859375,
+            545.7999267578125
+          ],
+          "pixels": [
+            1439,
+            1080
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        }
+      ]
+    },
+    {
+      "source": "templates/02_research_roadmaps/roadmap_collection/slide_013.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            720.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            133.6199951171875,
+            260.16998291015625,
+            226.9199981689453,
+            286.91998291015625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            133.6199951171875,
+            311.8900146484375,
+            226.9199981689453,
+            338.6400146484375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            133.6199951171875,
+            355.32000732421875,
+            226.9199981689453,
+            382.07000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            133.6199951171875,
+            400.82000732421875,
+            226.9199981689453,
+            427.57000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            128.02000427246094,
+            253.17001342773438,
+            233.47000122070312,
+            435.57000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            279.9200134277344,
+            335.41998291015625,
+            349.47003173828125,
+            362.16998291015625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            267.4700012207031,
+            391.41998291015625,
+            361.91998291015625,
+            418.16998291015625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            249.52000427246094,
+            253.17001342773438,
+            384.52001953125,
+            435.57000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            406.9700012207031,
+            260.16998291015625,
+            475.32000732421875,
+            286.91998291015625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            442.510009765625,
+            319.66998291015625,
+            526.3690185546875,
+            341.77001953125
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            406.9700012207031,
+            355.32000732421875,
+            477.8699951171875,
+            382.07000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            436.9700012207031,
+            400.82000732421875,
+            536.3200073242188,
+            427.57000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            401.3699951171875,
+            350.6199951171875,
+            545.0700073242188,
+            435.57000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            294.1199951171875,
+            260.6199951171875,
+            335.2200012207031,
+            287.3699951171875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            340.1700134277344,
+            260.6199951171875,
+            381.27001953125,
+            287.3699951171875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            482.4700012207031,
+            260.6199951171875,
+            536.3699951171875,
+            287.3699951171875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            482.4700012207031,
+            355.32000732421875,
+            536.3200073242188,
+            382.07000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            272.1700134277344,
+            286.8699951171875,
+            360.7200012207031,
+            306.07000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            441.1700134277344,
+            286.8699951171875,
+            509.4200134277344,
+            301.82000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            442.5400085449219,
+            381.95001220703125,
+            509.5400085449219,
+            390.07000732421875
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            401.1199951171875,
+            252.76998901367188,
+            544.8200073242188,
+            345.16998291015625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            384.9100036621094,
+            338.1199951171875,
+            400.55999755859375,
+            354.3999938964844
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            233.5,
+            339.47998046875,
+            249.14999389648438,
+            355.760009765625
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_53c293437b555195b046.jpg",
+          "new_resource": "manual_native_1a779810c8bbdc770f21.png",
+          "bounds_bp": [
+            120.61000061035156,
+            31.970001220703125,
+            551.3099975585938,
+            216.6300048828125
+          ],
+          "pixels": [
+            807,
+            346
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        }
+      ]
+    },
+    {
+      "source": "templates/03_scientific_assets_452/ppt_materials_410/slide_204.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -0.0050048828125,
+            960.0,
+            850.375
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_482a38005a92b0c41cde.png",
+          "new_resource": "manual_native_74d8da5b6074fb466c7f.png",
+          "bounds_bp": [
+            -59.63999938964844,
+            110.6400146484375,
+            1003.1400146484375,
+            666.5400390625
+          ],
+          "pixels": [
+            2953,
+            1545
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_9f405b54b710296ec871.png",
+          "new_resource": "manual_native_48e8f2236fd3bdd0b18e.png",
+          "bounds_bp": [
+            760.0800170898438,
+            -0.24001312255859375,
+            960.0599975585938,
+            79.739990234375
+          ],
+          "pixels": [
+            557,
+            223
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        }
+      ]
+    },
+    {
+      "source": "templates/03_scientific_assets_452/updates_30/slide_026.tex",
+      "adjustments": [
+        {
+          "kind": "native_vector_path",
+          "bounds_bp": [
+            0.0,
+            -6.103515625e-05,
+            720.0,
+            539.9999389648438
+          ],
+          "reason": "Exact source coordinates, rectangle winding/dash origin, caps and colors"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_a6e6f355f2e3e5b8311f.png",
+          "new_resource": "manual_native_8aab68a4772bbd35b3cd.png",
+          "bounds_bp": [
+            36.0,
+            -44.6400146484375,
+            407.82000732421875,
+            332.3399963378906
+          ],
+          "pixels": [
+            1034,
+            1048
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_dee3a31c6649426a71ac.png",
+          "new_resource": "manual_native_88d08e763398d47209ec.png",
+          "bounds_bp": [
+            414.6000061035156,
+            -0.959991455078125,
+            605.219970703125,
+            285.05999755859375
+          ],
+          "pixels": [
+            531,
+            796
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_156d1ef314a5d6304cd8.png",
+          "new_resource": "manual_native_ce11c48e107cdb9f1ce9.png",
+          "bounds_bp": [
+            434.3999938964844,
+            31.800003051757812,
+            680.5799560546875,
+            284.2200012207031
+          ],
+          "pixels": [
+            685,
+            702
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_3daea7e521217fe4d30e.png",
+          "new_resource": "manual_native_10fa55a1f51b72052184.png",
+          "bounds_bp": [
+            396.9599914550781,
+            92.39997863769531,
+            680.8199462890625,
+            253.8599853515625
+          ],
+          "pixels": [
+            790,
+            450
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_7657619207ff7d89dff4.png",
+          "new_resource": "manual_native_0470bfa83cfbb07df499.png",
+          "bounds_bp": [
+            397.44000244140625,
+            1.5600128173828125,
+            622.8599853515625,
+            241.260009765625
+          ],
+          "pixels": [
+            627,
+            667
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_2f545b4e6a6db07d9e8f.png",
+          "new_resource": "manual_native_25cf236f556634787196.png",
+          "bounds_bp": [
+            395.3999938964844,
+            0.839996337890625,
+            480.9010009765625,
+            182.33999633789062
+          ],
+          "pixels": [
+            239,
+            505
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_de62b8bd1cb50b82ee6c.png",
+          "new_resource": "manual_native_e876d8fad4e4d48cb9b7.png",
+          "bounds_bp": [
+            498.239990234375,
+            1.91998291015625,
+            655.260009765625,
+            285.41998291015625
+          ],
+          "pixels": [
+            437,
+            789
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_da672e72017833cbec77.png",
+          "new_resource": "manual_native_5151b9f0b86d1c6f6e91.png",
+          "bounds_bp": [
+            398.3999938964844,
+            1.55999755859375,
+            474.781005859375,
+            285.29998779296875
+          ],
+          "pixels": [
+            214,
+            789
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_d001080c142b7bbcc774.png",
+          "new_resource": "manual_native_ccf7cdca48dab4093c95.png",
+          "bounds_bp": [
+            456.3599853515625,
+            1.680023193359375,
+            680.699951171875,
+            284.70001220703125
+          ],
+          "pixels": [
+            625,
+            788
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_01f05d10fd936eed051c.png",
+          "new_resource": "manual_native_5498c11b14426d555df1.png",
+          "bounds_bp": [
+            412.20001220703125,
+            1.920013427734375,
+            671.5800170898438,
+            281.94000244140625
+          ],
+          "pixels": [
+            721,
+            779
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_fa535da47b53da6393a6.png",
+          "new_resource": "manual_native_4447dd7fe6be13d4726b.png",
+          "bounds_bp": [
+            396.0,
+            51.47999572753906,
+            678.0599975585938,
+            145.6199951171875
+          ],
+          "pixels": [
+            784,
+            262
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_e4ef836347c21d5fd65d.png",
+          "new_resource": "manual_native_4d7439cf47f63b8d9edc.png",
+          "bounds_bp": [
+            409.0799865722656,
+            9.600006103515625,
+            672.1799926757812,
+            284.2200012207031
+          ],
+          "pixels": [
+            732,
+            764
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_a148ec7e32161cebed76.png",
+          "new_resource": "manual_native_f44613992539e971bb8e.png",
+          "bounds_bp": [
+            395.8800048828125,
+            20.52001953125,
+            681.9000244140625,
+            211.1400146484375
+          ],
+          "pixels": [
+            796,
+            530
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_6d4ad504e74f2ec996cb.png",
+          "new_resource": "manual_native_e9a913e556e60bb52516.png",
+          "bounds_bp": [
+            396.7200012207031,
+            40.32000732421875,
+            649.1400146484375,
+            286.5
+          ],
+          "pixels": [
+            702,
+            685
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_8e806b2bc2a013155e68.png",
+          "new_resource": "manual_native_0dd6447ab72def5e6b83.png",
+          "bounds_bp": [
+            426.9599914550781,
+            2.8800048828125,
+            588.5399780273438,
+            286.6199951171875
+          ],
+          "pixels": [
+            450,
+            789
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_e3a3c4f0ca3d63c38126.png",
+          "new_resource": "manual_native_d8ca6d481e0120c691ea.png",
+          "bounds_bp": [
+            439.67999267578125,
+            3.2400054931640625,
+            679.260009765625,
+            228.77999877929688
+          ],
+          "pixels": [
+            667,
+            627
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_41740df1750baa3d38a5.png",
+          "new_resource": "manual_native_2339694550d51e8ad73c.png",
+          "bounds_bp": [
+            498.6000061035156,
+            1.3190078735351562,
+            680.0999755859375,
+            86.82000732421875
+          ],
+          "pixels": [
+            505,
+            239
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_b5502bef1d01bdf8a0e2.png",
+          "new_resource": "manual_native_84c568af411063fab0b7.png",
+          "bounds_bp": [
+            395.5199890136719,
+            104.15998840332031,
+            679.02001953125,
+            261.17999267578125
+          ],
+          "pixels": [
+            789,
+            437
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_8def279f85921b2bf264.png",
+          "new_resource": "manual_native_bbe8305562cd3c89cddd.png",
+          "bounds_bp": [
+            395.5199890136719,
+            4.320014953613281,
+            679.3800048828125,
+            80.70001220703125
+          ],
+          "pixels": [
+            790,
+            213
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_390a0ffab319fd1f4ce8.png",
+          "new_resource": "manual_native_b360df384f580d926d9f.png",
+          "bounds_bp": [
+            396.1199951171875,
+            62.279998779296875,
+            679.260009765625,
+            286.6199951171875
+          ],
+          "pixels": [
+            788,
+            624
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_71b556520404566ef013.png",
+          "new_resource": "manual_native_c9d3b54a0d780c302a6b.png",
+          "bounds_bp": [
+            397.55999755859375,
+            18.1199951171875,
+            677.7000122070312,
+            277.3800048828125
+          ],
+          "pixels": [
+            779,
+            721
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_3ba0182c9a3da0ce5e10.png",
+          "new_resource": "manual_native_c47f25e96777ec57d7c5.png",
+          "bounds_bp": [
+            535.3200073242188,
+            1.920013427734375,
+            629.4600219726562,
+            283.9800109863281
+          ],
+          "pixels": [
+            262,
+            785
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_9264bc3f72e828217a2e.png",
+          "new_resource": "manual_native_db6992a7ba88c76a30c0.png",
+          "bounds_bp": [
+            396.6000061035156,
+            15.0,
+            671.3399658203125,
+            277.9800109863281
+          ],
+          "pixels": [
+            765,
+            732
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_156f0c9f38c142c5abf2.png",
+          "new_resource": "manual_native_dba98bd1eaab75bdaebc.png",
+          "bounds_bp": [
+            468.9599914550781,
+            0.959991455078125,
+            659.5799560546875,
+            286.97998046875
+          ],
+          "pixels": [
+            531,
+            796
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_7e365182907dcd08d96e.png",
+          "new_resource": "manual_native_e0dbbc346a9869fde5a6.png",
+          "bounds_bp": [
+            393.6000061035156,
+            1.8000030517578125,
+            639.780029296875,
+            254.22000122070312
+          ],
+          "pixels": [
+            685,
+            702
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_c9803c2d077dfed1d504.png",
+          "new_resource": "manual_native_4fa7b6464cd4b3e9aeef.png",
+          "bounds_bp": [
+            393.4800109863281,
+            32.03999328613281,
+            677.219970703125,
+            193.5
+          ],
+          "pixels": [
+            789,
+            449
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_cb8084da974920ec21c4.png",
+          "new_resource": "manual_native_9ba4f0a8f0bb566eb8be.png",
+          "bounds_bp": [
+            451.32000732421875,
+            44.63999938964844,
+            676.8599853515625,
+            284.3399963378906
+          ],
+          "pixels": [
+            628,
+            667
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_d58d669a2dec7d5de5d6.png",
+          "new_resource": "manual_native_0a6b9df2aa1b55fbcfe4.png",
+          "bounds_bp": [
+            593.280029296875,
+            103.55999755859375,
+            678.780029296875,
+            285.17999267578125
+          ],
+          "pixels": [
+            238,
+            506
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_98392cbbccc4c9a23f58.png",
+          "new_resource": "manual_native_9551e2c8a29679685b61.png",
+          "bounds_bp": [
+            418.9200134277344,
+            0.480010986328125,
+            575.9400024414062,
+            284.1000061035156
+          ],
+          "pixels": [
+            438,
+            789
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_c83e143bdc6f982503b0.png",
+          "new_resource": "manual_native_efaf10a8e47e41b6ab49.png",
+          "bounds_bp": [
+            599.4000244140625,
+            0.600006103515625,
+            675.780029296875,
+            284.3399963378906
+          ],
+          "pixels": [
+            213,
+            790
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_2b77a43fdc0f82499ba1.png",
+          "new_resource": "manual_native_5c640115ab51d09585e3.png",
+          "bounds_bp": [
+            393.4800109863281,
+            1.199981689453125,
+            617.8200073242188,
+            284.3399963378906
+          ],
+          "pixels": [
+            624,
+            788
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_33bca88d9019c209cbd4.png",
+          "new_resource": "manual_native_15f647f4ee2bebbab808.png",
+          "bounds_bp": [
+            402.7200012207031,
+            3.959991455078125,
+            661.97998046875,
+            284.1000061035156
+          ],
+          "pixels": [
+            722,
+            779
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_26843ad254a8cefced45.png",
+          "new_resource": "manual_native_f91e89c74771ee0887bc.png",
+          "bounds_bp": [
+            396.1199951171875,
+            140.27999877929688,
+            678.1799926757812,
+            234.54000854492188
+          ],
+          "pixels": [
+            785,
+            263
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_7af1a4d9d68d4126ce91.png",
+          "new_resource": "manual_native_19951fea8b6e83a43abb.png",
+          "bounds_bp": [
+            402.1199951171875,
+            1.680023193359375,
+            665.0999755859375,
+            276.4200134277344
+          ],
+          "pixels": [
+            731,
+            765
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_f452fd5094b0378cb780.png",
+          "new_resource": "manual_native_01fb46b2fb1400290e85.png",
+          "bounds_bp": [
+            402.1199951171875,
+            5.279998779296875,
+            674.0999755859375,
+            282.17999267578125
+          ],
+          "pixels": [
+            756,
+            771
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_44a0f007e2639b11a567.png",
+          "new_resource": "manual_native_2c2475b2fd53f178a05a.png",
+          "bounds_bp": [
+            403.0799865722656,
+            8.03997802734375,
+            679.97998046875,
+            280.0199890136719
+          ],
+          "pixels": [
+            771,
+            757
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_b26f1b3c9ba4146411d4.png",
+          "new_resource": "manual_native_2c2475b2fd53f178a05a.png",
+          "bounds_bp": [
+            403.0799865722656,
+            8.03997802734375,
+            679.97998046875,
+            280.0199890136719
+          ],
+          "pixels": [
+            771,
+            757
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_e032ad61f9a5f36d95dd.png",
+          "new_resource": "manual_native_c07fb5d8c8060f8182aa.png",
+          "bounds_bp": [
+            401.3999938964844,
+            0.600006103515625,
+            668.3399658203125,
+            282.8999938964844
+          ],
+          "pixels": [
+            742,
+            786
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_3ff9dd80db65c0bce481.png",
+          "new_resource": "manual_native_e193d3742fb845154edc.png",
+          "bounds_bp": [
+            439.67999267578125,
+            3.47998046875,
+            674.0999755859375,
+            283.6199951171875
+          ],
+          "pixels": [
+            652,
+            780
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_20b44c23863d66a10ffd.png",
+          "new_resource": "manual_native_fca98d562f1d50407691.png",
+          "bounds_bp": [
+            480.1199951171875,
+            0.84002685546875,
+            585.5399780273438,
+            283.1400146484375
+          ],
+          "pixels": [
+            294,
+            785
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_91134829fe328af32cc6.png",
+          "new_resource": "manual_native_2911c18d7473dadc0c77.png",
+          "bounds_bp": [
+            404.2799987792969,
+            2.639984130859375,
+            672.4200439453125,
+            285.41998291015625
+          ],
+          "pixels": [
+            746,
+            787
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_0f1b460c4f798f66e21b.png",
+          "new_resource": "manual_native_f063587b3ba49aaa886f.png",
+          "bounds_bp": [
+            398.760009765625,
+            6.0,
+            681.0599975585938,
+            272.94000244140625
+          ],
+          "pixels": [
+            786,
+            743
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_3054a7e65546aa97a019.png",
+          "new_resource": "manual_native_3f1a2a625d49e247ffaf.png",
+          "bounds_bp": [
+            398.1600036621094,
+            44.28001403808594,
+            678.1799926757812,
+            278.70001220703125
+          ],
+          "pixels": [
+            779,
+            652
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_672c17ce82cab10165de.png",
+          "new_resource": "manual_native_8afacd1ec5281b99ce05.png",
+          "bounds_bp": [
+            398.6400146484375,
+            84.72001647949219,
+            680.9400024414062,
+            190.1400146484375
+          ],
+          "pixels": [
+            785,
+            294
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_9b960bae1c829d36659c.png",
+          "new_resource": "manual_native_cd540033be9159205592.png",
+          "bounds_bp": [
+            396.3599853515625,
+            8.879974365234375,
+            679.1400146484375,
+            277.0199890136719
+          ],
+          "pixels": [
+            786,
+            746
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_e317e0c87ad64a46e860.png",
+          "new_resource": "manual_native_68da97eb7419e0b0d354.png",
+          "bounds_bp": [
+            397.67999267578125,
+            17.040008544921875,
+            679.97998046875,
+            283.9800109863281
+          ],
+          "pixels": [
+            786,
+            743
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_8c5bdc401d376cbddd93.png",
+          "new_resource": "manual_native_cbf7d9fabb146a941332.png",
+          "bounds_bp": [
+            400.55999755859375,
+            11.279983520507812,
+            680.7000122070312,
+            245.57998657226562
+          ],
+          "pixels": [
+            780,
+            652
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_ba06913ea2bd9a695711.png",
+          "new_resource": "manual_native_0dc2de116ba8f90cfb38.png",
+          "bounds_bp": [
+            397.79998779296875,
+            99.84001159667969,
+            680.219970703125,
+            205.260009765625
+          ],
+          "pixels": [
+            785,
+            294
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_f1b9faab91275398a104.png",
+          "new_resource": "manual_native_e51ae586ba28e53af0bc.png",
+          "bounds_bp": [
+            399.6000061035156,
+            12.959991455078125,
+            682.3800048828125,
+            281.1000061035156
+          ],
+          "pixels": [
+            786,
+            746
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_de0b92aa2ac9b8bade06.png",
+          "new_resource": "manual_native_7259fb3edd9a8e09be7c.png",
+          "bounds_bp": [
+            401.760009765625,
+            95.87899017333984,
+            677.219970703125,
+            174.17999267578125
+          ],
+          "pixels": [
+            766,
+            219
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_c51918bdb462de345f8f.png",
+          "new_resource": "manual_native_8f84d9ddc110f3afa236.png",
+          "bounds_bp": [
+            400.55999755859375,
+            43.91999053955078,
+            679.3800048828125,
+            108.17999267578125
+          ],
+          "pixels": [
+            776,
+            179
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_98bef0b76e9041bd43cf.png",
+          "new_resource": "manual_native_2d0abd4abb239e09a537.png",
+          "bounds_bp": [
+            443.2799987792969,
+            5.52001953125,
+            644.0999755859375,
+            284.58001708984375
+          ],
+          "pixels": [
+            559,
+            776
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_b9c19b9f8141b3335156.png",
+          "new_resource": "manual_native_35fbdb5d30eed9aa4791.png",
+          "bounds_bp": [
+            398.3999938964844,
+            7.91998291015625,
+            576.780029296875,
+            258.29998779296875
+          ],
+          "pixels": [
+            497,
+            696
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_577f6e81258542b25893.png",
+          "new_resource": "manual_native_442228146efc1ad5bd20.png",
+          "bounds_bp": [
+            400.32000732421875,
+            3.2400054931640625,
+            505.739990234375,
+            183.54000854492188
+          ],
+          "pixels": [
+            294,
+            502
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_89daf33a29020103a93a.png",
+          "new_resource": "manual_native_a8b485e29c95328887fd.png",
+          "bounds_bp": [
+            525.5999755859375,
+            32.63999938964844,
+            677.4599609375,
+            286.5
+          ],
+          "pixels": [
+            423,
+            707
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_2fe132dc69403776991c.png",
+          "new_resource": "manual_native_a17886235627eec29a7d.png",
+          "bounds_bp": [
+            401.0400085449219,
+            166.92001342773438,
+            517.739990234375,
+            281.82000732421875
+          ],
+          "pixels": [
+            325,
+            321
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_87529aac3e6dc5cb4e38.png",
+          "new_resource": "manual_native_808e1ed56ae545634db5.png",
+          "bounds_bp": [
+            402.8399963378906,
+            105.59999084472656,
+            675.1799926757812,
+            254.57998657226562
+          ],
+          "pixels": [
+            757,
+            415
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_2a12c3a3109280f245fe.png",
+          "new_resource": "manual_native_562dd131879f06164c2b.png",
+          "bounds_bp": [
+            402.6000061035156,
+            7.800018310546875,
+            670.1400146484375,
+            172.98001098632812
+          ],
+          "pixels": [
+            744,
+            460
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_4ec1868ff787458617d4.png",
+          "new_resource": "manual_native_4de3e5383849b0f97661.png",
+          "bounds_bp": [
+            512.280029296875,
+            6.600006103515625,
+            590.5800170898438,
+            282.05999755859375
+          ],
+          "pixels": [
+            218,
+            766
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_a731dbbe330a67da4672.png",
+          "new_resource": "manual_native_881ffcb7c261128913cc.png",
+          "bounds_bp": [
+            401.8800048828125,
+            48.1199951171875,
+            680.9400024414062,
+            248.94000244140625
+          ],
+          "pixels": [
+            776,
+            559
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_430ad9260cf5aebb9f89.png",
+          "new_resource": "manual_native_06956d19b89110a48900.png",
+          "bounds_bp": [
+            428.1600036621094,
+            3.239990234375,
+            678.5400390625,
+            181.6199951171875
+          ],
+          "pixels": [
+            697,
+            496
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_c60185ef8db093f305a7.png",
+          "new_resource": "manual_native_aaf10cdb8cdab07c9df6.png",
+          "bounds_bp": [
+            502.79998779296875,
+            5.1599884033203125,
+            683.0999755859375,
+            110.57998657226562
+          ],
+          "pixels": [
+            502,
+            294
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_388a5b1943aad024ddea.png",
+          "new_resource": "manual_native_d83a35a2129369ce3b1f.png",
+          "bounds_bp": [
+            399.8399963378906,
+            130.4399871826172,
+            653.8200073242188,
+            282.29998779296875
+          ],
+          "pixels": [
+            707,
+            423
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_df74079652deae9a4fa2.png",
+          "new_resource": "manual_native_0b7f43aae91977dc35bb.png",
+          "bounds_bp": [
+            404.6400146484375,
+            5.8799896240234375,
+            519.5400390625,
+            122.57998657226562
+          ],
+          "pixels": [
+            320,
+            325
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_2bbecf02c1b9c7a89c56.png",
+          "new_resource": "manual_native_f819ae5cd2f897814554.png",
+          "bounds_bp": [
+            431.8800048828125,
+            7.67999267578125,
+            580.739990234375,
+            280.0199890136719
+          ],
+          "pixels": [
+            415,
+            758
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_205797d03108c1da7e43.png",
+          "new_resource": "manual_native_6466e879d23fd7bc463c.png",
+          "bounds_bp": [
+            513.3599853515625,
+            7.44000244140625,
+            678.6599731445312,
+            274.9800109863281
+          ],
+          "pixels": [
+            460,
+            745
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_d7d8c8efe12da2302c1d.png",
+          "new_resource": "manual_native_5f4274d7589983330d62.png",
+          "bounds_bp": [
+            398.2799987792969,
+            115.3189926147461,
+            673.739990234375,
+            193.6199951171875
+          ],
+          "pixels": [
+            766,
+            219
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_dd444013a935fddae0ba.png",
+          "new_resource": "manual_native_39377f33cc0554c8dcc5.png",
+          "bounds_bp": [
+            431.2799987792969,
+            4.920013427734375,
+            632.219970703125,
+            283.9800109863281
+          ],
+          "pixels": [
+            559,
+            777
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_83daa59a79db921d15ab.png",
+          "new_resource": "manual_native_e956c29a5033e0b4d66a.png",
+          "bounds_bp": [
+            498.7200012207031,
+            31.199981689453125,
+            676.97998046875,
+            281.5799865722656
+          ],
+          "pixels": [
+            496,
+            697
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_3eb6db4f94048ef0224a.png",
+          "new_resource": "manual_native_f31c17e29a7c11046a2e.png",
+          "bounds_bp": [
+            569.6400146484375,
+            105.84001159667969,
+            675.0599975585938,
+            286.1400146484375
+          ],
+          "pixels": [
+            294,
+            502
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_590c86a180864d63ef7a.png",
+          "new_resource": "manual_native_28c59096c90a5148fa73.png",
+          "bounds_bp": [
+            397.9200134277344,
+            2.8799896240234375,
+            549.780029296875,
+            256.8599853515625
+          ],
+          "pixels": [
+            423,
+            706
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_4d322eeffda473c8bdf9.png",
+          "new_resource": "manual_native_0679dedc878ee9251c56.png",
+          "bounds_bp": [
+            400.20001220703125,
+            34.91999816894531,
+            672.5400390625,
+            183.77999877929688
+          ],
+          "pixels": [
+            758,
+            414
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_992cd8f2e408666d890f.png",
+          "new_resource": "manual_native_48c36a929d6a5a52d72b.png",
+          "bounds_bp": [
+            405.3599853515625,
+            116.40000915527344,
+            672.9000244140625,
+            281.70001220703125
+          ],
+          "pixels": [
+            744,
+            460
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        },
+        {
+          "kind": "native_image_placement",
+          "old_resource": "office_bb81ccb282b76072e3df.png",
+          "new_resource": "manual_native_3f8ca164b8a0be3b5ef8.png",
+          "bounds_bp": [
+            20.399999618530273,
+            251.88003540039062,
+            392.2200012207031,
+            579.9000244140625
+          ],
+          "pixels": [
+            1034,
+            913
+          ],
+          "reason": "Individual object resolution and exact affine placement from source PDF"
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,13 @@
 {
-  "sampled": 60,
+  "templates_compiled_and_source_compared": 565,
   "near_blank": [],
   "previews_checked_for_near_blank": 565,
-  "original_overflow_templates_visually_reviewed": 11,
-  "font_specimen": "Bilingual regular/bold plus integrals, fractions, radicals and Greek letters verified",
-  "converter_smoke": "PPTX conversion and compilation with Times New Roman, SimSun and Cambria Math passed"
+  "manually_adjusted_pages": 16,
+  "manual_adjustments": 477,
+  "visually_reviewed_pages": 41,
+  "remaining_automatic_review_flags": 0,
+  "mean_ssim_before": 0.913328210619469,
+  "mean_ssim_after": 0.9912583185840708,
+  "comparison_report": "conversion-audit.json",
+  "converter_smoke": "Default PPTX CLI passed with precise_text_metrics_from_office_pdf=true; both ZIPs mapped to 26 collections / 565 templates"
 }

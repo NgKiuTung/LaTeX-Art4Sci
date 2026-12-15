@@ -1,36 +1,40 @@
 {
-  "explicit_layout_changes": [
-    "templates/01_math_modeling_flowcharts/flowchart_2/slide_002.tex",
-    "templates/01_math_modeling_flowcharts/flowchart_2/slide_005.tex",
-    "templates/01_math_modeling_flowcharts/flowchart_4/slide_007.tex",
-    "templates/01_math_modeling_flowcharts/flowchart_4/slide_010.tex",
-    "templates/01_math_modeling_flowcharts/flowchart_4/slide_015.tex",
-    "templates/01_math_modeling_flowcharts/flowchart_4/slide_021.tex",
-    "templates/01_math_modeling_flowcharts/flowchart_4/slide_036.tex"
-  ],
-  "methods": [
-    "Wrap long acronym lists within their original rectangles",
-    "Add an explicit line break to the grouped label",
-    "Use natural-width boxes for single icon glyphs",
-    "Center section headings within their own columns to prevent neighboring titles from overlapping"
-  ],
-  "original_warning_sources": [
-    "templates/01_math_modeling_flowcharts/flowchart_2/slide_002.tex",
-    "templates/01_math_modeling_flowcharts/flowchart_2/slide_005.tex",
-    "templates/01_math_modeling_flowcharts/flowchart_2/slide_006.tex",
-    "templates/01_math_modeling_flowcharts/flowchart_4/slide_007.tex",
-    "templates/01_math_modeling_flowcharts/flowchart_4/slide_027.tex",
-    "templates/01_math_modeling_flowcharts/flowchart_4/slide_031.tex",
-    "templates/01_math_modeling_flowcharts/flowchart_4/slide_035.tex",
-    "templates/01_math_modeling_flowcharts/flowchart_4/slide_036.tex",
-    "templates/01_math_modeling_flowcharts/flowchart_4/slide_040.tex",
-    "templates/02_research_roadmaps/template_20251016/template.tex",
-    "templates/03_scientific_assets_452/ppt_materials_410/slide_015.tex"
-  ],
-  "font_policy": {
-    "latin": "Times New Roman Regular/Bold",
-    "cjk": "SimSun, synthetic bold",
-    "math": "Cambria Math",
-    "non_math_style": "upright"
+  "historical_note": "Earlier 11-template overflow repairs are recorded below; all 565 templates have since been reconverted and strictly revalidated. Current page adjustments: manual-adjustments.json.",
+  "current_overflow_warnings": 0,
+  "previous_release": {
+    "explicit_layout_changes": [
+      "templates/01_math_modeling_flowcharts/flowchart_2/slide_002.tex",
+      "templates/01_math_modeling_flowcharts/flowchart_2/slide_005.tex",
+      "templates/01_math_modeling_flowcharts/flowchart_4/slide_007.tex",
+      "templates/01_math_modeling_flowcharts/flowchart_4/slide_010.tex",
+      "templates/01_math_modeling_flowcharts/flowchart_4/slide_015.tex",
+      "templates/01_math_modeling_flowcharts/flowchart_4/slide_021.tex",
+      "templates/01_math_modeling_flowcharts/flowchart_4/slide_036.tex"
+    ],
+    "methods": [
+      "Wrap long acronym lists within their original rectangles",
+      "Add an explicit line break to the grouped label",
+      "Use natural-width boxes for single icon glyphs",
+      "Center section headings within their own columns to prevent neighboring titles from overlapping"
+    ],
+    "original_warning_sources": [
+      "templates/01_math_modeling_flowcharts/flowchart_2/slide_002.tex",
+      "templates/01_math_modeling_flowcharts/flowchart_2/slide_005.tex",
+      "templates/01_math_modeling_flowcharts/flowchart_2/slide_006.tex",
+      "templates/01_math_modeling_flowcharts/flowchart_4/slide_007.tex",
+      "templates/01_math_modeling_flowcharts/flowchart_4/slide_027.tex",
+      "templates/01_math_modeling_flowcharts/flowchart_4/slide_031.tex",
+      "templates/01_math_modeling_flowcharts/flowchart_4/slide_035.tex",
+      "templates/01_math_modeling_flowcharts/flowchart_4/slide_036.tex",
+      "templates/01_math_modeling_flowcharts/flowchart_4/slide_040.tex",
+      "templates/02_research_roadmaps/template_20251016/template.tex",
+      "templates/03_scientific_assets_452/ppt_materials_410/slide_015.tex"
+    ],
+    "font_policy": {
+      "latin": "Times New Roman Regular/Bold",
+      "cjk": "SimSun, synthetic bold",
+      "math": "Cambria Math",
+      "non_math_style": "upright"
+    }
   }
 }
