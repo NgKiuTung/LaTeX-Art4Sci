@@ -4,9 +4,11 @@
 \documentclass{article}
 \usepackage[paperwidth=33.867cm,paperheight=19.050cm,margin=0pt]{geometry}
 \usepackage{fontspec}
-\setmainfont{Noto Serif}
-\setsansfont{Noto Sans}
-\renewcommand{\familydefault}{\sfdefault}
+\setmainfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\setsansfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\renewcommand{\familydefault}{\rmdefault}
+\usepackage{unicode-math}
+\setmathfont{Cambria Math}
 \usepackage{xcolor}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,calc,shapes.geometric,decorations.pathreplacing,fadings}
@@ -47,18 +49,18 @@
   \path[draw=c004, line width=4.50pt] (28.939,5.666) -- (28.919,5.419) -- (28.862,5.177) -- (28.767,4.948) -- (28.637,4.737) -- (28.476,4.548) -- (28.287,4.387) -- (28.076,4.258) -- (27.847,4.163) -- (27.606,4.105) -- (27.358,4.085) -- (27.111,4.105) -- (26.870,4.163) -- (26.641,4.258) -- (26.430,4.387) -- (26.241,4.548) -- (26.080,4.737) -- (25.950,4.948) -- (25.855,5.177) -- (25.798,5.419) -- (25.778,5.666) -- (25.798,5.913) -- (25.855,6.154) -- (25.950,6.383) -- (26.080,6.595) -- (26.241,6.783) -- (26.430,6.944) -- (26.641,7.074) -- (26.870,7.169) -- (27.111,7.227) -- (27.358,7.246) -- (27.606,7.227) -- (27.847,7.169) -- (28.076,7.074) -- (28.287,6.944) -- (28.476,6.783) -- (28.637,6.595) -- (28.767,6.383) -- (28.862,6.154) -- (28.919,5.913) -- cycle;
   \node[anchor=center, align=center, inner sep=0.5pt, text width=3.10cm] at (3.772,8.572) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c007}\bfseries Programming}};
   \node[anchor=center, align=center, inner sep=0.5pt, text width=2.37cm] at (6.794,10.859) {{\fontsize{16.0pt}{18.9pt}\selectfont\color{c007}\bfseries Testing}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.33cm] at (6.781,12.112) {{\fontsize{32.0pt}{37.8pt}\selectfont\color{c007}{\ArtFourSciIcons }}};
+  \node[anchor=center, align=center, inner sep=0.5pt] at (6.781,12.112) {{\fontsize{32.0pt}{37.8pt}\selectfont\color{c007}{\ArtFourSciIcons }}};
   \node[anchor=center, align=center, inner sep=0.5pt, text width=3.47cm] at (10.533,8.558) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries Development}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.33cm] at (10.549,9.901) {{\fontsize{36.0pt}{42.5pt}\selectfont\color{c007}{\ArtFourSciIcons }}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.33cm] at (3.772,9.360) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c007}{\ArtFourSciIcons }}};
+  \node[anchor=center, align=center, inner sep=0.5pt] at (10.549,9.901) {{\fontsize{36.0pt}{42.5pt}\selectfont\color{c007}{\ArtFourSciIcons }}};
+  \node[anchor=center, align=center, inner sep=0.5pt] at (3.772,9.360) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c007}{\ArtFourSciIcons }}};
   \node[anchor=center, align=center, inner sep=0.5pt, text width=2.23cm] at (24.252,2.838) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c007}\bfseries Approval}};
   \node[anchor=center, align=center, inner sep=0.5pt, text width=2.99cm] at (28.090,9.058) {{\fontsize{16.0pt}{18.9pt}\selectfont\color{c007}\bfseries Feedback}};
   \node[anchor=center, align=center, inner sep=0.5pt, text width=1.91cm] at (27.358,5.133) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c007}\bfseries Final}\\{\fontsize{12.0pt}{14.2pt}\selectfont\color{c007}\bfseries Testing}};
   \node[anchor=center, align=center, inner sep=0.5pt, text width=2.06cm] at (24.229,11.828) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c007}\bfseries Delivery}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.33cm] at (24.178,12.779) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c007}{\ArtFourSciIcons }}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.33cm] at (27.358,6.329) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c007}{\ArtFourSciIcons }}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.33cm] at (24.249,3.689) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c007}{\ArtFourSciIcons }}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.33cm] at (28.090,10.074) {{\fontsize{36.0pt}{42.5pt}\selectfont\color{c007}{\ArtFourSciIcons }}};
+  \node[anchor=center, align=center, inner sep=0.5pt] at (24.178,12.779) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c007}{\ArtFourSciIcons }}};
+  \node[anchor=center, align=center, inner sep=0.5pt] at (27.358,6.329) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c007}{\ArtFourSciIcons }}};
+  \node[anchor=center, align=center, inner sep=0.5pt] at (24.249,3.689) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c007}{\ArtFourSciIcons }}};
+  \node[anchor=center, align=center, inner sep=0.5pt] at (28.090,10.074) {{\fontsize{36.0pt}{42.5pt}\selectfont\color{c007}{\ArtFourSciIcons }}};
   \path[fill=c008] (11.844,5.273) .. controls (12.178,5.273) and (12.484,5.392) .. (12.728,5.585) .. controls (13.022,5.188) and (13.492,4.933) .. (14.025,4.933) .. controls (14.489,4.933) and (14.903,5.125) .. (15.203,5.437) .. controls (15.531,5.125) and (15.973,4.933) .. (16.460,4.933) .. controls (17.100,4.933) and (17.667,5.262) .. (17.995,5.755) .. controls (18.454,5.352) and (19.060,5.103) .. (19.723,5.103) .. controls (20.261,5.103) and (20.765,5.267) .. (21.184,5.551) .. controls (21.417,5.381) and (21.706,5.273) .. (22.023,5.273) .. controls (22.799,5.273) and (23.433,5.908) .. (23.433,6.685) .. controls (23.433,6.872) and (23.394,7.053) .. (23.331,7.218) .. controls (23.156,7.643) and (22.776,7.972) .. (22.317,8.068) .. controls (22.147,9.350) and (21.049,10.342) .. (19.723,10.342) .. controls (19.496,10.342) and (19.281,10.314) .. (19.072,10.263) .. controls (18.743,11.267) and (17.803,11.992) .. (16.698,11.992) .. controls (15.316,11.992) and (14.195,10.870) .. (14.195,9.486) .. controls (14.195,9.412) and (14.200,9.333) .. (14.206,9.259) .. controls (14.166,9.259) and (14.127,9.265) .. (14.087,9.265) .. controls (13.464,9.265) and (12.943,8.828) .. (12.807,8.244) .. controls (12.790,8.153) and (12.779,8.051) .. (12.779,7.955) .. controls (12.779,7.876) and (12.784,7.802) .. (12.796,7.728) .. controls (12.773,7.751) and (12.745,7.774) .. (12.716,7.796) .. controls (12.478,7.983) and (12.172,8.097) .. (11.844,8.097) .. controls (11.068,8.097) and (10.433,7.467) .. (10.433,6.685) .. controls (10.433,6.345) and (10.558,6.027) .. (10.762,5.783) .. controls (11.023,5.471) and (11.408,5.273) .. (11.844,5.273) -- cycle;
   \node[anchor=center, align=center, inner sep=0.5pt, text width=2.39cm] at (17.107,8.618) {{\fontsize{16.0pt}{18.9pt}\selectfont\color{c007}\bfseries Startup}};
   \node[anchor=center, align=center, inner sep=0.5pt, text width=6.99cm] at (17.107,7.213) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}Suitable for all category}{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}, Lorem Ipsum is not simply random text.}};

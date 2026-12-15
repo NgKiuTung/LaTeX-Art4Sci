@@ -87,6 +87,8 @@ def compile_one(tex: Path, args, engine: str):
                     row['preview'] = preview.relative_to(ROOT).as_posix()
         if missing:
             raise ValueError(f'{len(missing)} missing character warning(s)')
+        if getattr(args, 'strict_layout', False) and any(w.startswith('Overfull') for w in warnings):
+            raise ValueError('Text overflow found; inspect the layout warnings')
         row['status'] = 'passed'
     except subprocess.TimeoutExpired:
         row['error'] = f'Compilation timed out after {args.timeout}s'
@@ -107,6 +109,7 @@ def main():
     parser.add_argument('--previews', action='store_true', help='Render previews with PyMuPDF')
     parser.add_argument('--preview-width', type=int, default=1200)
     parser.add_argument('--resume', action='store_true', help='Reuse existing PDFs and rerun validation')
+    parser.add_argument('--strict-layout', action='store_true', help='Fail validation on any overfull text box')
     args = parser.parse_args()
     if args.jobs < 1 or args.timeout < 1 or args.preview_width < 1:
         parser.error('jobs, timeout and preview-width must be positive')
@@ -143,6 +146,7 @@ def main():
     rows.sort(key=lambda row: row['source'])
     report = {'built_at_utc': datetime.now(timezone.utc).isoformat(), 'compiler': version,
               'target': target.relative_to(ROOT).as_posix(), 'templates': len(rows),
+              'strict_layout': args.strict_layout,
               'passed': sum(row['status'] == 'passed' for row in rows),
               'failed': sum(row['status'] != 'passed' for row in rows),
               'seconds': round(time.monotonic() - started, 2), 'results': rows}

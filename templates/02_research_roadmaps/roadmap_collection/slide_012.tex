@@ -4,9 +4,11 @@
 \documentclass{article}
 \usepackage[paperwidth=25.400cm,paperheight=19.050cm,margin=0pt]{geometry}
 \usepackage{fontspec}
-\setmainfont{Noto Serif}
-\setsansfont{Noto Sans}
-\renewcommand{\familydefault}{\sfdefault}
+\setmainfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\setsansfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\renewcommand{\familydefault}{\rmdefault}
+\usepackage{unicode-math}
+\setmathfont{Cambria Math}
 \usepackage{graphicx}
 \usepackage{xcolor}
 \usepackage{tikz}
@@ -94,10 +96,10 @@
   \path[draw=c006, line width=1.00pt, dash pattern=on 1.1pt off 2.0pt] (5.465,13.296) -- (22.165,13.296);
   \path[draw=c006, line width=1.00pt, dash pattern=on 1.1pt off 2.0pt] (5.440,7.338) -- (22.140,7.338);
   \path[draw=c001, line width=1.00pt, dash pattern=on 1.1pt off 2.0pt] (15.909,17.052) -- (15.947,1.268);
-  \node[anchor=north, align=center, inner sep=0.5pt, text width=2.52cm] at (6.365,16.979) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries {\ArtFourSciEnclosed ①}}{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries  }{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries \itshape Text}};
-  \node[anchor=north, align=center, inner sep=0.5pt, text width=2.52cm] at (6.257,13.254) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries {\ArtFourSciEnclosed ②}}{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries \itshape Text}};
+  \node[anchor=north, align=center, inner sep=0.5pt, text width=2.52cm] at (6.365,16.979) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries {\ArtFourSciEnclosed ①}}{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries  }{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries Text}};
+  \node[anchor=north, align=center, inner sep=0.5pt, text width=2.52cm] at (6.257,13.254) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries {\ArtFourSciEnclosed ②}}{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries Text}};
   \node[anchor=north, align=center, inner sep=0.5pt, text width=2.52cm] at (6.257,7.295) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries {\ArtFourSciEnclosed ③}}{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries Text}};
-  \node[anchor=north, align=center, inner sep=0.5pt, text width=2.52cm] at (16.858,16.979) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries \itshape  Text}};
+  \node[anchor=north, align=center, inner sep=0.5pt, text width=2.52cm] at (16.858,16.979) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c007}\bfseries  Text}};
   \node[anchor=north, align=center, inner sep=0.5pt, text width=1.71cm] at (20.413,15.648) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c001}text}};
   \node[anchor=north, align=center, inner sep=0.5pt, text width=1.71cm] at (20.413,13.413) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c001}text}};
   \node[anchor=north, align=center, inner sep=0.5pt, text width=1.71cm] at (20.565,10.681) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c001}text}};

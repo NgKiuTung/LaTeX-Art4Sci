@@ -925,13 +925,11 @@ class SlideToTikZConverter:
                     rPr = child.find(f"{A}rPr")
                     fs = 12.0
                     bold = False
-                    italic = False
                     rgb = default_rgb
                     if rPr is not None:
                         if rPr.get("sz"):
                             fs = max(5.0, float(rPr.get("sz")) / 100.0)
                         bold = rPr.get("b") in ("1", "true")
-                        italic = rPr.get("i") in ("1", "true")
                         sf = rPr.find(f"{A}solidFill")
                         if sf is not None:
                             res = self.theme.resolve_color_elem(sf)
@@ -943,8 +941,7 @@ class SlideToTikZConverter:
                     styled = f"{{\\fontsize{{{fs:.1f}pt}}{{{lead:.1f}pt}}\\selectfont\\color{{{cname}}}"
                     if bold:
                         styled += "\\bfseries "
-                    if italic:
-                        styled += "\\itshape "
+                    # The project uses upright regular/bold text; italic is reserved for math.
                     styled += txt + "}"
                     run_strs.append(styled)
                 elif tag == "br":
@@ -1125,24 +1122,11 @@ class SlideToTikZConverter:
             f"\\definecolor{{{cname}}}{{HTML}}{{{hexv}}}"
             for hexv, cname in self.colors.items()
         )
-        font_setup = (
-            "\\usepackage{fontspec}\n"
-            "\\usepackage{babel}\n"
-            "\\babelprovide[import, main]{chinese}\n"
-            "% Noto SC is the Google Fonts family name; older installations use CJK SC.\n"
-            "\\IfFontExistsTF{Noto Serif SC}\n"
-            "  {\\babelfont{rm}{Noto Serif SC}}\n"
-            "  {\\babelfont{rm}{Noto Serif CJK SC}}\n"
-            "\\IfFontExistsTF{Noto Sans SC}\n"
-            "  {\\babelfont{sf}{Noto Sans SC}}\n"
-            "  {\\babelfont{sf}{Noto Sans CJK SC}}\n"
-            "\\renewcommand{\\familydefault}{\\sfdefault}\n"
-            if any_cjk else
-            "\\usepackage{fontspec}\n"
-            "\\setmainfont{Noto Serif}\n"
-            "\\setsansfont{Noto Sans}\n"
-            "\\renewcommand{\\familydefault}{\\sfdefault}\n"
-        )
+        try:
+            from .typography import font_setup as project_font_setup
+        except ImportError:
+            from typography import font_setup as project_font_setup
+        font_setup = project_font_setup(any_cjk)
         gfx_pkg = "\\usepackage{graphicx}\n" if used_assets else ""
 
         tex = f"""% !TEX program = lualatex
@@ -1172,6 +1156,11 @@ class SlideToTikZConverter:
         except ImportError:
             from symbol_fonts import apply_symbol_fonts
         tex = apply_symbol_fonts(tex)
+        try:
+            from .typography import apply_math_symbols
+        except ImportError:
+            from typography import apply_math_symbols
+        tex = apply_math_symbols(tex)
         return tex, {
             "width_cm": round(self.slide_w_cm, 2),
             "height_cm": round(self.slide_h_cm, 2),

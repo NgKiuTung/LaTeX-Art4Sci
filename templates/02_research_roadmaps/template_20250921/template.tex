@@ -4,9 +4,11 @@
 \documentclass{article}
 \usepackage[paperwidth=59.999cm,paperheight=89.998cm,margin=0pt]{geometry}
 \usepackage{fontspec}
-\setmainfont{Noto Serif}
-\setsansfont{Noto Sans}
-\renewcommand{\familydefault}{\sfdefault}
+\setmainfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\setsansfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\renewcommand{\familydefault}{\rmdefault}
+\usepackage{unicode-math}
+\setmathfont{Cambria Math}
 \usepackage{graphicx}
 \usepackage{xcolor}
 \usepackage{tikz}
@@ -90,7 +92,7 @@
   \path[draw=c003, line width=6.00pt] (10.724,36.183) -- (12.254,36.183);
   \path[draw=c003, line width=6.00pt] (11.525,35.489) -- (11.525,37.019);
   \node[inner sep=0pt] at (29.689,68.502) {\includegraphics[width=36.398cm,height=32.670cm]{assets/s001_img01.png}};
-  \node[anchor=center, align=justify, inner sep=0.5pt, text width=56.33cm] at (29.884,87.100) {{\fontsize{36.0pt}{42.5pt}\selectfont\color{c017}Long, S., Li, Y., Wu, C., Xu, B., \& Fan, W. (2024, October). HPHS: Hierarchical Planning based on Hybrid Frontier Sampling for Unknown Environments Exploration. In }{\fontsize{36.0pt}{42.5pt}\selectfont\color{c017}2024 IEEE/RSJ International Conference on Intelligent Robots and Systems }{\fontsize{36.0pt}{42.5pt}\selectfont\color{c017}\itshape (IROS)}{\fontsize{36.0pt}{42.5pt}\selectfont\color{c017} (pp. 12056-12063). IEEE.}};
+  \node[anchor=center, align=justify, inner sep=0.5pt, text width=56.33cm] at (29.884,87.100) {{\fontsize{36.0pt}{42.5pt}\selectfont\color{c017}Long, S., Li, Y., Wu, C., Xu, B., \& Fan, W. (2024, October). HPHS: Hierarchical Planning based on Hybrid Frontier Sampling for Unknown Environments Exploration. In }{\fontsize{36.0pt}{42.5pt}\selectfont\color{c017}2024 IEEE/RSJ International Conference on Intelligent Robots and Systems }{\fontsize{36.0pt}{42.5pt}\selectfont\color{c017}(IROS)}{\fontsize{36.0pt}{42.5pt}\selectfont\color{c017} (pp. 12056-12063). IEEE.}};
   \path[draw=c014, line width=6.00pt, -{Triangle[length=16.8pt,width=13.4pt]}] (8.030,23.657) -- (8.079,27.341);
   \path[draw=c014, line width=6.00pt, -{Triangle[length=16.8pt,width=13.4pt]}] (12.864,16.259) -- (14.584,16.259);
   \path[draw=c015, line width=6.00pt, -{Triangle[length=16.8pt,width=13.4pt]}] (14.584,4.622) -- (12.840,4.622);

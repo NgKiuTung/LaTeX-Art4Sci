@@ -4,16 +4,18 @@
 \documentclass{article}
 \usepackage[paperwidth=19.050cm,paperheight=25.400cm,margin=0pt]{geometry}
 \usepackage{fontspec}
+\setmainfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\setsansfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\renewcommand{\familydefault}{\rmdefault}
+\usepackage{unicode-math}
+\setmathfont{Cambria Math}
 \usepackage{babel}
-\babelprovide[import, main]{chinese}
-% Noto SC is the Google Fonts family name; older installations use CJK SC.
-\IfFontExistsTF{Noto Serif SC}
-  {\babelfont{rm}{Noto Serif SC}}
-  {\babelfont{rm}{Noto Serif CJK SC}}
-\IfFontExistsTF{Noto Sans SC}
-  {\babelfont{sf}{Noto Sans SC}}
-  {\babelfont{sf}{Noto Sans CJK SC}}
-\renewcommand{\familydefault}{\sfdefault}
+\babelprovide[import,main]{english}
+\babelprovide[import,onchar=ids fonts]{chinese}
+\babelfont{rm}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]{Times New Roman}
+\babelfont{sf}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]{Times New Roman}
+\babelfont[chinese]{rm}[BoldFont=SimSun,BoldFeatures={FakeBold=2}]{SimSun}
+\babelfont[chinese]{sf}[BoldFont=SimSun,BoldFeatures={FakeBold=2}]{SimSun}
 \usepackage{graphicx}
 \usepackage{xcolor}
 \usepackage{tikz}

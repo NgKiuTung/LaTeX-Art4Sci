@@ -8,6 +8,7 @@ Scientific diagrams, flowcharts, and research roadmaps in editable LaTeX/TikZ, w
 - [模板目录 / Catalog](docs/CATALOG.md)
 - [编译结果与已知限制 / Build report](reports/BUILD_REPORT.md)
 - [本地编译说明 / Building](docs/BUILDING.md)
+- [实际字体审计 / Font audit](reports/font-audit.json)
 
 | 分类 | 套数 | 独立模板数 |
 | --- | ---: | ---: |
@@ -44,7 +45,7 @@ lualatex -interaction=nonstopmode -halt-on-error -no-shell-escape template.tex
 
 包含图标或特殊符号的模板还需保留 [fonts/](fonts/README.md)；在 Overleaf 中把 `fonts/` 与选定 `.tex` 放在项目根目录。
 
-也可以直接下载 `pdf/` 中对应文件，用 `\includegraphics` 插入论文。PDF 保留模板设置的画布尺寸，不自动裁剪或重排原有图形。
+也可以直接下载 `pdf/` 中对应文件，用 `\includegraphics` 插入论文。PDF 保留模板设置的画布尺寸。文字使用统一字体规范，已调整长列表换行和图标节点，严格构建检查不允许文本框溢出。
 
 ```latex
 \begin{figure}[htbp]
@@ -56,11 +57,12 @@ lualatex -interaction=nonstopmode -halt-on-error -no-shell-escape template.tex
 
 ## 批量编译
 
-安装 MiKTeX 或 TeX Live、Python 3.10+，并准备字体：英文模板使用 Noto Sans / Noto Serif，中文模板优先使用 Noto Sans SC / Noto Serif SC，也兼容 Noto Sans CJK SC / Noto Serif CJK SC。
+安装 MiKTeX 或 TeX Live、Python 3.10+，并准备本机字体：**Times New Roman**（常规 / 粗体）、**宋体 SimSun**（中文补字）和 **Cambria Math**（公式）。非公式文字统一使用正体，保留原有粗体层级；宋体粗体由 fontspec 合成。图标继续使用专用图标字体。
 
 ```sh
 python -m pip install -r requirements-build.txt
-python scripts/build_all.py --jobs 4 --verify --previews
+python scripts/build_all.py --jobs 4 --verify --previews --strict-layout
+python scripts/update_gallery.py
 ```
 
 单独编译某个目录或文件：
@@ -70,6 +72,8 @@ python scripts/build_all.py templates/01_math_modeling_flowcharts/flowchart_1 --
 ```
 
 PDF 输出到 `pdf/`，PNG 输出到 `previews/`；编译辅助文件及完整日志留在被 Git 忽略的 `.build/`。每次运行会更新 `reports/build-results.json`；单文件运行的报告只涵盖本次目标。
+
+字体设置及中文补字说明见 [Typography](docs/TYPOGRAPHY.md)。Times New Roman、SimSun 和 Cambria Math 按本机字体名加载，仓库不分发这些系统字体文件。
 
 原有 `scripts/pptx_to_tikz.py` 可用于转换新 PPTX 文件，额外依赖见 `requirements-converter.txt`。
 

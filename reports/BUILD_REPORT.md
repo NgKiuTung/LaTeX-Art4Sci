@@ -1,6 +1,6 @@
 # 完整编译报告 / Build report
 
-生成时间（UTC）：`2026-12-15T10:16:04.224010+00:00`。
+生成时间（UTC）：`2026-12-15T10:33:16.921357+00:00`。
 
 编译器：`This is LuaHBTeX, Version 1.24.0 (MiKTeX 25.12)`。
 
@@ -10,7 +10,7 @@
 | 通过 | 565 |
 | 失败 | 0 |
 | 有缺字警告 | 0 |
-| 有排版警告 | 11 |
+| 有排版警告 | 0 |
 
 逐项页数、画布尺寸、PDF SHA-256 和完整警告见 [build-results.json](build-results.json)。
 
@@ -23,22 +23,12 @@
 
 ## 修复与字体
 
-373 个中文模板增加 Noto SC / Noto CJK SC 字体名兼容；7 个模板为三角形、Font Awesome 图标和带圈数字指定了补充字体。转换器同步这些修复。补充字体文件、来源校验值及独立许可证见 [fonts/](../fonts/README.md)。
+全部 565 个模板统一使用 Times New Roman 正体 / 粗体，中文由宋体 SimSun 补足，公式通过 unicode-math 使用本机 Cambria Math。保留原有粗体层级。针对长列表、分组标签和图标节点修复溢出；原先 11 个模板均重新检查。转换器同步字体规范。详见 [Typography](../docs/TYPOGRAPHY.md)、[layout-fixes.json](layout-fixes.json) 与 [fonts/](../fonts/README.md)。
 
-## 原始版式限制
+## 严格排版检查
 
-源码保留原有坐标、文案、画布和图片。部分模板存在文本框溢出、画布边缘裁切或素材本身的对比度/重叠问题；编译成功并不表示已逐项重绘或验证科研内容。下表列出编译器报告的排版警告，实际预览可在[图库](../docs/GALLERY.md)查看。
+完整构建使用 --strict-layout，任何 Overfull hbox/vbox 均验证失败。未通过隐藏警告、增大容差或替换为图片规避检查。单独调整真实换行和图标文本框，保留原有文案与图形。图形内部的栅格图片不参与字体替换，科研内容未作重新校验。下表列出最终日志警告；预览见[图库](../docs/GALLERY.md)。
 
 | 源码 | 警告 |
 | --- | --- |
-| [templates/01_math_modeling_flowcharts/flowchart_2/slide_002.tex](../templates/01_math_modeling_flowcharts/flowchart_2/slide_002.tex) | Overfull \hbox (19.72528pt too wide) in paragraph at lines 98--98 |
-| [templates/01_math_modeling_flowcharts/flowchart_2/slide_005.tex](../templates/01_math_modeling_flowcharts/flowchart_2/slide_005.tex) | Overfull \hbox (14.19003pt too wide) in paragraph at lines 56--56<br>Overfull \hbox (47.21411pt too wide) in paragraph at lines 58--58 |
-| [templates/01_math_modeling_flowcharts/flowchart_2/slide_006.tex](../templates/01_math_modeling_flowcharts/flowchart_2/slide_006.tex) | Overfull \hbox (1.18373pt too wide) in paragraph at lines 64--64<br>Overfull \hbox (1.18373pt too wide) in paragraph at lines 91--91 |
-| [templates/01_math_modeling_flowcharts/flowchart_4/slide_007.tex](../templates/01_math_modeling_flowcharts/flowchart_4/slide_007.tex) | Overfull \hbox (5.71779pt too wide) in paragraph at lines 58--58<br>Overfull \hbox (9.30064pt too wide) in paragraph at lines 57--57 |
-| [templates/01_math_modeling_flowcharts/flowchart_4/slide_027.tex](../templates/01_math_modeling_flowcharts/flowchart_4/slide_027.tex) | Overfull \hbox (1.30304pt too wide) in paragraph at lines 45--45 |
-| [templates/01_math_modeling_flowcharts/flowchart_4/slide_031.tex](../templates/01_math_modeling_flowcharts/flowchart_4/slide_031.tex) | Overfull \hbox (0.54997pt too wide) in paragraph at lines 49--49 |
-| [templates/01_math_modeling_flowcharts/flowchart_4/slide_035.tex](../templates/01_math_modeling_flowcharts/flowchart_4/slide_035.tex) | Overfull \hbox (0.75099pt too wide) in paragraph at lines 44--44 |
-| [templates/01_math_modeling_flowcharts/flowchart_4/slide_036.tex](../templates/01_math_modeling_flowcharts/flowchart_4/slide_036.tex) | Overfull \hbox (0.72922pt too wide) in paragraph at lines 52--52<br>Overfull \hbox (0.72922pt too wide) in paragraph at lines 61--61 |
-| [templates/01_math_modeling_flowcharts/flowchart_4/slide_040.tex](../templates/01_math_modeling_flowcharts/flowchart_4/slide_040.tex) | Overfull \hbox (4.86644pt too wide) in paragraph at lines 36--36 |
-| [templates/02_research_roadmaps/template_20251016/template.tex](../templates/02_research_roadmaps/template_20251016/template.tex) | Overfull \hbox (85.77573pt too wide) in paragraph at lines 39--39 |
-| [templates/03_scientific_assets_452/ppt_materials_410/slide_015.tex](../templates/03_scientific_assets_452/ppt_materials_410/slide_015.tex) | Overfull \hbox (0.56837pt too wide) in paragraph at lines 48--48 |
+| 无 | 无排版警告 |

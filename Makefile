@@ -11,10 +11,10 @@ build:
 	$(PYTHON) scripts/build_all.py
 
 verify:
-	$(PYTHON) scripts/build_all.py --verify --previews
+	$(PYTHON) scripts/build_all.py --verify --previews --strict-layout
 
 compile:
-	$(PYTHON) scripts/build_all.py "$(FILE)" --verify --previews
+	$(PYTHON) scripts/build_all.py "$(FILE)" --verify --previews --strict-layout
 
 clean:
 	$(PYTHON) -c "from pathlib import Path; import shutil; p=Path('.build'); shutil.rmtree(p) if p.is_dir() else None"

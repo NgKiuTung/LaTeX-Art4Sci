@@ -1,6 +1,6 @@
 # Bundled symbol fonts
 
-These unmodified fonts fill glyphs absent from the Noto text families. Text fonts remain system dependencies.
+These unmodified fonts fill glyphs absent from the Times New Roman / SimSun text families. Text fonts remain system dependencies.
 
 | Font | Source | License |
 | --- | --- | --- |

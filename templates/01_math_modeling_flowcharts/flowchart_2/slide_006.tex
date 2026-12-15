@@ -4,9 +4,11 @@
 \documentclass{article}
 \usepackage[paperwidth=33.867cm,paperheight=19.050cm,margin=0pt]{geometry}
 \usepackage{fontspec}
-\setmainfont{Noto Serif}
-\setsansfont{Noto Sans}
-\renewcommand{\familydefault}{\sfdefault}
+\setmainfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\setsansfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\renewcommand{\familydefault}{\rmdefault}
+\usepackage{unicode-math}
+\setmathfont{Cambria Math}
 \usepackage{xcolor}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,calc,shapes.geometric,decorations.pathreplacing,fadings}
@@ -54,9 +56,9 @@
   \path[draw=c001, line width=2.25pt, -{Triangle[length=6.3pt,width=5.0pt]}] (30.354,11.852) -- (31.480,11.852);
   \path[draw=c002, line width=2.25pt, -{Triangle[length=6.3pt,width=5.0pt]}] (11.456,12.455) -- (12.582,12.455);
   \path[draw=c002, line width=2.25pt, -{Triangle[length=6.3pt,width=5.0pt]}] (21.518,12.455) -- (22.644,12.455);
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=7.19cm] at (7.933,12.568) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c008}\bfseries \itshape TASK 1 }{\fontsize{12.0pt}{14.2pt}\selectfont\color{c001}\bfseries \itshape Network analysis}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=9.75cm] at (17.360,12.330) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c008}\bfseries \itshape TASK 2 }{\fontsize{12.0pt}{14.2pt}\selectfont\color{c001}\bfseries \itshape Determine performance cooperation indicators}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=8.14cm] at (26.629,12.192) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c008}\bfseries \itshape TASK 3 }{\fontsize{12.0pt}{14.2pt}\selectfont\color{c001}\bfseries \itshape Team formation \& Training methods}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=7.19cm] at (7.933,12.568) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c008}\bfseries TASK 1 }{\fontsize{12.0pt}{14.2pt}\selectfont\color{c001}\bfseries Network analysis}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=9.75cm] at (17.360,12.330) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c008}\bfseries TASK 2 }{\fontsize{12.0pt}{14.2pt}\selectfont\color{c001}\bfseries Determine performance cooperation indicators}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=8.14cm] at (26.629,12.192) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c008}\bfseries TASK 3 }{\fontsize{12.0pt}{14.2pt}\selectfont\color{c001}\bfseries Team formation \& Training methods}};
   \path[draw=c001, line width=1.50pt] (4.914,12.062) -- (10.978,12.062) -- (10.978,11.037) -- (4.914,11.037) -- cycle;
   \node[anchor=center, align=center, inner sep=0.5pt, text width=7.57cm] at (9.131,11.536) {{\fontsize{15.0pt}{17.7pt}\selectfont\color{c001}\bfseries Pass quality network}};
   \path[draw=c006, line width=2.25pt, -{Triangle[length=6.3pt,width=5.0pt]}] (6.694,11.004) -- (6.694,10.410);
@@ -79,7 +81,7 @@
   \path[draw=c001, line width=1.50pt] (22.941,11.262) -- (25.730,11.262) -- (25.730,10.050) -- (22.941,10.050) -- cycle;
   \node[anchor=center, align=center, inner sep=0.5pt, text width=2.95cm] at (24.325,10.947) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c001}\bfseries Formation utilization}};
   \path[draw=c007, line width=2.25pt, dash pattern=on 8.5pt off 5.6pt] (22.720,7.301) -- (30.354,7.301) -- (30.354,3.534) -- (22.720,3.534) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=8.38cm] at (27.143,6.453) {{\fontsize{16.0pt}{18.9pt}\selectfont\color{c008}\bfseries \itshape TASK 4 }{\fontsize{16.0pt}{18.9pt}\selectfont\color{c001}\bfseries \itshape Indicators of a good social team}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=8.38cm] at (27.143,6.453) {{\fontsize{16.0pt}{18.9pt}\selectfont\color{c008}\bfseries TASK 4 }{\fontsize{16.0pt}{18.9pt}\selectfont\color{c001}\bfseries Indicators of a good social team}};
   \path[draw=c001, line width=1.50pt] (23.157,5.679) -- (26.246,5.679) -- (26.246,4.107) -- (23.157,4.107) -- cycle;
   \node[anchor=center, align=center, inner sep=0.5pt, text width=2.96cm] at (24.729,4.478) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c001}\bfseries Obtained indicators}};
   \path[draw=c001, line width=1.50pt] (26.821,5.694) -- (30.204,5.694) -- (30.204,4.134) -- (26.821,4.134) -- cycle;

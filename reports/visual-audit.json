@@ -2,5 +2,7 @@
   "sampled": 60,
   "near_blank": [],
   "previews_checked_for_near_blank": 565,
-  "scope": "Visual sampling across all 26 collections and repaired icon/symbol templates; source layout limitations retained."
+  "original_overflow_templates_visually_reviewed": 11,
+  "font_specimen": "Bilingual regular/bold plus integrals, fractions, radicals and Greek letters verified",
+  "converter_smoke": "PPTX conversion and compilation with Times New Roman, SimSun and Cambria Math passed"
 }

@@ -4,16 +4,18 @@
 \documentclass{article}
 \usepackage[paperwidth=33.867cm,paperheight=19.050cm,margin=0pt]{geometry}
 \usepackage{fontspec}
+\setmainfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\setsansfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\renewcommand{\familydefault}{\rmdefault}
+\usepackage{unicode-math}
+\setmathfont{Cambria Math}
 \usepackage{babel}
-\babelprovide[import, main]{chinese}
-% Noto SC is the Google Fonts family name; older installations use CJK SC.
-\IfFontExistsTF{Noto Serif SC}
-  {\babelfont{rm}{Noto Serif SC}}
-  {\babelfont{rm}{Noto Serif CJK SC}}
-\IfFontExistsTF{Noto Sans SC}
-  {\babelfont{sf}{Noto Sans SC}}
-  {\babelfont{sf}{Noto Sans CJK SC}}
-\renewcommand{\familydefault}{\sfdefault}
+\babelprovide[import,main]{english}
+\babelprovide[import,onchar=ids fonts]{chinese}
+\babelfont{rm}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]{Times New Roman}
+\babelfont{sf}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]{Times New Roman}
+\babelfont[chinese]{rm}[BoldFont=SimSun,BoldFeatures={FakeBold=2}]{SimSun}
+\babelfont[chinese]{sf}[BoldFont=SimSun,BoldFeatures={FakeBold=2}]{SimSun}
 \usepackage{xcolor}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,calc,shapes.geometric,decorations.pathreplacing,fadings}
@@ -53,8 +55,8 @@
   \path[fill=c005, draw=c002, line width=2.25pt, dash pattern=on 8.5pt off 5.6pt] (9.197,16.413) -- (21.854,16.413) -- (21.854,10.560) -- (9.197,10.560) -- cycle;
   \path[fill=c006, draw=c007, line width=2.25pt, dash pattern=on 8.5pt off 5.6pt] (1.022,16.475) -- (8.578,16.475) -- (8.578,1.387) -- (1.022,1.387) -- cycle;
   \node[anchor=center, align=center, inner sep=0.5pt, text width=7.95cm] at (4.681,16.945) {{\fontsize{16.0pt}{18.9pt}\selectfont\color{c008}GPU Prediction Model}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=16.49cm] at (17.040,16.821) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c008}Relationship of Word Attributes and Scores from Percentage}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=6.51cm] at (25.502,16.742) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c008}Interesting Features of  Data}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=12.50cm] at (15.530,16.945) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c008}Relationship of Word Attributes and Scores from Percentage}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=11.00cm] at (27.950,16.945) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c008}Interesting Features of  Data}};
   \path[fill=c009] (3.580,15.710) -- (5.782,15.710) -- (5.782,14.627) -- (3.580,14.627) -- cycle;
   \node[anchor=center, align=center, inner sep=0.5pt, text width=2.25cm] at (4.681,15.168) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c008}input}};
   \path[draw=c008, line width=2.25pt, -{Triangle[length=6.3pt,width=5.0pt]}] (4.681,14.627) -- (4.681,13.391);
@@ -90,22 +92,22 @@
   \node[anchor=center, align=center, inner sep=0.5pt, text width=3.45cm] at (17.578,14.492) {{\fontsize{10.0pt}{11.8pt}\selectfont\color{c008}Repetition of Letter}};
   \node[anchor=center, align=center, inner sep=0.5pt, text width=3.15cm] at (20.667,14.492) {{\fontsize{10.0pt}{11.8pt}\selectfont\color{c008}Part of Speech}};
   \path[fill=c013, draw=c013, line width=0.75pt] (16.959,14.179) -- (18.271,14.179) -- (18.271,13.229) -- (16.959,13.229) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.34cm] at (17.615,13.704) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c008}\itshape rep}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.34cm] at (17.615,13.704) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c008}rep}};
   \path[fill=c013, draw=c013, line width=0.75pt] (19.718,14.153) -- (21.030,14.153) -- (21.030,13.203) -- (19.718,13.203) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.34cm] at (20.374,13.678) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c008}\itshape pos}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.34cm] at (20.374,13.678) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c008}pos}};
   \path[draw=c008, line width=2.25pt, -{Triangle[length=6.3pt,width=5.0pt]}] (20.374,13.193) -- (20.374,9.913);
   \path[fill=c013, draw=c013, line width=0.75pt] (15.838,12.316) -- (17.753,12.316) -- (17.753,11.366) -- (15.838,11.366) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.95cm] at (16.796,11.841) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c008}\itshape Box}{\fontsize{8.0pt}{9.4pt}\selectfont\color{c008}\itshape  }{\fontsize{8.0pt}{9.4pt}\selectfont\color{c008}\itshape length}{\fontsize{8.0pt}{9.4pt}\selectfont\color{c008}\itshape  }{\fontsize{8.0pt}{9.4pt}\selectfont\color{c008}\itshape difference}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.95cm] at (16.796,11.841) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c008}Box length\\difference}};
   \path[fill=c013, draw=c013, line width=0.75pt] (17.926,12.316) -- (19.840,12.316) -- (19.840,11.366) -- (17.926,11.366) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.95cm] at (18.883,11.841) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c008}\itshape Number difference of outlines}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.95cm] at (18.883,11.841) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c008}Number difference of outlines}};
   \path[fill=c013, draw=c013, line width=0.75pt] (19.921,12.316) -- (21.648,12.316) -- (21.648,11.366) -- (19.921,11.366) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.76cm] at (20.785,11.841) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c008}\itshape Median difference}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.76cm] at (20.785,11.841) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c008}Median difference}};
   \path[draw=c013, line width=1.50pt, dash pattern=on 5.7pt off 3.8pt] (17.506,13.053) -- (17.248,12.316);
   \path[draw=c013, line width=1.50pt, dash pattern=on 5.7pt off 3.8pt] (17.714,13.183) -- (18.883,12.316);
   \path[draw=c013, line width=1.50pt, dash pattern=on 5.7pt off 3.8pt] (17.733,13.168) -- (20.337,12.367);
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.98cm] at (11.877,9.487) {{\fontsize{20.0pt}{23.6pt}\selectfont\color{c002}\bfseries √}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.98cm] at (14.642,9.487) {{\fontsize{20.0pt}{23.6pt}\selectfont\color{c002}\bfseries √}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.98cm] at (18.587,9.481) {{\fontsize{20.0pt}{23.6pt}\selectfont\color{c002}\bfseries √}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.98cm] at (11.877,9.487) {{\fontsize{20.0pt}{23.6pt}\selectfont\color{c002}\bfseries \ensuremath{√}}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.98cm] at (14.642,9.487) {{\fontsize{20.0pt}{23.6pt}\selectfont\color{c002}\bfseries \ensuremath{√}}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.98cm] at (18.587,9.481) {{\fontsize{20.0pt}{23.6pt}\selectfont\color{c002}\bfseries \ensuremath{√}}};
   \node[anchor=center, align=center, inner sep=0.5pt, text width=0.76cm] at (20.253,9.532) {{\fontsize{20.0pt}{23.6pt}\selectfont\color{c014}\bfseries ×}};
   \path[draw=c008, line width=2.25pt, -{Triangle[length=6.3pt,width=5.0pt]}] (20.896,9.430) -- (20.896,10.533);
   \path[draw=c008, line width=2.25pt] (20.896,9.466) -- (22.087,9.466);
@@ -138,20 +140,20 @@
   \path[draw=c008, line width=2.25pt, -{Triangle[length=6.3pt,width=5.0pt]}] (19.964,3.353) -- (19.999,4.530);
   \path[draw=c008, line width=2.25pt, -{Triangle[length=6.3pt,width=5.0pt]}] (21.410,5.111) -- (22.472,5.111);
   \path[fill=c017, draw=c017, line width=0.75pt] (23.243,15.291) -- (25.737,15.291) -- (25.737,13.984) -- (23.243,13.984) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.54cm] at (24.490,14.637) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c008}\itshape Word Attributes}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.54cm] at (24.490,14.637) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c008}Word Attributes}};
   \path[draw=c008, line width=2.25pt, -{Triangle[length=6.3pt,width=5.0pt]}] (25.777,14.644) -- (26.592,14.644);
   \path[fill=c018, draw=c018, line width=0.75pt] (26.466,15.654) -- (29.900,15.654) -- (29.900,14.878) -- (26.466,14.878) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.50cm] at (28.183,15.266) {{\fontsize{10.0pt}{11.8pt}\selectfont\color{c012}\bfseries \itshape Not linearly related}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.50cm] at (28.183,15.266) {{\fontsize{10.0pt}{11.8pt}\selectfont\color{c012}\bfseries Not linearly related}};
   \path[fill=c018, draw=c018, line width=0.75pt] (26.522,14.372) -- (29.957,14.372) -- (29.957,13.596) -- (26.522,13.596) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.50cm] at (28.240,13.984) {{\fontsize{10.0pt}{11.8pt}\selectfont\color{c012}\bfseries \itshape No obvious diff}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.50cm] at (28.240,13.984) {{\fontsize{10.0pt}{11.8pt}\selectfont\color{c012}\bfseries No obvious diff}};
   \path[draw=c008, line width=2.25pt, -{Triangle[length=6.3pt,width=5.0pt]}] (30.508,14.627) -- (29.693,14.627);
   \path[fill=c017, draw=c017, line width=0.75pt] (30.508,15.404) -- (33.002,15.404) -- (33.002,13.984) -- (30.508,13.984) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.54cm] at (31.755,14.694) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c008}\itshape Hard Mode }{\fontsize{11.0pt}{13.0pt}\selectfont\color{c008}\itshape Pecentage}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.54cm] at (31.755,14.694) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c008}Hard Mode }{\fontsize{11.0pt}{13.0pt}\selectfont\color{c008}Pecentage}};
   \path[fill=c017, draw=c017, line width=0.75pt] (23.264,12.702) -- (28.715,12.702) -- (28.715,11.678) -- (23.264,11.678) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=5.56cm] at (25.990,12.190) {{\fontsize{10.0pt}{11.8pt}\selectfont\color{c008}\itshape The most “}{\fontsize{10.0pt}{11.8pt}\selectfont\color{c008}\itshape hellsh}{\fontsize{10.0pt}{11.8pt}\selectfont\color{c008}\itshape ” }{\fontsize{10.0pt}{11.8pt}\selectfont\color{c008}\itshape level:PAPER}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=5.56cm] at (25.990,12.190) {{\fontsize{10.0pt}{11.8pt}\selectfont\color{c008}The most “}{\fontsize{10.0pt}{11.8pt}\selectfont\color{c008}hellsh}{\fontsize{10.0pt}{11.8pt}\selectfont\color{c008}” }{\fontsize{10.0pt}{11.8pt}\selectfont\color{c008}level:PAPER}};
   \path[draw=c008, line width=2.25pt, -{Triangle[length=6.3pt,width=5.0pt]}] (28.715,12.139) -- (29.957,12.139);
   \path[fill=c018, draw=c018, line width=0.75pt] (29.990,12.803) -- (33.002,12.803) -- (33.002,11.606) -- (29.990,11.606) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.07cm] at (31.496,12.205) {{\fontsize{10.0pt}{11.8pt}\selectfont\color{c012}\bfseries \itshape Hard to guess}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.07cm] at (31.496,12.205) {{\fontsize{10.0pt}{11.8pt}\selectfont\color{c012}\bfseries Hard to guess}};
   \node[anchor=center, align=center, inner sep=0.5pt, text width=11.38cm] at (27.819,8.617) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c008}Difficulty Pate Classification Model by K-Means++}};
   \path[fill=c010] (23.569,6.839) -- (25.989,6.839) -- (25.989,5.569) -- (23.569,5.569) -- cycle;
   \node[anchor=center, align=center, inner sep=0.5pt, text width=2.47cm] at (24.779,6.204) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c008}Difficulty Rate}};

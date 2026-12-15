@@ -4,9 +4,11 @@
 \documentclass{article}
 \usepackage[paperwidth=33.867cm,paperheight=19.050cm,margin=0pt]{geometry}
 \usepackage{fontspec}
-\setmainfont{Noto Serif}
-\setsansfont{Noto Sans}
-\renewcommand{\familydefault}{\sfdefault}
+\setmainfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\setsansfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\renewcommand{\familydefault}{\rmdefault}
+\usepackage{unicode-math}
+\setmathfont{Cambria Math}
 \usepackage{xcolor}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,calc,shapes.geometric,decorations.pathreplacing,fadings}
@@ -68,9 +70,9 @@
   \node[anchor=center, align=left, inner sep=0.5pt, text width=5.91cm] at (11.205,8.910) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c004}\bfseries SKETCHES}};
   \node[anchor=center, align=left, inner sep=0.5pt, text width=5.91cm] at (12.793,6.323) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c004}\bfseries CODING}};
   \node[anchor=center, align=left, inner sep=0.5pt, text width=5.91cm] at (14.521,3.563) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c004}\bfseries TESTING}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.33cm] at (5.174,11.637) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c004}{\ArtFourSciIcons }}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.33cm] at (7.373,8.870) {{\fontsize{32.0pt}{37.8pt}\selectfont\color{c004}{\ArtFourSciIcons }}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.33cm] at (8.782,6.246) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c004}{\ArtFourSciIcons }}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.33cm] at (10.829,3.573) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c004}{\ArtFourSciIcons }}};
+  \node[anchor=center, align=center, inner sep=0.5pt] at (5.174,11.637) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c004}{\ArtFourSciIcons }}};
+  \node[anchor=center, align=center, inner sep=0.5pt] at (7.373,8.870) {{\fontsize{32.0pt}{37.8pt}\selectfont\color{c004}{\ArtFourSciIcons }}};
+  \node[anchor=center, align=center, inner sep=0.5pt] at (8.782,6.246) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c004}{\ArtFourSciIcons }}};
+  \node[anchor=center, align=center, inner sep=0.5pt] at (10.829,3.573) {{\fontsize{28.0pt}{33.0pt}\selectfont\color{c004}{\ArtFourSciIcons }}};
 \end{tikzpicture}
 \end{document}

@@ -4,9 +4,11 @@
 \documentclass{article}
 \usepackage[paperwidth=33.867cm,paperheight=19.050cm,margin=0pt]{geometry}
 \usepackage{fontspec}
-\setmainfont{Noto Serif}
-\setsansfont{Noto Sans}
-\renewcommand{\familydefault}{\sfdefault}
+\setmainfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\setsansfont{Times New Roman}[BoldFont={Times New Roman Bold},ItalicFont={Times New Roman},BoldItalicFont={Times New Roman Bold}]
+\renewcommand{\familydefault}{\rmdefault}
+\usepackage{unicode-math}
+\setmathfont{Cambria Math}
 \usepackage{graphicx}
 \usepackage{xcolor}
 \usepackage{tikz}
@@ -53,94 +55,94 @@
   \path[fill=c009] (3.962,15.480) -- (8.382,15.480) -- (8.382,14.565) -- (3.962,14.565) -- cycle;
   \path[fill=c009] (3.962,16.679) -- (8.382,16.679) -- (8.382,15.765) -- (3.962,15.765) -- cycle;
   \node[inner sep=0pt] at (-1.400,16.314) {\includegraphics[width=6.600cm,height=3.602cm]{assets/s008_img01.png}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=16.68cm] at (11.719,17.873) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries \itshape Problem1:Predict the number of the reported results}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=16.68cm] at (11.267,2.368) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries \itshape Problem2:Predict the distribution of the reported results}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=14.24cm] at (26.421,17.873) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries \itshape Problem3:Classify words by difficulty}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=14.24cm] at (26.421,2.368) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries \itshape Problem4:Some interesting features}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.57cm] at (6.172,16.257) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c010}\bfseries \itshape ARIMA model}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.57cm] at (6.325,15.007) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c010}\bfseries \itshape LSTM model}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=16.68cm] at (11.719,17.873) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries Problem1:Predict the number of the reported results}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=16.68cm] at (11.267,2.368) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries Problem2:Predict the distribution of the reported results}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=14.24cm] at (26.421,17.873) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries Problem3:Classify words by difficulty}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=14.24cm] at (26.421,2.368) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries Problem4:Some interesting features}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.57cm] at (6.172,16.257) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c010}\bfseries ARIMA model}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.57cm] at (6.325,15.007) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c010}\bfseries LSTM model}};
   \path[draw=c002, line width=1.50pt, dash pattern=on 5.7pt off 3.8pt] (8.749,16.560) .. controls (9.155,16.560) .. (9.155,16.365) -- (9.155,15.129) .. controls (9.155,14.934) .. (8.749,14.934);
   \path[draw=c002, line width=1.00pt, -{Triangle[length=4.0pt,width=3.2pt]}] (9.266,15.747) -- (10.932,15.747);
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=6.08cm] at (14.006,15.623) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c010}\bfseries \itshape Predict interval for the number of the reported results}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=6.08cm] at (6.657,14.000) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries \itshape Attributes of the word}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=6.08cm] at (14.006,15.623) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c010}\bfseries Predict interval for the number of the reported results}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=6.08cm] at (6.657,14.000) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries Attributes of the word}};
   \path[fill=c011] (4.180,13.453) -- (7.419,13.453) -- (7.419,12.945) -- (4.180,12.945) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.30cm] at (5.800,13.199) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c002}\bfseries \itshape commonness rating}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.30cm] at (5.800,13.199) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c002}\bfseries commonness rating}};
   \path[fill=c011] (7.515,13.464) -- (9.266,13.464) -- (9.266,12.956) -- (7.515,12.956) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.79cm] at (8.391,13.210) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c002}\bfseries \itshape entropy}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.79cm] at (8.391,13.210) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c002}\bfseries entropy}};
   \path[fill=c011] (6.758,12.671) -- (9.266,12.671) -- (9.266,12.163) -- (6.758,12.163) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.56cm] at (8.012,12.417) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c002}\bfseries \itshape number of letters}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.56cm] at (8.012,12.417) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c002}\bfseries number of letters}};
   \path[fill=c011] (4.180,11.952) -- (9.298,11.952) -- (9.298,11.444) -- (4.180,11.444) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=5.22cm] at (6.739,11.698) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c002}\bfseries \itshape number of vowels}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=5.22cm] at (6.739,11.698) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c002}\bfseries number of vowels}};
   \path[fill=c011] (4.180,12.671) -- (6.689,12.671) -- (6.689,12.163) -- (4.180,12.163) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.56cm] at (5.435,12.417) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c002}\bfseries \itshape frequency}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.56cm] at (5.435,12.417) {{\fontsize{8.0pt}{9.4pt}\selectfont\color{c002}\bfseries frequency}};
   \path[fill=c012] (11.076,13.629) -- (16.783,13.629) -- (16.783,12.671) -- (11.076,12.671) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=5.82cm] at (13.930,13.150) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries \itshape The }{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries \itshape precentage}{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries \itshape  of  Hard Mode}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=5.82cm] at (13.930,13.150) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries The }{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries precentage}{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries  of  Hard Mode}};
   \path[fill=c012] (11.059,12.265) -- (16.766,12.265) -- (16.766,11.307) -- (11.059,11.307) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=5.82cm] at (13.913,11.786) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries \itshape The percentage of (1,2,3,4,5,6,X)}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=5.82cm] at (13.913,11.786) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries The percentage of (1,2,3,4,5,6,X)}};
   \path[draw=c002, line width=1.50pt] (9.456,12.495) -- (11.026,13.145);
   \path[draw=c002, line width=1.50pt] (9.406,12.495) -- (11.059,11.786);
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=4.08cm] at (21.579,15.869) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape History and new }\\{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape attributes of a word}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=4.52cm] at (21.579,13.037) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c013}\bfseries \itshape Three Level:}\\{\fontsize{11.0pt}{13.0pt}\selectfont\color{c013}\bfseries \itshape Easy medium difficult}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=4.08cm] at (21.579,15.869) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries History and new }\\{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries attributes of a word}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=4.52cm] at (21.579,13.037) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c013}\bfseries Three Level:}\\{\fontsize{11.0pt}{13.0pt}\selectfont\color{c013}\bfseries Easy medium difficult}};
   \path[fill=c011] (24.194,16.438) -- (26.744,16.438) -- (26.744,15.480) -- (24.194,15.480) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.60cm] at (25.469,15.959) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries \itshape PCA}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.60cm] at (25.469,15.959) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries PCA}};
   \path[fill=c011] (24.194,14.236) -- (26.744,14.236) -- (26.744,13.279) -- (24.194,13.279) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.60cm] at (25.469,13.757) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries \itshape GMM}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.60cm] at (25.469,13.757) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries GMM}};
   \path[draw=c002, line width=1.00pt, -{Triangle[length=4.0pt,width=3.2pt]}] (23.447,15.959) -- (23.987,15.959);
   \path[draw=c002, line width=1.00pt, -{Triangle[length=4.0pt,width=3.2pt]}] (25.469,15.367) -- (25.469,14.384);
   \path[draw=c007, line width=1.50pt, dash pattern=on 5.7pt off 3.8pt] (27.486,15.090) .. controls (27.079,15.090) .. (27.079,15.285) -- (27.079,16.520) .. controls (27.079,16.715) .. (27.486,16.715);
   \path[fill=c014] (27.624,16.727) -- (29.376,16.727) -- (29.376,15.959) -- (27.624,15.959) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.79cm] at (28.500,16.343) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape word}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.79cm] at (28.500,16.343) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries word}};
   \path[fill=c014] (29.582,16.727) -- (32.249,16.727) -- (32.249,15.959) -- (29.582,15.959) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.72cm] at (30.915,16.343) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape semantics}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.72cm] at (30.915,16.343) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries semantics}};
   \path[fill=c014] (27.638,15.790) -- (32.249,15.790) -- (32.249,15.023) -- (27.638,15.023) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=4.70cm] at (29.944,15.406) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape phonetic}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=4.70cm] at (29.944,15.406) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries phonetic}};
   \path[draw=c002, line width=1.00pt, -{Triangle[length=4.0pt,width=3.2pt]}] (27.282,13.838) -- (28.168,13.838);
   \path[draw=c002, line width=1.00pt, -{Triangle[length=4.0pt,width=3.2pt]}] (30.459,13.265) -- (30.459,12.375);
   \path[fill=c014] (28.659,14.317) -- (32.416,14.317) -- (32.416,13.359) -- (28.659,13.359) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.83cm] at (30.537,13.838) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape Words’ difficulty}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.83cm] at (30.537,13.838) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries Words’ difficulty}};
   \path[fill=c015] (28.585,12.290) -- (32.342,12.290) -- (32.342,11.332) -- (28.585,11.332) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.83cm] at (30.463,11.811) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries \itshape Classify “EERIE”}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.83cm] at (30.463,11.811) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries Classify “EERIE”}};
   \path[fill=c014] (23.590,12.324) -- (27.347,12.324) -- (27.347,11.366) -- (23.590,11.366) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.83cm] at (25.469,11.845) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape Identify attributes}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.83cm] at (25.469,11.845) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries Identify attributes}};
   \path[draw=c015, line width=1.50pt, dash pattern=on 5.7pt off 3.8pt, -{Triangle[length=4.2pt,width=3.4pt]}] (23.987,13.740) -- (23.278,13.187);
   \path[draw=c015, line width=1.50pt, dash pattern=on 5.7pt off 3.8pt, -{Triangle[length=4.2pt,width=3.4pt]}] (22.820,12.339) -- (23.580,11.868);
   \path[fill=c016] (4.294,9.262) -- (8.075,9.262) -- (8.075,8.193) -- (4.294,8.193) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.86cm] at (6.184,8.727) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape A future word}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.86cm] at (6.184,8.727) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries A future word}};
   \path[fill=c016] (4.282,7.568) -- (8.063,7.568) -- (8.063,6.500) -- (4.282,6.500) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.86cm] at (6.172,7.034) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape A future date}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.86cm] at (6.172,7.034) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries A future date}};
   \path[fill=c017] (4.231,6.117) -- (7.712,6.117) -- (7.712,5.048) -- (4.231,5.048) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.55cm] at (5.971,5.583) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape Linear models}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.55cm] at (5.971,5.583) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries Linear models}};
   \path[fill=c017] (4.231,4.816) -- (7.712,4.816) -- (7.712,3.748) -- (4.231,3.748) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.55cm] at (5.971,4.282) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape Tree models}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.55cm] at (5.971,4.282) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries Tree models}};
   \path[draw=c002, line width=1.50pt, dash pattern=on 5.7pt off 3.8pt] (7.809,5.707) .. controls (8.215,5.707) .. (8.215,5.512) -- (8.215,4.277) .. controls (8.215,4.082) .. (7.809,4.082);
   \path[draw=c002, line width=1.00pt, -{Triangle[length=4.0pt,width=3.2pt]}] (8.490,4.870) -- (9.266,4.870);
   \path[draw=c002, line width=1.00pt, -{Triangle[length=4.0pt,width=3.2pt]}] (11.331,5.628) -- (11.331,7.180);
   \path[draw=c002, line width=1.50pt] (8.075,8.727) -- (9.406,7.959);
   \path[draw=c002, line width=1.50pt] (8.063,7.048) -- (9.406,7.980);
   \path[fill=c016] (9.376,8.622) -- (13.157,8.622) -- (13.157,7.360) -- (9.376,7.360) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.86cm] at (11.267,7.991) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape Distribution of the reported results}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.86cm] at (11.267,7.991) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries Distribution of the reported results}};
   \path[draw=c018, line width=2.25pt] (14.544,6.614) -- (14.479,6.711) -- (14.420,6.812) -- (14.366,6.917) -- (14.319,7.024) -- (14.277,7.133) -- (14.241,7.245) -- (14.212,7.359) -- (14.189,7.474) -- (14.172,7.590) -- (14.162,7.706) -- (14.159,7.824) -- (14.162,7.941) -- (14.172,8.058) -- (14.188,8.174) -- (14.210,8.289) -- (14.239,8.403) -- (14.274,8.514) -- (14.315,8.624) -- (14.363,8.731) -- (14.416,8.836) -- (14.475,8.937) -- (14.540,9.035) -- (14.609,9.129) -- (14.685,9.219);
   \path[draw=c019, line width=1.50pt] (13.157,7.991) -- (14.139,7.991);
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.38cm] at (15.472,9.560) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries \itshape 1 try}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.74cm] at (15.632,8.727) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries \itshape 2 tries}};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.74cm] at (15.654,7.180) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries \itshape 6 tries }};
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.74cm] at (15.625,6.173) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries \itshape X tries }};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.38cm] at (15.472,9.560) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries 1 try}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.74cm] at (15.632,8.727) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries 2 tries}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.74cm] at (15.654,7.180) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries 6 tries }};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=1.74cm] at (15.625,6.173) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}\bfseries X tries }};
   \node[anchor=center, align=center, inner sep=0.5pt, text width=0.82cm, rotate=-90.0] at (15.472,7.975) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c002}…}};
   \path[fill=c020] (13.251,4.456) -- (17.032,4.456) -- (17.032,3.627) -- (13.251,3.627) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.86cm] at (15.141,4.042) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries \itshape Predict “EERIE”}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=3.86cm] at (15.141,4.042) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c010}\bfseries Predict “EERIE”}};
   \path[fill=c021] (19.826,9.337) -- (28.359,9.337) -- (28.359,8.439) -- (19.826,8.439) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=8.70cm] at (24.093,8.888) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape The number of reported results varied over time}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=8.70cm] at (24.093,8.888) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries The number of reported results varied over time}};
   \path[fill=c021] (19.826,8.010) -- (28.359,8.010) -- (28.359,7.112) -- (19.826,7.112) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=8.70cm] at (24.093,7.561) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape The percent of Hard Mode over time}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=8.70cm] at (24.093,7.561) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries The percent of Hard Mode over time}};
   \path[fill=c021] (19.826,6.683) -- (28.359,6.683) -- (28.359,5.785) -- (19.826,5.785) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=8.70cm] at (24.093,6.234) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape The distribution of the results(1,2,3,4,5,6,X)}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=8.70cm] at (24.093,6.234) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries The distribution of the results(1,2,3,4,5,6,X)}};
   \path[fill=c021] (19.826,5.356) -- (28.359,5.356) -- (28.359,4.458) -- (19.826,4.458) -- cycle;
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=8.70cm] at (24.093,4.907) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries \itshape The proportion of the position of the 26 letters in the word}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=8.70cm] at (24.093,4.907) {{\fontsize{11.0pt}{13.0pt}\selectfont\color{c002}\bfseries The proportion of the position of the 26 letters in the word}};
   \path[draw=c022, line width=2.25pt] (29.403,8.211) -- (29.473,8.117) -- (29.537,8.019) -- (29.597,7.918) -- (29.650,7.814) -- (29.698,7.707) -- (29.739,7.597) -- (29.774,7.485) -- (29.803,7.372) -- (29.826,7.256) -- (29.842,7.140) -- (29.852,7.024) -- (29.855,6.906) -- (29.852,6.789) -- (29.842,6.672) -- (29.826,6.556) -- (29.803,6.441) -- (29.774,6.328) -- (29.738,6.216) -- (29.697,6.106) -- (29.649,5.999) -- (29.595,5.895) -- (29.536,5.794) -- (29.471,5.696) -- (29.401,5.602);
   \path[draw=c022, line width=1.50pt] (30.805,6.942) -- (29.827,6.942);
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.54cm] at (31.761,6.826) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c023}\bfseries \itshape Find some}\\{\fontsize{12.0pt}{14.2pt}\selectfont\color{c023}\bfseries \itshape  interesting }\\{\fontsize{12.0pt}{14.2pt}\selectfont\color{c023}\bfseries \itshape things}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=2.54cm] at (31.761,6.826) {{\fontsize{12.0pt}{14.2pt}\selectfont\color{c023}\bfseries Find some}\\{\fontsize{12.0pt}{14.2pt}\selectfont\color{c023}\bfseries  interesting }\\{\fontsize{12.0pt}{14.2pt}\selectfont\color{c023}\bfseries things}};
   \path[draw=c002, line width=1.50pt, -{Triangle[length=4.2pt,width=3.4pt]}] (17.378,11.557) -- (19.135,12.956);
   \path[draw=c002, line width=1.50pt, -{Triangle[length=4.2pt,width=3.4pt]}] (17.367,11.540) -- (18.936,9.560);
-  \node[anchor=center, align=center, inner sep=0.5pt, text width=6.08cm] at (11.433,4.949) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c024}\bfseries \itshape Stacking model}};
+  \node[anchor=center, align=center, inner sep=0.5pt, text width=6.08cm] at (11.433,4.949) {{\fontsize{14.0pt}{16.5pt}\selectfont\color{c024}\bfseries Stacking model}};
 \end{tikzpicture}
 \end{document}
